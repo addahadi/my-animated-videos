@@ -1,0 +1,693 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "audioFile": "public/gta6-police-memory/voice.wav",
+ "durationSec": 107.98,
+ "durationFrames": 3239,
+ "style": "world",
+ "slug": "gta6-police-memory",
+ "narrationEdit": [
+  {
+   "clip": "audio1.ogg",
+   "srcInSec": 2.28,
+   "srcOutSec": 14.62,
+   "masterStartSec": 0.0,
+   "masterEndSec": 12.34
+  },
+  {
+   "clip": "audio2.ogg",
+   "srcInSec": 1.28,
+   "srcOutSec": 15.62,
+   "masterStartSec": 12.59,
+   "masterEndSec": 26.93
+  },
+  {
+   "clip": "audio3.ogg",
+   "srcInSec": 1.64,
+   "srcOutSec": 17.86,
+   "masterStartSec": 27.18,
+   "masterEndSec": 43.4
+  },
+  {
+   "clip": "audio4.ogg",
+   "srcInSec": 1.68,
+   "srcOutSec": 14.46,
+   "masterStartSec": 43.65,
+   "masterEndSec": 56.43
+  },
+  {
+   "clip": "audio5.ogg",
+   "srcInSec": 1.8,
+   "srcOutSec": 17.14,
+   "masterStartSec": 56.88,
+   "masterEndSec": 72.22
+  },
+  {
+   "clip": "audio6ogg.ogg",
+   "srcInSec": 1.26,
+   "srcOutSec": 13.32,
+   "masterStartSec": 72.47,
+   "masterEndSec": 84.53
+  },
+  {
+   "clip": "audio7.ogg",
+   "srcInSec": 1.58,
+   "srcOutSec": 9.02,
+   "masterStartSec": 84.78,
+   "masterEndSec": 92.22
+  },
+  {
+   "clip": "audio8.ogg",
+   "srcInSec": 0.86,
+   "srcOutSec": 9.7,
+   "masterStartSec": 92.57,
+   "masterEndSec": 101.41
+  },
+  {
+   "clip": "audio9.ogg",
+   "srcInSec": 1.05,
+   "srcOutSec": 4.32,
+   "masterStartSec": 101.71,
+   "masterEndSec": 104.98
+  }
+ ],
+ "notRecorded": [
+  "script line 12: الهروب ساهل. الصعيب... باش ينساوك."
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "startSec": 0.0,
+   "endSec": 3.72,
+   "startFrame": 0,
+   "endFrame": 112,
+   "voiceover": "البوليس في GTA 6 يتفكر وجهك. (بصح) كيفاش؟",
+   "component": "MapChase",
+   "props": {
+    "era": "GTA 6",
+    "meter": 4,
+    "slots": [
+     "face",
+     "?",
+     "?",
+     "?"
+    ],
+    "hookSticker": true
+   },
+   "events": {
+    "hookText": 0.0,
+    "faceSlot": 1.45,
+    "faceHit": 1.75,
+    "questionMarks": 2.46
+   },
+   "onScreenText": "البوليس يتفكرك 👀",
+   "sfx": [
+    "siren-soft",
+    "pop",
+    "hit"
+   ],
+   "tool": "remotion",
+   "role": "hook"
+  },
+  {
+   "id": 2,
+   "startSec": 3.72,
+   "endSec": 7.65,
+   "startFrame": 112,
+   "endFrame": 230,
+   "voiceover": "في GTA 5، تهرب شوية، يغيبو النجوم، وينساوك كأنك ما درت والو.",
+   "component": "MapEscape",
+   "props": {
+    "era": "GTA 5",
+    "meterFrom": 4,
+    "meterTo": 0
+   },
+   "events": {
+    "eraChip": 3.72,
+    "carEscapes": 4.4,
+    "meterDrain": 5.05,
+    "slotWipe": 5.75,
+    "stampNothing": 6.7
+   },
+   "onScreenText": "GTA 5 ينساك",
+   "sfx": [
+    "whoosh",
+    "tick-roll",
+    "strike"
+   ],
+   "tool": "remotion",
+   "role": "open loop"
+  },
+  {
+   "id": 3,
+   "startSec": 7.65,
+   "endSec": 12.46,
+   "startFrame": 230,
+   "endFrame": 374,
+   "voiceover": "باش نفهمو واش تبدل، خلينا نشوفو كيفاش يخمم البوليس في اللعبة، بشكل مبسط.",
+   "component": "TitlePanel",
+   "props": {
+    "logo": "gta6-police-memory/images/gta-series-logo.png",
+    "chapters": [
+     "عينين",
+     "قواعد",
+     "ذاكرة"
+    ]
+   },
+   "events": {
+    "compare5vs6": 7.75,
+    "title": 8.75,
+    "chapterSlots": 9.8,
+    "simplified": 10.95
+   },
+   "onScreenText": "كيفاش يخمم البوليس؟",
+   "sfx": [
+    "whoosh-short",
+    "pop",
+    "pop-soft"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 4,
+   "startSec": 12.46,
+   "endSec": 18.5,
+   "startFrame": 374,
+   "endFrame": 555,
+   "voiceover": "أول حاجة: واش يشوف الشرطي؟ قدامو كاين مثلث، هذا هو المجال اللي يشوف فيه، اسمو vision cone.",
+   "component": "MapVisionCone",
+   "props": {
+    "chapter": 1,
+    "policeState": "PATROL"
+   },
+   "events": {
+    "chapterPill": 12.7,
+    "zoomPolice": 13.7,
+    "coneDraw": 15.3,
+    "conePulse": 16.0,
+    "term": 17.3
+   },
+   "onScreenText": "1. واش يشوف: vision cone",
+   "sfx": [
+    "pop",
+    "draw",
+    "ding"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 5,
+   "startSec": 18.5,
+   "endSec": 22.55,
+   "startFrame": 555,
+   "endFrame": 676,
+   "voiceover": "وزيد يسمع: إذا تيريت قريب منو، يجي حتى لو ما شافكش.",
+   "component": "MapHearing",
+   "props": {
+    "chapter": 1
+   },
+   "events": {
+    "hearRing": 18.45,
+    "shot": 19.85,
+    "policeTurns": 20.8,
+    "notSeenTag": 21.6
+   },
+   "onScreenText": "ويسمع 👂",
+   "sfx": [
+    "hum",
+    "hit",
+    "whoosh-short"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 6,
+   "startSec": 22.55,
+   "endSec": 27.05,
+   "startFrame": 676,
+   "endFrame": 812,
+   "voiceover": "وفي GTA 5 هاد المثلثات تبانلك في الـ radar. ما دخلتش للمثلث؟ ما شافكش.",
+   "component": "MapRadarCones",
+   "props": {
+    "era": "GTA 5",
+    "cones": 4
+   },
+   "events": {
+    "zoomOut": 22.55,
+    "radarTag": 23.3,
+    "heroSlips": 24.7,
+    "safeTick": 26.15
+   },
+   "onScreenText": "ما دخلتش للمثلث؟ ما شافكش",
+   "sfx": [
+    "zoom",
+    "steps",
+    "ding"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 7,
+   "startSec": 27.05,
+   "endSec": 34.45,
+   "startFrame": 812,
+   "endFrame": 1034,
+   "voiceover": "ودروك (بصح): كيفاش يقرر واش يدير؟ كيما بزاف ألعاب، كاين حاجة اسمها state machine. بشكل مبسط، الشرطي ديما يكون في حالة وحدة من ثلاثة.",
+   "component": "StateMachinePanel",
+   "props": {
+    "chapter": 2,
+    "states": [
+     "PATROL",
+     "CHASE",
+     "SEARCH"
+    ]
+   },
+   "events": {
+    "chapterPill": 27.15,
+    "policeDisc": 27.85,
+    "term": 29.85,
+    "simplified": 31.0,
+    "statesDim": 32.2,
+    "oneOfThree": 33.4
+   },
+   "onScreenText": "2. القواعد: state machine",
+   "sfx": [
+    "pop",
+    "ding",
+    "pop-soft"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 8,
+   "startSec": 34.45,
+   "endSec": 43.52,
+   "startFrame": 1034,
+   "endFrame": 1306,
+   "voiceover": "ما كاين والو؟ يدور في الحومة: patrol. شافك؟ يتبعك: chase. ضيعك؟ يقلب عليك: search. وكل ما تصرا حاجة، يبدل الحالة. هذا هو العقل نتاعو كامل.",
+   "component": "StateMachinePanel",
+   "props": {
+    "chapter": 2,
+    "miniMap": true
+   },
+   "events": {
+    "patrolOn": 34.45,
+    "seenArrow": 36.25,
+    "chaseOn": 37.2,
+    "lostArrow": 38.3,
+    "searchOn": 38.8,
+    "cycle": 39.55,
+    "backArrow": 40.7,
+    "wholeBrain": 41.75,
+    "stamp": 42.4
+   },
+   "onScreenText": "patrol · chase · search",
+   "sfx": [
+    "tick",
+    "draw",
+    "hit",
+    "draw",
+    "scan",
+    "draw",
+    "stamp"
+   ],
+   "tool": "remotion",
+   "role": "aha (hardest idea)"
+  },
+  {
+   "id": 9,
+   "startSec": 43.52,
+   "endSec": 51.4,
+   "startFrame": 1306,
+   "endFrame": 1542,
+   "voiceover": "والذاكرة؟ في GTA 5، تقريبا حاجة وحدة برك: آخر بلاصة شافك فيها، اسمها last known position. البوليس يقلب حولها، والنجوم يرمشو.",
+   "component": "MapLastKnown",
+   "props": {
+    "chapter": 3,
+    "era": "GTA 5",
+    "slots": [
+     "pin"
+    ],
+    "policeState": "SEARCH"
+   },
+   "events": {
+    "chapterPill": 43.55,
+    "oneSlot": 45.3,
+    "ghostPin": 46.15,
+    "pinSlot": 46.6,
+    "term": 47.85,
+    "searchZone": 48.8,
+    "meterBlink": 50.3
+   },
+   "onScreenText": "3. الذاكرة: آخر بلاصة",
+   "sfx": [
+    "pop",
+    "pop",
+    "ding",
+    "scan"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 10,
+   "startSec": 51.4,
+   "endSec": 56.65,
+   "startFrame": 1542,
+   "endFrame": 1700,
+   "voiceover": "وإذا بعدت وما شافكش حتى واحد مدة، يرجع لـ patrol، وكلش يتمسح.",
+   "component": "MapWipe",
+   "props": {
+    "era": "GTA 5",
+    "policeState": "PATROL"
+   },
+   "events": {
+    "heroAway": 51.35,
+    "clock": 52.3,
+    "backToPatrol": 54.1,
+    "meterEmpty": 54.6,
+    "eraseSweep": 55.25
+   },
+   "onScreenText": "وكلش يتمسح",
+   "sfx": [
+    "whoosh",
+    "tick",
+    "strike"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 11,
+   "startSec": 56.65,
+   "endSec": 58.7,
+   "startFrame": 1700,
+   "endFrame": 1761,
+   "voiceover": "وهنا GTA 6 بدلت القاعدة.",
+   "component": "TwistPanel",
+   "props": {
+    "logo": "gta6-police-memory/images/gta6-logo.png"
+   },
+   "events": {
+    "logo": 56.7,
+    "stamp": 58.15
+   },
+   "onScreenText": "GTA 6 بدلت القاعدة",
+   "sfx": [
+    "hit",
+    "stamp"
+   ],
+   "tool": "remotion",
+   "role": "re-hook"
+  },
+  {
+   "id": 12,
+   "startSec": 58.7,
+   "endSec": 64.97,
+   "startFrame": 1761,
+   "endFrame": 1949,
+   "voiceover": "تحت النجوم ولاو يبانو icons صغار حمر: كاميرا، وجه، حوايج، طوموبيل. كل واحد فيهم، حاجة البوليس يعرفها عليك.",
+   "component": "HudSlots",
+   "props": {
+    "era": "GTA 6",
+    "slots": [
+     "camera",
+     "face",
+     "shirt",
+     "car"
+    ]
+   },
+   "events": {
+    "zoomHud": 58.7,
+    "slotsAppear": 59.95,
+    "camera": 60.5,
+    "face": 61.05,
+    "shirt": 61.4,
+    "car": 61.75,
+    "labels": 62.25,
+    "policeLink": 63.35
+   },
+   "onScreenText": "كاميرا · وجه · حوايج · طوموبيل",
+   "sfx": [
+    "zoom",
+    "pop",
+    "pop",
+    "pop",
+    "pop",
+    "ding"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 13,
+   "startSec": 64.97,
+   "endSec": 72.35,
+   "startFrame": 1949,
+   "endFrame": 2170,
+   "voiceover": "بشكل مبسط، اللعبة ولات تحل عليك ملف. صورتك كاميرا؟ تتسجل. شافك شرطي بهاد الحوايج؟ يتسجلو حتى هوما.",
+   "component": "EvidenceBoard",
+   "props": {
+    "items": [
+     "camera",
+     "shirt"
+    ],
+    "grows": true
+   },
+   "events": {
+    "simplified": 64.97,
+    "folderOpens": 65.8,
+    "fileTitle": 67.0,
+    "cameraCard": 67.7,
+    "shutter": 68.6,
+    "shirtCard": 69.45,
+    "string": 70.4,
+    "grows": 71.4
+   },
+   "onScreenText": "ملف عليك 📁",
+   "sfx": [
+    "pop-soft",
+    "pop",
+    "shutter",
+    "pop",
+    "draw",
+    "pop"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 14,
+   "startSec": 72.35,
+   "endSec": 81.27,
+   "startFrame": 2170,
+   "endFrame": 2438,
+   "voiceover": "والملف هذا ما يتمسحش كي تغيب النجوم. حتى بعد ما تهرب، شرطي يشوف نفس الطوموبيل ولا نفس الحوايج، يقارن مع الملف... ويعرفك، والمطاردة تعاود.",
+   "component": "MapRecognize",
+   "props": {
+    "era": "GTA 6",
+    "slots": [
+     "camera",
+     "face",
+     "shirt",
+     "car"
+    ]
+   },
+   "events": {
+    "meterDrain": 72.4,
+    "slotsStay": 73.4,
+    "calmDrive": 74.25,
+    "coneCatches": 75.3,
+    "compare": 77.4,
+    "match": 78.75,
+    "chaseAgain": 79.3
+   },
+   "onScreenText": "نفس الطوموبيل = يعرفك",
+   "sfx": [
+    "tick-roll",
+    "lock",
+    "steps",
+    "scan",
+    "stamp",
+    "siren-soft"
+   ],
+   "tool": "remotion",
+   "role": "aha"
+  },
+  {
+   "id": 15,
+   "startSec": 81.27,
+   "endSec": 84.65,
+   "startFrame": 2438,
+   "endFrame": 2540,
+   "voiceover": "لهذا بدل حوايجك، وبدل الطوموبيل ولا لونها.",
+   "component": "HudBreakMatch",
+   "props": {
+    "era": "GTA 6"
+   },
+   "events": {
+    "shirtStrike": 81.3,
+    "carStrike": 82.45,
+    "colourSwatch": 83.4,
+    "noMatch": 84.0
+   },
+   "onScreenText": "بدل حوايجك والطوموبيل",
+   "sfx": [
+    "strike",
+    "strike",
+    "ding"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 16,
+   "startSec": 84.65,
+   "endSec": 92.4,
+   "startFrame": 2540,
+   "endFrame": 2772,
+   "voiceover": "وزيد الشهود: حتى NPC عادي في الشارع، يشوفك تدير مشكل، يقدر يعيط للبوليس. هكذا البوليس يعرف عليك من غير ما يشوفك.",
+   "component": "MapWitness",
+   "props": {
+    "era": "GTA 6"
+   },
+   "events": {
+    "witnessTag": 84.95,
+    "npc": 85.9,
+    "trouble": 87.1,
+    "callLine": 88.5,
+    "pinAppears": 89.95,
+    "stamp": 91.1
+   },
+   "onScreenText": "الشاهد يعيط 📞",
+   "sfx": [
+    "pop",
+    "pop",
+    "hit",
+    "draw",
+    "pop",
+    "stamp"
+   ],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 17,
+   "startSec": 92.4,
+   "endSec": 98.56,
+   "startFrame": 2772,
+   "endFrame": 2957,
+   "voiceover": "إذن البوليس في GTA ماشي ذكي ياسر. والفرق بين GTA 5 وGTA 6 ماشي في الذكاء... في الذاكرة.",
+   "component": "RecapCard",
+   "props": {
+    "hud": false,
+    "rows": [
+     "عينين: vision cone",
+     "قواعد: patrol · chase · search",
+     "ذاكرة: آخر بلاصة / ملف"
+    ]
+   },
+   "events": {
+    "card": 92.4,
+    "rows": 92.8,
+    "notSmart": 94.2,
+    "columns": 94.85,
+    "sameBrain": 96.8,
+    "memoryRow": 97.55
+   },
+   "onScreenText": "الفرق: الذاكرة",
+   "sfx": [
+    "whoosh-short",
+    "pop",
+    "pop",
+    "pop",
+    "strike",
+    "ding"
+   ],
+   "tool": "remotion",
+   "role": "save frame"
+  },
+  {
+   "id": 18,
+   "startSec": 98.56,
+   "endSec": 101.56,
+   "startFrame": 2957,
+   "endFrame": 3047,
+   "voiceover": "ابعث الفيديو لصاحبك اللي ديما يجيب 5 نجوم.",
+   "component": "ShareBeat",
+   "props": {
+    "pips": 5
+   },
+   "events": {
+    "text": 98.55,
+    "sendIcon": 99.3,
+    "pipsFill": 100.55
+   },
+   "onScreenText": "لصاحبك مول النجوم ⭐",
+   "sfx": [
+    "whoosh-short",
+    "pop"
+   ],
+   "tool": "remotion",
+   "role": "share"
+  },
+  {
+   "id": 19,
+   "startSec": 101.56,
+   "endSec": 105.6,
+   "startFrame": 3047,
+   "endFrame": 3168,
+   "voiceover": "وانت، 6 نجوم وراك: تهرب ولا تبدل حوايجك؟",
+   "component": "PollQuestion",
+   "props": {
+    "pips": 6,
+    "options": [
+     "نهرب",
+     "نبدل حوايجي"
+    ]
+   },
+   "events": {
+    "question": 101.55,
+    "pips": 102.4,
+    "optA": 103.3,
+    "optB": 103.75
+   },
+   "onScreenText": "تهرب ولا تبدل حوايجك؟",
+   "sfx": [
+    "pop",
+    "tick-roll",
+    "pop",
+    "pop"
+   ],
+   "tool": "remotion",
+   "role": "comment prompt"
+  },
+  {
+   "id": 20,
+   "startSec": 105.6,
+   "endSec": 107.98,
+   "startFrame": 3168,
+   "endFrame": 3239,
+   "voiceover": "(silence; script line 12 was not recorded)",
+   "component": "EndCard",
+   "props": {
+    "shared": true
+   },
+   "events": {
+    "endCard": 105.6
+   },
+   "onScreenText": "Runtime.tech",
+   "sfx": [
+    "whoosh"
+   ],
+   "tool": "remotion",
+   "role": "follow CTA"
+  }
+ ]
+}

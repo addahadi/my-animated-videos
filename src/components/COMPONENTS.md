@@ -99,8 +99,20 @@ Audio: `src/lib/sfx.tsx` (`SfxTrack`, `SFX_FILES`) plays files from `public/sfx/
 | `IconDisc` | world/Panel.tsx | `size`, `p`, `x`, `y`, icon children | round Report card for a panel (panels use `GridCanvas`) |
 | `TopCaption` | world/TopCaption.tsx | `pages: KeyPage[]` (words with `key: true` get the yellow chip), `hidden` | mount once at composition level instead of `CaptionPill` |
 | `GaugeIcon`, `PhonePin` | world/Glyphs.tsx | `needle` / `size`, `pin` | slot and panel glyphs |
+| `CarGlyph`, `SoundGlyph` | world/Glyphs.tsx | `size`, `color`, `fill` | car (side view) and hearing glyphs for slots and cards |
+| `VisionCone` | world/Sensors.tsx | `x`, `y`, `angle`, `length`, `spread`, `p`, `pulse`, `alert` (red) | an agent's field of view (blue wedge, dashed edge): `<VisionCone x={cop.x} y={cop.y} angle={90} length={380} p={drawP} />` |
+| `HearingRing` | world/Sensors.tsx | `x`, `y`, `r`, `p`, `pulse` | dashed hearing / sensor range |
+| `StateBadge` | world/Sensors.tsx | `x`, `y`, `text`, `tone: ink/red/blue/yellow/green`, `p`, `zoom` (cam scale) | PATROL / CHASE / SEARCH pill above a token |
+| `GhostCar` | world/Sensors.tsx | `x`, `y`, `angle`, `p`, `fade`, `zoom` | "last seen here": dashed car outline + pin |
+| `EraChip` | world/Hud.tsx | `text`, `p`, `flash` | small HUD chip left of the meter (`GTA 5` / `GTA 6`, mode, version) |
+| `EvidenceBoard` | world/Boards.tsx | `x`, `y`, `width`, `height`, `title`, `label`, `p`, `subject`, `items [{icon,label,x,y,p,rotate,string}]`, `grow`, `count` | "file about you": folder card, pinned items, red strings |
+| `PollCard` | world/Boards.tsx | `x`, `y`, `width`, `question`, `p`, `options [{tag,label,tone,p,icon}]` | comment question with A/B options |
 
-Not built yet (listed in `plans/style-world.md` section 5, build them the first time a plan needs them): `EvidenceBoard`, `PollCard`.
+## Diagrams shared by both styles
+
+| Component | File | Props (main) | Example |
+|---|---|---|---|
+| `StateMachine` | StateMachine.tsx | `states [{id,label,sub,x,y,tone,icon,p,on,dim}]`, `arrows [{from,to,label,p,bend,hl}]`, `cardW`, `cardH` | state cards that light one at a time + labelled arrows that draw (game AI, traffic light, order status) |
 Example of everything together: `src/videos/world-style-demo/` (composition `WorldStyleDemo`).
 
 ## Carousels (photo posts)

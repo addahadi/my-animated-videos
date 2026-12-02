@@ -1,5 +1,5 @@
 import React from 'react';
-import { arabic } from '../../fonts';
+import { arabic, mono as monoFont } from '../../fonts';
 import { theme } from '../../theme';
 import { world } from '../../theme-world';
 
@@ -184,5 +184,38 @@ export const ZoneOverlay: React.FC<{ x: number; y: number; w: number; h: number;
     >
       {label}
     </div>
+  </div>
+);
+
+/**
+ * Small era / mode chip for the HUD (ink pill, Latin mono text), left of the level meter.
+ * `flash` 0..1 turns it yellow for a moment (use on a change).
+ */
+export const EraChip: React.FC<{ text: string; p?: number; flash?: number; x?: number; y?: number }> = ({ text, p = 1, flash = 0, x = 168, y = world.layout.hudY }) => (
+  <div
+    style={{
+      position: 'absolute',
+      left: x,
+      top: y - 24,
+      height: 48,
+      padding: '0 18px',
+      borderRadius: 12,
+      background: flash > 0.01 ? `color-mix(in srgb, ${theme.accent.yellow} ${Math.round(flash * 100)}%, ${H.on})` : H.on,
+      border: `3px solid ${H.stroke}`,
+      boxSizing: 'border-box',
+      boxShadow: '3px 4px 0 rgba(11,15,21,0.15)',
+      display: 'flex',
+      alignItems: 'center',
+      fontFamily: monoFont,
+      fontWeight: 800,
+      fontSize: 24,
+      letterSpacing: '0.08em',
+      color: flash > 0.5 ? H.on : '#F4F4F0',
+      whiteSpace: 'nowrap',
+      opacity: Math.min(1, p * 2),
+      scale: `${0.7 + 0.3 * Math.min(p, 1.1)}`,
+    }}
+  >
+    {text}
   </div>
 );

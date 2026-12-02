@@ -1,0 +1,76 @@
+{
+  "file": "videos/GTA_Police/narration-master.wav",
+  "samples": 5183040,
+  "durationSec": 107.98,
+  "speechEndSec": 104.98,
+  "tailSec": 3.0,
+  "unusedTakes": [],
+  "notRecorded": [
+    "script line 12"
+  ],
+  "narrationEdit": [
+    {
+      "clip": "audio1.ogg",
+      "srcInSec": 2.28,
+      "srcOutSec": 14.62,
+      "masterStartSec": 0.0,
+      "masterEndSec": 12.34
+    },
+    {
+      "clip": "audio2.ogg",
+      "srcInSec": 1.28,
+      "srcOutSec": 15.62,
+      "masterStartSec": 12.59,
+      "masterEndSec": 26.93
+    },
+    {
+      "clip": "audio3.ogg",
+      "srcInSec": 1.64,
+      "srcOutSec": 17.86,
+      "masterStartSec": 27.18,
+      "masterEndSec": 43.4
+    },
+    {
+      "clip": "audio4.ogg",
+      "srcInSec": 1.68,
+      "srcOutSec": 14.46,
+      "masterStartSec": 43.65,
+      "masterEndSec": 56.43
+    },
+    {
+      "clip": "audio5.ogg",
+      "srcInSec": 1.8,
+      "srcOutSec": 17.14,
+      "masterStartSec": 56.88,
+      "masterEndSec": 72.22
+    },
+    {
+      "clip": "audio6ogg.ogg",
+      "srcInSec": 1.26,
+      "srcOutSec": 13.32,
+      "masterStartSec": 72.47,
+      "masterEndSec": 84.53
+    },
+    {
+      "clip": "audio7.ogg",
+      "srcInSec": 1.58,
+      "srcOutSec": 9.02,
+      "masterStartSec": 84.78,
+      "masterEndSec": 92.22
+    },
+    {
+      "clip": "audio8.ogg",
+      "srcInSec": 0.86,
+      "srcOutSec": 9.7,
+      "masterStartSec": 92.57,
+      "masterEndSec": 101.41
+    },
+    {
+      "clip": "audio9.ogg",
+      "srcInSec": 1.05,
+      "srcOutSec": 4.32,
+      "masterStartSec": 101.71,
+      "masterEndSec": 104.98
+    }
+  ]
+}

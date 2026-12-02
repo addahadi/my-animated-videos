@@ -1,0 +1,2096 @@
+{
+ "approximate": true,
+ "pages": [
+  {
+   "scene": 1,
+   "startMs": 120,
+   "endMs": 1713,
+   "words": [
+    {
+     "text": "البوليس",
+     "startMs": 120,
+     "endMs": 671
+    },
+    {
+     "text": "في",
+     "startMs": 671,
+     "endMs": 916
+    },
+    {
+     "text": "⁦GTA 6⁩",
+     "startMs": 916,
+     "endMs": 1284
+    },
+    {
+     "text": "يتفكر",
+     "startMs": 1284,
+     "endMs": 1713
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "startMs": 1713,
+   "endMs": 2080,
+   "words": [
+    {
+     "text": "وجهك.",
+     "startMs": 1713,
+     "endMs": 2080,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "startMs": 2080,
+   "endMs": 3260,
+   "words": [
+    {
+     "text": "بصح",
+     "startMs": 2080,
+     "endMs": 2898
+    },
+    {
+     "text": "كيفاش؟",
+     "startMs": 2898,
+     "endMs": 3260
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 3900,
+   "endMs": 4410,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 3900,
+     "endMs": 4104
+    },
+    {
+     "text": "⁦GTA 5⁩،",
+     "startMs": 4104,
+     "endMs": 4410
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 4410,
+   "endMs": 5023,
+   "words": [
+    {
+     "text": "تهرب",
+     "startMs": 4410,
+     "endMs": 4717
+    },
+    {
+     "text": "شوية،",
+     "startMs": 4717,
+     "endMs": 5023
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 5023,
+   "endMs": 5789,
+   "words": [
+    {
+     "text": "يغيبو",
+     "startMs": 5023,
+     "endMs": 5380
+    },
+    {
+     "text": "النجوم،",
+     "startMs": 5380,
+     "endMs": 5789
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 5789,
+   "endMs": 7014,
+   "words": [
+    {
+     "text": "وينساوك",
+     "startMs": 5789,
+     "endMs": 6248
+    },
+    {
+     "text": "كأنك",
+     "startMs": 6248,
+     "endMs": 6554
+    },
+    {
+     "text": "ما",
+     "startMs": 6554,
+     "endMs": 6759
+    },
+    {
+     "text": "درت",
+     "startMs": 6759,
+     "endMs": 7014
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 7014,
+   "endMs": 7320,
+   "words": [
+    {
+     "text": "والو.",
+     "startMs": 7014,
+     "endMs": 7320
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 7920,
+   "endMs": 8960,
+   "words": [
+    {
+     "text": "باش",
+     "startMs": 7920,
+     "endMs": 8146
+    },
+    {
+     "text": "نفهمو",
+     "startMs": 8146,
+     "endMs": 8463
+    },
+    {
+     "text": "واش",
+     "startMs": 8463,
+     "endMs": 8689
+    },
+    {
+     "text": "تبدل،",
+     "startMs": 8689,
+     "endMs": 8960,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 8960,
+   "endMs": 10222,
+   "words": [
+    {
+     "text": "خلينا",
+     "startMs": 8960,
+     "endMs": 9406
+    },
+    {
+     "text": "نشوفو",
+     "startMs": 9406,
+     "endMs": 9692
+    },
+    {
+     "text": "كيفاش",
+     "startMs": 9692,
+     "endMs": 9978
+    },
+    {
+     "text": "يخمم",
+     "startMs": 9978,
+     "endMs": 10222,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 10222,
+   "endMs": 11080,
+   "words": [
+    {
+     "text": "البوليس",
+     "startMs": 10222,
+     "endMs": 10590
+    },
+    {
+     "text": "في",
+     "startMs": 10590,
+     "endMs": 10753
+    },
+    {
+     "text": "اللعبة،",
+     "startMs": 10753,
+     "endMs": 11080
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 11080,
+   "endMs": 12040,
+   "words": [
+    {
+     "text": "بشكل",
+     "startMs": 11080,
+     "endMs": 11750
+    },
+    {
+     "text": "مبسط.",
+     "startMs": 11750,
+     "endMs": 12040
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 13300,
+   "endMs": 13806,
+   "words": [
+    {
+     "text": "أول",
+     "startMs": 13300,
+     "endMs": 13530
+    },
+    {
+     "text": "حاجة:",
+     "startMs": 13530,
+     "endMs": 13806
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 13806,
+   "endMs": 14680,
+   "words": [
+    {
+     "text": "واش",
+     "startMs": 13806,
+     "endMs": 14036
+    },
+    {
+     "text": "يشوف",
+     "startMs": 14036,
+     "endMs": 14312
+    },
+    {
+     "text": "الشرطي؟",
+     "startMs": 14312,
+     "endMs": 14680
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 14680,
+   "endMs": 15960,
+   "words": [
+    {
+     "text": "قدامو",
+     "startMs": 14680,
+     "endMs": 15379
+    },
+    {
+     "text": "كاين",
+     "startMs": 15379,
+     "endMs": 15669
+    },
+    {
+     "text": "مثلث،",
+     "startMs": 15669,
+     "endMs": 15960,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 15960,
+   "endMs": 16876,
+   "words": [
+    {
+     "text": "هذا",
+     "startMs": 15960,
+     "endMs": 16347
+    },
+    {
+     "text": "هو",
+     "startMs": 16347,
+     "endMs": 16465
+    },
+    {
+     "text": "المجال",
+     "startMs": 16465,
+     "endMs": 16700
+    },
+    {
+     "text": "اللي",
+     "startMs": 16700,
+     "endMs": 16876
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 16876,
+   "endMs": 17200,
+   "words": [
+    {
+     "text": "يشوف",
+     "startMs": 16876,
+     "endMs": 17053
+    },
+    {
+     "text": "فيه،",
+     "startMs": 17053,
+     "endMs": 17200
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 17200,
+   "endMs": 18100,
+   "words": [
+    {
+     "text": "اسمو",
+     "startMs": 17200,
+     "endMs": 17633
+    },
+    {
+     "text": "⁦vision cone⁩.",
+     "startMs": 17633,
+     "endMs": 18100,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 18660,
+   "endMs": 19660,
+   "words": [
+    {
+     "text": "وزيد",
+     "startMs": 18660,
+     "endMs": 19160
+    },
+    {
+     "text": "يسمع:",
+     "startMs": 19160,
+     "endMs": 19660,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 19660,
+   "endMs": 21105,
+   "words": [
+    {
+     "text": "إذا",
+     "startMs": 19660,
+     "endMs": 20303
+    },
+    {
+     "text": "تيريت",
+     "startMs": 20303,
+     "endMs": 20615
+    },
+    {
+     "text": "قريب",
+     "startMs": 20615,
+     "endMs": 20882
+    },
+    {
+     "text": "منو،",
+     "startMs": 20882,
+     "endMs": 21105
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 21105,
+   "endMs": 21908,
+   "words": [
+    {
+     "text": "يجي",
+     "startMs": 21105,
+     "endMs": 21328
+    },
+    {
+     "text": "حتى",
+     "startMs": 21328,
+     "endMs": 21551
+    },
+    {
+     "text": "لو",
+     "startMs": 21551,
+     "endMs": 21730
+    },
+    {
+     "text": "ما",
+     "startMs": 21730,
+     "endMs": 21908
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 21908,
+   "endMs": 22220,
+   "words": [
+    {
+     "text": "شافكش.",
+     "startMs": 21908,
+     "endMs": 22220
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 22700,
+   "endMs": 23838,
+   "words": [
+    {
+     "text": "وفي",
+     "startMs": 22700,
+     "endMs": 22919
+    },
+    {
+     "text": "⁦GTA 5⁩",
+     "startMs": 22919,
+     "endMs": 23181
+    },
+    {
+     "text": "هاد",
+     "startMs": 23181,
+     "endMs": 23400
+    },
+    {
+     "text": "المثلثات",
+     "startMs": 23400,
+     "endMs": 23838
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 23838,
+   "endMs": 24800,
+   "words": [
+    {
+     "text": "تبانلك",
+     "startMs": 23838,
+     "endMs": 24188
+    },
+    {
+     "text": "في",
+     "startMs": 24188,
+     "endMs": 24362
+    },
+    {
+     "text": "الـradar.",
+     "startMs": 24362,
+     "endMs": 24800,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 24800,
+   "endMs": 26219,
+   "words": [
+    {
+     "text": "ما",
+     "startMs": 24800,
+     "endMs": 25399
+    },
+    {
+     "text": "دخلتش",
+     "startMs": 25399,
+     "endMs": 25781
+    },
+    {
+     "text": "للمثلث؟",
+     "startMs": 25781,
+     "endMs": 26219
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 26219,
+   "endMs": 26820,
+   "words": [
+    {
+     "text": "ما",
+     "startMs": 26219,
+     "endMs": 26437
+    },
+    {
+     "text": "شافكش.",
+     "startMs": 26437,
+     "endMs": 26820
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 27300,
+   "endMs": 28426,
+   "words": [
+    {
+     "text": "بصح",
+     "startMs": 27300,
+     "endMs": 27545
+    },
+    {
+     "text": "كيفاش",
+     "startMs": 27545,
+     "endMs": 27888
+    },
+    {
+     "text": "يقرر",
+     "startMs": 27888,
+     "endMs": 28181
+    },
+    {
+     "text": "واش",
+     "startMs": 28181,
+     "endMs": 28426
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 28426,
+   "endMs": 28720,
+   "words": [
+    {
+     "text": "يدير؟",
+     "startMs": 28426,
+     "endMs": 28720
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 28720,
+   "endMs": 29820,
+   "words": [
+    {
+     "text": "كيما",
+     "startMs": 28720,
+     "endMs": 29300
+    },
+    {
+     "text": "بزاف",
+     "startMs": 29300,
+     "endMs": 29540
+    },
+    {
+     "text": "ألعاب،",
+     "startMs": 29540,
+     "endMs": 29820
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 29820,
+   "endMs": 30580,
+   "words": [
+    {
+     "text": "كاين",
+     "startMs": 29820,
+     "endMs": 30060
+    },
+    {
+     "text": "حاجة",
+     "startMs": 30060,
+     "endMs": 30300
+    },
+    {
+     "text": "اسمها",
+     "startMs": 30300,
+     "endMs": 30580
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 30580,
+   "endMs": 31140,
+   "words": [
+    {
+     "text": "⁦state machine⁩.",
+     "startMs": 30580,
+     "endMs": 31140,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 31140,
+   "endMs": 32204,
+   "words": [
+    {
+     "text": "بشكل",
+     "startMs": 31140,
+     "endMs": 31962
+    },
+    {
+     "text": "مبسط،",
+     "startMs": 31962,
+     "endMs": 32204
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 32204,
+   "endMs": 33172,
+   "words": [
+    {
+     "text": "الشرطي",
+     "startMs": 32204,
+     "endMs": 32527
+    },
+    {
+     "text": "ديما",
+     "startMs": 32527,
+     "endMs": 32769
+    },
+    {
+     "text": "يكون",
+     "startMs": 32769,
+     "endMs": 33011
+    },
+    {
+     "text": "في",
+     "startMs": 33011,
+     "endMs": 33172
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 33172,
+   "endMs": 34100,
+   "words": [
+    {
+     "text": "حالة",
+     "startMs": 33172,
+     "endMs": 33414
+    },
+    {
+     "text": "وحدة",
+     "startMs": 33414,
+     "endMs": 33656
+    },
+    {
+     "text": "من",
+     "startMs": 33656,
+     "endMs": 33818
+    },
+    {
+     "text": "ثلاثة.",
+     "startMs": 33818,
+     "endMs": 34100
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 34800,
+   "endMs": 35440,
+   "words": [
+    {
+     "text": "ما",
+     "startMs": 34800,
+     "endMs": 34960
+    },
+    {
+     "text": "كاين",
+     "startMs": 34960,
+     "endMs": 35200
+    },
+    {
+     "text": "والو؟",
+     "startMs": 35200,
+     "endMs": 35440
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 35440,
+   "endMs": 36160,
+   "words": [
+    {
+     "text": "يدور",
+     "startMs": 35440,
+     "endMs": 35680
+    },
+    {
+     "text": "في",
+     "startMs": 35680,
+     "endMs": 35840
+    },
+    {
+     "text": "الحومة:",
+     "startMs": 35840,
+     "endMs": 36160
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 36160,
+   "endMs": 36480,
+   "words": [
+    {
+     "text": "patrol.",
+     "startMs": 36160,
+     "endMs": 36480,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 36480,
+   "endMs": 37288,
+   "words": [
+    {
+     "text": "شافك؟",
+     "startMs": 36480,
+     "endMs": 37288
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 37288,
+   "endMs": 37624,
+   "words": [
+    {
+     "text": "يتبعك:",
+     "startMs": 37288,
+     "endMs": 37624
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 37624,
+   "endMs": 37960,
+   "words": [
+    {
+     "text": "chase.",
+     "startMs": 37624,
+     "endMs": 37960,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 37960,
+   "endMs": 38769,
+   "words": [
+    {
+     "text": "ضيعك؟",
+     "startMs": 37960,
+     "endMs": 38769
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 38769,
+   "endMs": 39268,
+   "words": [
+    {
+     "text": "يقلب",
+     "startMs": 38769,
+     "endMs": 39018
+    },
+    {
+     "text": "عليك:",
+     "startMs": 39018,
+     "endMs": 39268
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 39268,
+   "endMs": 39600,
+   "words": [
+    {
+     "text": "search.",
+     "startMs": 39268,
+     "endMs": 39600,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 39600,
+   "endMs": 40940,
+   "words": [
+    {
+     "text": "وكل",
+     "startMs": 39600,
+     "endMs": 40300
+    },
+    {
+     "text": "ما",
+     "startMs": 40300,
+     "endMs": 40460
+    },
+    {
+     "text": "تصرا",
+     "startMs": 40460,
+     "endMs": 40700
+    },
+    {
+     "text": "حاجة،",
+     "startMs": 40700,
+     "endMs": 40940
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 40940,
+   "endMs": 41500,
+   "words": [
+    {
+     "text": "يبدل",
+     "startMs": 40940,
+     "endMs": 41180
+    },
+    {
+     "text": "الحالة.",
+     "startMs": 41180,
+     "endMs": 41500
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 41500,
+   "endMs": 42987,
+   "words": [
+    {
+     "text": "هذا",
+     "startMs": 41500,
+     "endMs": 42168
+    },
+    {
+     "text": "هو",
+     "startMs": 42168,
+     "endMs": 42350
+    },
+    {
+     "text": "العقل",
+     "startMs": 42350,
+     "endMs": 42668
+    },
+    {
+     "text": "نتاعو",
+     "startMs": 42668,
+     "endMs": 42987
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 42987,
+   "endMs": 43260,
+   "words": [
+    {
+     "text": "كامل.",
+     "startMs": 42987,
+     "endMs": 43260
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 43780,
+   "endMs": 44260,
+   "words": [
+    {
+     "text": "والذاكرة؟",
+     "startMs": 43780,
+     "endMs": 44260
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 44260,
+   "endMs": 44954,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 44260,
+     "endMs": 44670
+    },
+    {
+     "text": "⁦GTA 5⁩،",
+     "startMs": 44670,
+     "endMs": 44954
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 44954,
+   "endMs": 46140,
+   "words": [
+    {
+     "text": "تقريبا",
+     "startMs": 44954,
+     "endMs": 45334
+    },
+    {
+     "text": "حاجة",
+     "startMs": 45334,
+     "endMs": 45618
+    },
+    {
+     "text": "وحدة",
+     "startMs": 45618,
+     "endMs": 45903
+    },
+    {
+     "text": "برك:",
+     "startMs": 45903,
+     "endMs": 46140
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 46140,
+   "endMs": 47632,
+   "words": [
+    {
+     "text": "آخر",
+     "startMs": 46140,
+     "endMs": 46720
+    },
+    {
+     "text": "بلاصة",
+     "startMs": 46720,
+     "endMs": 47056
+    },
+    {
+     "text": "شافك",
+     "startMs": 47056,
+     "endMs": 47344
+    },
+    {
+     "text": "فيها،",
+     "startMs": 47344,
+     "endMs": 47632
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 47632,
+   "endMs": 47968,
+   "words": [
+    {
+     "text": "اسمها",
+     "startMs": 47632,
+     "endMs": 47968
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 47968,
+   "endMs": 48880,
+   "words": [
+    {
+     "text": "⁦last known position⁩.",
+     "startMs": 47968,
+     "endMs": 48880,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 48880,
+   "endMs": 50387,
+   "words": [
+    {
+     "text": "البوليس",
+     "startMs": 48880,
+     "endMs": 49792
+    },
+    {
+     "text": "يقلب",
+     "startMs": 49792,
+     "endMs": 50067
+    },
+    {
+     "text": "حولها،",
+     "startMs": 50067,
+     "endMs": 50387
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 50387,
+   "endMs": 51120,
+   "words": [
+    {
+     "text": "والنجوم",
+     "startMs": 50387,
+     "endMs": 50799
+    },
+    {
+     "text": "يرمشو.",
+     "startMs": 50799,
+     "endMs": 51120
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 51580,
+   "endMs": 52720,
+   "words": [
+    {
+     "text": "وإذا",
+     "startMs": 51580,
+     "endMs": 51865
+    },
+    {
+     "text": "بعدت",
+     "startMs": 51865,
+     "endMs": 52150
+    },
+    {
+     "text": "وما",
+     "startMs": 52150,
+     "endMs": 52388
+    },
+    {
+     "text": "شافكش",
+     "startMs": 52388,
+     "endMs": 52720
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 52720,
+   "endMs": 53480,
+   "words": [
+    {
+     "text": "حتى",
+     "startMs": 52720,
+     "endMs": 52958
+    },
+    {
+     "text": "واحد",
+     "startMs": 52958,
+     "endMs": 53242
+    },
+    {
+     "text": "مدة،",
+     "startMs": 53242,
+     "endMs": 53480
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 53480,
+   "endMs": 55168,
+   "words": [
+    {
+     "text": "يرجع",
+     "startMs": 53480,
+     "endMs": 54313
+    },
+    {
+     "text": "لـpatrol،",
+     "startMs": 54313,
+     "endMs": 55168
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 55168,
+   "endMs": 56280,
+   "words": [
+    {
+     "text": "وكلش",
+     "startMs": 55168,
+     "endMs": 55681
+    },
+    {
+     "text": "يتمسح.",
+     "startMs": 55681,
+     "endMs": 56280,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 57100,
+   "endMs": 58167,
+   "words": [
+    {
+     "text": "وهنا",
+     "startMs": 57100,
+     "endMs": 57456
+    },
+    {
+     "text": "⁦GTA 6⁩",
+     "startMs": 57456,
+     "endMs": 57811
+    },
+    {
+     "text": "بدلت",
+     "startMs": 57811,
+     "endMs": 58167
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 58167,
+   "endMs": 58700,
+   "words": [
+    {
+     "text": "القاعدة.",
+     "startMs": 58167,
+     "endMs": 58700,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 59100,
+   "endMs": 60190,
+   "words": [
+    {
+     "text": "تحت",
+     "startMs": 59100,
+     "endMs": 59310
+    },
+    {
+     "text": "النجوم",
+     "startMs": 59310,
+     "endMs": 59645
+    },
+    {
+     "text": "ولاو",
+     "startMs": 59645,
+     "endMs": 59896
+    },
+    {
+     "text": "يبانو",
+     "startMs": 59896,
+     "endMs": 60190
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 60190,
+   "endMs": 61104,
+   "words": [
+    {
+     "text": "icons",
+     "startMs": 60190,
+     "endMs": 60483,
+     "key": true
+    },
+    {
+     "text": "صغار",
+     "startMs": 60483,
+     "endMs": 60895
+    },
+    {
+     "text": "حمر:",
+     "startMs": 60895,
+     "endMs": 61104
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 61104,
+   "endMs": 61440,
+   "words": [
+    {
+     "text": "كاميرا،",
+     "startMs": 61104,
+     "endMs": 61440
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 61440,
+   "endMs": 61649,
+   "words": [
+    {
+     "text": "وجه،",
+     "startMs": 61440,
+     "endMs": 61649
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 61649,
+   "endMs": 61943,
+   "words": [
+    {
+     "text": "حوايج،",
+     "startMs": 61649,
+     "endMs": 61943
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 61943,
+   "endMs": 62320,
+   "words": [
+    {
+     "text": "طوموبيل.",
+     "startMs": 61943,
+     "endMs": 62320
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 62320,
+   "endMs": 63450,
+   "words": [
+    {
+     "text": "كل",
+     "startMs": 62320,
+     "endMs": 62932
+    },
+    {
+     "text": "واحد",
+     "startMs": 62932,
+     "endMs": 63191
+    },
+    {
+     "text": "فيهم،",
+     "startMs": 63191,
+     "endMs": 63450
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 63450,
+   "endMs": 64700,
+   "words": [
+    {
+     "text": "حاجة",
+     "startMs": 63450,
+     "endMs": 63708
+    },
+    {
+     "text": "البوليس",
+     "startMs": 63708,
+     "endMs": 64096
+    },
+    {
+     "text": "يعرفها",
+     "startMs": 64096,
+     "endMs": 64441
+    },
+    {
+     "text": "عليك.",
+     "startMs": 64441,
+     "endMs": 64700
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 65320,
+   "endMs": 65900,
+   "words": [
+    {
+     "text": "بشكل",
+     "startMs": 65320,
+     "endMs": 65610
+    },
+    {
+     "text": "مبسط،",
+     "startMs": 65610,
+     "endMs": 65900
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 65900,
+   "endMs": 67167,
+   "words": [
+    {
+     "text": "اللعبة",
+     "startMs": 65900,
+     "endMs": 66441
+    },
+    {
+     "text": "ولات",
+     "startMs": 66441,
+     "endMs": 66697
+    },
+    {
+     "text": "تحل",
+     "startMs": 66697,
+     "endMs": 66911
+    },
+    {
+     "text": "عليك",
+     "startMs": 66911,
+     "endMs": 67167
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 67167,
+   "endMs": 67380,
+   "words": [
+    {
+     "text": "ملف.",
+     "startMs": 67167,
+     "endMs": 67380,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 67380,
+   "endMs": 68786,
+   "words": [
+    {
+     "text": "صورتك",
+     "startMs": 67380,
+     "endMs": 68314
+    },
+    {
+     "text": "كاميرا؟",
+     "startMs": 68314,
+     "endMs": 68786
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 68786,
+   "endMs": 69200,
+   "words": [
+    {
+     "text": "تتسجل.",
+     "startMs": 68786,
+     "endMs": 69200
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 69200,
+   "endMs": 70869,
+   "words": [
+    {
+     "text": "شافك",
+     "startMs": 69200,
+     "endMs": 69929
+    },
+    {
+     "text": "شرطي",
+     "startMs": 69929,
+     "endMs": 70197
+    },
+    {
+     "text": "بهاد",
+     "startMs": 70197,
+     "endMs": 70466
+    },
+    {
+     "text": "الحوايج؟",
+     "startMs": 70466,
+     "endMs": 70869
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 70869,
+   "endMs": 71720,
+   "words": [
+    {
+     "text": "يتسجلو",
+     "startMs": 70869,
+     "endMs": 71227
+    },
+    {
+     "text": "حتى",
+     "startMs": 71227,
+     "endMs": 71451
+    },
+    {
+     "text": "هوما.",
+     "startMs": 71451,
+     "endMs": 71720
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 72600,
+   "endMs": 73612,
+   "words": [
+    {
+     "text": "والملف",
+     "startMs": 72600,
+     "endMs": 72924
+    },
+    {
+     "text": "هذا",
+     "startMs": 72924,
+     "endMs": 73126
+    },
+    {
+     "text": "ما",
+     "startMs": 73126,
+     "endMs": 73288
+    },
+    {
+     "text": "يتمسحش",
+     "startMs": 73288,
+     "endMs": 73612,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 73612,
+   "endMs": 74340,
+   "words": [
+    {
+     "text": "كي",
+     "startMs": 73612,
+     "endMs": 73773
+    },
+    {
+     "text": "تغيب",
+     "startMs": 73773,
+     "endMs": 74016
+    },
+    {
+     "text": "النجوم.",
+     "startMs": 74016,
+     "endMs": 74340
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 74340,
+   "endMs": 75476,
+   "words": [
+    {
+     "text": "حتى",
+     "startMs": 74340,
+     "endMs": 74849
+    },
+    {
+     "text": "بعد",
+     "startMs": 74849,
+     "endMs": 75058
+    },
+    {
+     "text": "ما",
+     "startMs": 75058,
+     "endMs": 75225
+    },
+    {
+     "text": "تهرب،",
+     "startMs": 75225,
+     "endMs": 75476
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 75476,
+   "endMs": 76766,
+   "words": [
+    {
+     "text": "شرطي",
+     "startMs": 75476,
+     "endMs": 75847
+    },
+    {
+     "text": "يشوف",
+     "startMs": 75847,
+     "endMs": 76097
+    },
+    {
+     "text": "نفس",
+     "startMs": 76097,
+     "endMs": 76306
+    },
+    {
+     "text": "الطوموبيل",
+     "startMs": 76306,
+     "endMs": 76766
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 76766,
+   "endMs": 77560,
+   "words": [
+    {
+     "text": "ولا",
+     "startMs": 76766,
+     "endMs": 76975
+    },
+    {
+     "text": "نفس",
+     "startMs": 76975,
+     "endMs": 77184
+    },
+    {
+     "text": "الحوايج،",
+     "startMs": 77184,
+     "endMs": 77560
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 77560,
+   "endMs": 79380,
+   "words": [
+    {
+     "text": "يقارن",
+     "startMs": 77560,
+     "endMs": 78549
+    },
+    {
+     "text": "مع",
+     "startMs": 78549,
+     "endMs": 78851
+    },
+    {
+     "text": "الملف…",
+     "startMs": 78851,
+     "endMs": 79380
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 79380,
+   "endMs": 80134,
+   "words": [
+    {
+     "text": "ويعرفك،",
+     "startMs": 79380,
+     "endMs": 80134,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 80134,
+   "endMs": 81020,
+   "words": [
+    {
+     "text": "والمطاردة",
+     "startMs": 80134,
+     "endMs": 80675
+    },
+    {
+     "text": "تعاود.",
+     "startMs": 80675,
+     "endMs": 81020
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "startMs": 81480,
+   "endMs": 82500,
+   "words": [
+    {
+     "text": "لهذا",
+     "startMs": 81480,
+     "endMs": 81802
+    },
+    {
+     "text": "بدل",
+     "startMs": 81802,
+     "endMs": 82071
+    },
+    {
+     "text": "حوايجك،",
+     "startMs": 82071,
+     "endMs": 82500,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "startMs": 82500,
+   "endMs": 84380,
+   "words": [
+    {
+     "text": "وبدل",
+     "startMs": 82500,
+     "endMs": 83190
+    },
+    {
+     "text": "الطوموبيل",
+     "startMs": 83190,
+     "endMs": 83759
+    },
+    {
+     "text": "ولا",
+     "startMs": 83759,
+     "endMs": 84018
+    },
+    {
+     "text": "لونها.",
+     "startMs": 84018,
+     "endMs": 84380
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 84900,
+   "endMs": 85600,
+   "words": [
+    {
+     "text": "وزيد",
+     "startMs": 84900,
+     "endMs": 85200
+    },
+    {
+     "text": "الشهود:",
+     "startMs": 85200,
+     "endMs": 85600,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 85600,
+   "endMs": 86865,
+   "words": [
+    {
+     "text": "حتى",
+     "startMs": 85600,
+     "endMs": 86141
+    },
+    {
+     "text": "NPC",
+     "startMs": 86141,
+     "endMs": 86382
+    },
+    {
+     "text": "عادي",
+     "startMs": 86382,
+     "endMs": 86672
+    },
+    {
+     "text": "في",
+     "startMs": 86672,
+     "endMs": 86865
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 86865,
+   "endMs": 87251,
+   "words": [
+    {
+     "text": "الشارع،",
+     "startMs": 86865,
+     "endMs": 87251
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 87251,
+   "endMs": 88167,
+   "words": [
+    {
+     "text": "يشوفك",
+     "startMs": 87251,
+     "endMs": 87588
+    },
+    {
+     "text": "تدير",
+     "startMs": 87588,
+     "endMs": 87878
+    },
+    {
+     "text": "مشكل،",
+     "startMs": 87878,
+     "endMs": 88167
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 88167,
+   "endMs": 89300,
+   "words": [
+    {
+     "text": "يقدر",
+     "startMs": 88167,
+     "endMs": 88576
+    },
+    {
+     "text": "يعيط",
+     "startMs": 88576,
+     "endMs": 88866,
+     "key": true
+    },
+    {
+     "text": "للبوليس.",
+     "startMs": 88866,
+     "endMs": 89300
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 89300,
+   "endMs": 91183,
+   "words": [
+    {
+     "text": "هكذا",
+     "startMs": 89300,
+     "endMs": 90387
+    },
+    {
+     "text": "البوليس",
+     "startMs": 90387,
+     "endMs": 90728
+    },
+    {
+     "text": "يعرف",
+     "startMs": 90728,
+     "endMs": 90955
+    },
+    {
+     "text": "عليك",
+     "startMs": 90955,
+     "endMs": 91183
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "startMs": 91183,
+   "endMs": 91940,
+   "words": [
+    {
+     "text": "من",
+     "startMs": 91183,
+     "endMs": 91334
+    },
+    {
+     "text": "غير",
+     "startMs": 91334,
+     "endMs": 91523
+    },
+    {
+     "text": "ما",
+     "startMs": 91523,
+     "endMs": 91675
+    },
+    {
+     "text": "يشوفك.",
+     "startMs": 91675,
+     "endMs": 91940
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "startMs": 92700,
+   "endMs": 93954,
+   "words": [
+    {
+     "text": "إذن",
+     "startMs": 92700,
+     "endMs": 92972
+    },
+    {
+     "text": "البوليس",
+     "startMs": 92972,
+     "endMs": 93463
+    },
+    {
+     "text": "في",
+     "startMs": 93463,
+     "endMs": 93681
+    },
+    {
+     "text": "GTA",
+     "startMs": 93681,
+     "endMs": 93954
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "startMs": 93954,
+   "endMs": 94880,
+   "words": [
+    {
+     "text": "ماشي",
+     "startMs": 93954,
+     "endMs": 94280
+    },
+    {
+     "text": "ذكي",
+     "startMs": 94280,
+     "endMs": 94553
+    },
+    {
+     "text": "ياسر.",
+     "startMs": 94553,
+     "endMs": 94880
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "startMs": 94880,
+   "endMs": 96267,
+   "words": [
+    {
+     "text": "والفرق",
+     "startMs": 94880,
+     "endMs": 95649
+    },
+    {
+     "text": "بين",
+     "startMs": 95649,
+     "endMs": 95930
+    },
+    {
+     "text": "⁦GTA 5⁩",
+     "startMs": 95930,
+     "endMs": 96267
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "startMs": 96267,
+   "endMs": 97670,
+   "words": [
+    {
+     "text": "و⁦GTA 6⁩",
+     "startMs": 96267,
+     "endMs": 96660
+    },
+    {
+     "text": "ماشي",
+     "startMs": 96660,
+     "endMs": 96996
+    },
+    {
+     "text": "في",
+     "startMs": 96996,
+     "endMs": 97221
+    },
+    {
+     "text": "الذكاء…",
+     "startMs": 97221,
+     "endMs": 97670
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "startMs": 97670,
+   "endMs": 98400,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 97670,
+     "endMs": 97895
+    },
+    {
+     "text": "الذاكرة.",
+     "startMs": 97895,
+     "endMs": 98400,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "startMs": 99080,
+   "endMs": 100310,
+   "words": [
+    {
+     "text": "ابعث",
+     "startMs": 99080,
+     "endMs": 99334
+    },
+    {
+     "text": "الفيديو",
+     "startMs": 99334,
+     "endMs": 99716
+    },
+    {
+     "text": "لصاحبك",
+     "startMs": 99716,
+     "endMs": 100055,
+     "key": true
+    },
+    {
+     "text": "اللي",
+     "startMs": 100055,
+     "endMs": 100310
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "startMs": 100310,
+   "endMs": 101200,
+   "words": [
+    {
+     "text": "ديما",
+     "startMs": 100310,
+     "endMs": 100564
+    },
+    {
+     "text": "يجيب",
+     "startMs": 100564,
+     "endMs": 100818
+    },
+    {
+     "text": "5",
+     "startMs": 100818,
+     "endMs": 100946
+    },
+    {
+     "text": "نجوم.",
+     "startMs": 100946,
+     "endMs": 101200
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "startMs": 101860,
+   "endMs": 102200,
+   "words": [
+    {
+     "text": "وانت،",
+     "startMs": 101860,
+     "endMs": 102200
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "startMs": 102200,
+   "endMs": 103320,
+   "words": [
+    {
+     "text": "6",
+     "startMs": 102200,
+     "endMs": 102744
+    },
+    {
+     "text": "نجوم",
+     "startMs": 102744,
+     "endMs": 103032
+    },
+    {
+     "text": "وراك:",
+     "startMs": 103032,
+     "endMs": 103320
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "startMs": 103320,
+   "endMs": 104760,
+   "words": [
+    {
+     "text": "تهرب",
+     "startMs": 103320,
+     "endMs": 103909
+    },
+    {
+     "text": "ولا",
+     "startMs": 103909,
+     "endMs": 104133
+    },
+    {
+     "text": "تبدل",
+     "startMs": 104133,
+     "endMs": 104402,
+     "key": true
+    },
+    {
+     "text": "حوايجك؟",
+     "startMs": 104402,
+     "endMs": 104760,
+     "key": true
+    }
+   ]
+  }
+ ]
+}

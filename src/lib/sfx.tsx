@@ -30,6 +30,7 @@ export const SFX_FILES = {
   strike: { file: 'sfx/strike.wav', dur: 0.25 },
   ding: { file: 'sfx/ding.wav', dur: 1.5 },
   buzz: { file: 'sfx/buzz.wav', dur: 0.62 },
+  'siren-soft': { file: 'sfx/siren-soft.wav', dur: 1.8 },
 } as const;
 
 export type SfxName = keyof typeof SFX_FILES;

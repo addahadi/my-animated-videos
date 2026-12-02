@@ -39,7 +39,7 @@ export const TopCaption: React.FC<{ pages: KeyPage[]; hidden?: boolean }> = ({ p
   const rtl = page.words.some((w) => RTL.test(w.text));
   const maxW = theme.safe.contentX[1] - theme.safe.contentX[0] + 40;
   const chars = page.words.reduce((n, w) => n + w.text.length + (w.key ? 1.2 : 0), 0) + page.words.length - 1;
-  const size = Math.max(48, Math.min(c.size, (maxW - 70) / (chars * 0.56)));
+  const size = Math.max(48, Math.min(c.size, (maxW - 70) / (chars * 0.66)));
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: c.centerY - c.height / 2, height: c.height, display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
       <div

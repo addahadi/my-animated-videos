@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA Police Breakout</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f6f4; --surface:#fcfcfb; --surface-2:#f0efec; --border:#e2e1dc;
+  --text:#0b0b0b; --text-2:#52514e; --muted:#7a7974;
+  --ig:#2a78d6; --tt:#eb6834;
+  --good:#008300; --warn:#b26f00; --bad:#c93a39;
+  --grid:#e6e5e0;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#121211; --surface:#1a1a19; --surface-2:#232321; --border:#33332f;
+    --text:#f0efec; --text-2:#c3c2b7; --muted:#8f8e86;
+    --ig:#3987e5; --tt:#d95926;
+    --good:#0ca30c; --warn:#d39a2a; --bad:#e66767;
+    --grid:#2c2c29;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#121211; --surface:#1a1a19; --surface-2:#232321; --border:#33332f;
+  --text:#f0efec; --text-2:#c3c2b7; --muted:#8f8e86;
+  --ig:#3987e5; --tt:#d95926;
+  --good:#0ca30c; --warn:#d39a2a; --bad:#e66767;
+  --grid:#2c2c29;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:32px 16px 64px}
+header h1{font-size:28px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+header p{margin:0;color:var(--text-2)}
+.brand{font-weight:600;color:var(--text-2);font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:20px;margin:40px 0 4px}
+h2 + .sub{color:var(--text-2);margin:0 0 16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:24px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.tile .label{font-size:13px;color:var(--text-2)}
+.tile .pair{display:flex;gap:18px;margin-top:6px;align-items:baseline;flex-wrap:wrap}
+.tile .v{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}
+.tile .k{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px}
+.sw.ig{background:var(--ig)} .sw.tt{background:var(--tt)}
+.verdict{margin-top:24px;border-left:4px solid var(--tt);padding:14px 18px;background:var(--surface);border-radius:0 12px 12px 0;border-top:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
+.verdict strong{display:block;margin-bottom:4px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--text-2);margin-bottom:12px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px}
+svg text{fill:var(--text-2);font-size:12px}
+svg .val{fill:var(--text);font-size:11.5px;font-variant-numeric:tabular-nums}
+.chart-scroll{width:100%}
+#tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .08s;z-index:10;max-width:260px}
+#tip b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font-weight:600;color:var(--text-2);font-size:12.5px}
+.tbl{overflow-x:auto}
+.reasons{display:grid;gap:12px}
+.reason{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.reason h3{margin:0 0 6px;font-size:16px;display:flex;gap:10px;align-items:baseline}
+.reason h3 .n{color:var(--tt);font-variant-numeric:tabular-nums}
+.reason p{margin:6px 0;color:var(--text-2)}
+.reason .ev{font-size:13px;background:var(--surface-2);border-radius:8px;padding:8px 10px;color:var(--text);margin-top:8px}
+.fix{border-left:3px solid var(--good);padding-left:12px;margin-top:10px}
+.fix b{color:var(--text)}
+.tag{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--border);color:var(--text-2);white-space:nowrap}
+.tag.high{color:var(--bad);border-color:currentColor}
+.tag.med{color:var(--warn);border-color:currentColor}
+ol.plan{padding-left:20px;margin:0}
+ol.plan li{margin:8px 0}
+.kpi td:nth-child(2){color:var(--bad)} .kpi td:nth-child(3){color:var(--good);font-weight:600}
+.note{font-size:13px;color:var(--muted);margin-top:28px}
+.ar{direction:rtl;unicode-bidi:plaintext}
+@media (max-width:600px){header h1{font-size:23px}.tile .v{font-size:21px}}
+</style>
+<style>
+.tile .delta{font-size:12px;color:var(--good);margin-top:4px}
+.sw.base{background:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Runtime.tech · @runtime.elhadi</div>
+  <h1>GTA 6 police: the first video to break out on both apps</h1>
+  <p>Posted Nov 27, 2026, 18:32. Data pulled Nov 29 from the Windsor.ai Instagram and TikTok Organic connectors. It's 2 days old, so the numbers are still growing.</p>
+</header>
+
+<div class="tiles">
+  <div class="tile"><div class="label">Views</div>
+    <div class="pair"><div><div class="v">17,745</div><div class="k"><i class="sw ig"></i>Instagram</div></div>
+    <div><div class="v">19,661</div><div class="k"><i class="sw tt"></i>TikTok</div></div></div>
+    <div class="delta">About 10× your previous best on each app (1,844 IG / 1,940 TT)</div></div>
+  <div class="tile"><div class="label">Still watching at 3 seconds</div>
+    <div class="pair"><div><div class="v">77%</div><div class="k"><i class="sw ig"></i>100% − skip rate</div></div>
+    <div><div class="v">63%</div><div class="k"><i class="sw tt"></i>retention curve</div></div></div>
+    <div class="delta">Nov 19 average: 39% IG / 38% TT</div></div>
+  <div class="tile"><div class="label">Average watch time</div>
+    <div class="pair"><div><div class="v">47.5s</div><div class="k"><i class="sw ig"></i>44% of 108s</div></div>
+    <div><div class="v">31.4s</div><div class="k"><i class="sw tt"></i>29% of 108s</div></div></div>
+    <div class="delta">Nov 19 average: 11.4s IG / 10.8s TT</div></div>
+  <div class="tile"><div class="label">Saves</div>
+    <div class="pair"><div><div class="v">47</div><div class="k"><i class="sw ig"></i>Instagram</div></div>
+    <div><div class="v">72</div><div class="k"><i class="sw tt"></i>TikTok</div></div></div>
+    <div class="delta">Previous best: 15 IG (CAPTCHA) / 14 TT (BaridiMob)</div></div>
+  <div class="tile"><div class="label">New TikTok followers from this video</div>
+    <div class="pair"><div><div class="v">49</div><div class="k"><i class="sw tt"></i>TikTok</div></div></div>
+    <div class="delta">The 9 videos before it brought 16 together</div></div>
+  <div class="tile"><div class="label">Likes · shares</div>
+    <div class="pair"><div><div class="v">561 · 15</div><div class="k"><i class="sw tt"></i>TikTok</div></div>
+    <div><div class="v">31</div><div class="k"><i class="sw ig"></i>IG shares</div></div></div>
+    <div class="delta">TikTok likes on all 9 earlier videos combined: 97</div></div>
+</div>
+
+<div class="verdict">
+  <strong>The short answer</strong>
+  This video kept people watching from the first second. On Instagram only 23% skipped it in the first 3 seconds, the lowest skip rate the channel has had. On TikTok, 46% were still watching at 10 seconds, almost twice the previous video's 24%. Because of that, TikTok sent it past the first test group for the first time: <b>99% of its TikTok views came from the For You feed</b>. Instagram's daily reach went from single digits to 9,421 on the day it was posted and 4,616 the next day.<br><br>
+  One surprise: the TikTok upload was the <b>108-second main cut</b>, not a 30–50 second TikTok cut. That challenges the Nov 19 conclusion that length was the main thing holding TikTok back. The opening matters more than the length. A long video can spread on TikTok if the first 10 seconds hold.
+</div>
+
+<h2>Views for each video on each app</h2>
+<p class="sub">Every reel from the last 30 days (the Windsor trial only goes back 30 days). The Riemann carousel (34 IG / 31 TT) is left out because it's a photo post.</p>
+<div class="card">
+  <div class="legend"><span><i class="sw ig"></i>Instagram</span><span><i class="sw tt"></i>TikTok</span></div>
+  <div class="chart-scroll"><svg id="bars" width="100%" role="img" aria-label="Views per video, Instagram vs TikTok"></svg></div>
+</div>
+
+<h2>Where TikTok viewers leave</h2>
+<p class="sub">Share of TikTok viewers still watching at each second, with the scenes from the timeline underneath. The grey line is the previous video (BaridiMob, a 44 s TikTok cut) for comparison.</p>
+<div class="card">
+  <div class="legend"><span><i class="sw tt"></i>GTA 6 police (108s)</span><span><i class="sw base"></i>BaridiMob TikTok cut (44s)</span></div>
+  <svg id="ret" width="100%" role="img" aria-label="TikTok retention curve of the GTA police video"></svg>
+</div>
+
+<h2>Full data</h2>
+<p class="sub">IG skip = share of Instagram views that left in the first 3 seconds. TT full = share who watched to the end.</p>
+<div class="card tbl">
+<table id="tbl">
+  <thead><tr><th>Video</th><th>IG views</th><th>TT views</th><th>IG skip</th><th>IG avg watch</th><th>TT avg watch</th><th>TT length</th><th>TT full</th><th>IG saves</th><th>TT saves</th><th>IG shares</th><th>TT shares</th><th>TT follows</th></tr></thead>
+  <tbody></tbody>
+</table>
+</div>
+
+<h2>Why it worked</h2>
+<p class="sub">These are read from the numbers and the script. One video can't prove a cause, so treat them as the best explanation so far.</p>
+<div class="reasons">
+  <div class="reason">
+    <h3><span class="n">1</span> The topic is something the audience already lives <span class="tag high">Biggest impact</span></h3>
+    <p>GTA is something nearly every young Algerian viewer has played. The hook "البوليس في GTA 6 يتفكر وجهك" says the surprise in the first sentence, then line 2 brings up a memory every player has ("في GTA 5 تهرب شوية... وينساوك"). The previous GTA video (fake free download) used the same game but got only 1,844 / 212 views, so the game alone isn't the reason. That one was a warning; this one explains how something in the game works and gives viewers something to argue about.</p>
+    <div class="ev">93.7% of TikTok viewers are in Algeria, plus Tunisia 2.2% and Morocco 1.0%. So it spread to the right audience, not to random viewers.</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">2</span> The opening held people <span class="tag high">Biggest impact</span></h3>
+    <p>The video opens on a chase on the map with the payoff said within 3.7 s. No logo, no title card. That's the rule from the Nov 19 report, and this is the first video that fully follows it.</p>
+    <div class="ev">TikTok still watching at 1 / 4 / 10 s: GTA 80% / 59% / 46%. BaridiMob 73% / 39% / 24%. Instagram skip rate 23.4% (channel average on Nov 19: 61%).</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">3</span> The middle kept people watching, so total watch time added up <span class="tag med">Medium</span></h3>
+    <p>After the first 12 seconds the curve gets flat: about 1 viewer in 3 is still there at 30 s, 1 in 5 at 60 s. Each scene added one new visual idea (vision cone, hearing, state machine, last known position, evidence board). Instagram gave it the highest average watch time the channel has had: 47.5 s.</p>
+    <div class="ev">TikTok still watching at 30 / 60 / 90 s: 33% / 21% / 13%. Average watch time 31.4 s, the earlier videos got 6.7–17.5 s.</div>
+  </div>
+</div>
+
+<h2>Where it lost people</h2>
+<div class="reasons">
+  <div class="reason">
+    <h3><span class="n">1</span> The setup line at 7.6–12.5 s <span class="tag med">Fix next time</span></h3>
+    <p>"باش نفهمو واش تبدل، خلينا نشوفو كيفاش يخمم البوليس..." over a title panel. It's the only scene in the first half that shows nothing new, and the curve falls 52% → 42% during it, the steepest drop after the hook.</p>
+    <div class="fix"><b>Fix:</b> Go from the GTA 5 memory straight to the first mechanic (the vision cone). If the line is needed, say it over the cone appearing, not a title card.</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">2</span> Most viewers had left before the end and the comment question <span class="tag high">Fix next time</span></h3>
+    <p>At the recap card (92 s) 13% are still there. By the share line (98.6 s) 7%, by the poll question (101.6 s) 2%, and the last 2.4 s are silent. So the poll question ("تهرب ولا تبدل حوايجك؟") reached almost nobody. That's why it got 3 TikTok comments while 561 people liked it.</p>
+    <div class="fix"><b>Fix:</b> Ask the comment question around the re-hook (~57 s here), where 21% are still watching, ten times more than at 101 s. Keep the end short: recap in one line, then cut. Don't leave the silent end card.</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">3</span> Shares were lower than saves <span class="tag med">Medium</span></h3>
+    <p>People saved it (47 IG, 72 TT) but shared it less than the BaridiMob video (39 IG / 24 TT on far fewer views). The share line came at 98 s, when 7% were left. Scam warnings get forwarded to family; a gaming video gets sent to the friend you play with, but only if you ask early enough.</p>
+    <div class="fix"><b>Fix:</b> Move the "ابعثو لصاحبك اللي ديما يجيب 5 نجوم" line to right after the strongest moment (the evidence board / "the file doesn't get erased", ~75 s).</div>
+  </div>
+</div>
+
+<h2>What to do next</h2>
+<div class="card">
+<ol class="plan">
+  <li><b>Make a gaming-tech series.</b> "How the AI works in game X" is the first format that brought followers (49 on TikTok). Ideas: how NPCs in GTA 6 react to you, how a racing game decides the AI's line, how anti-cheat catches cheaters. Same World style, same hook structure.</li>
+  <li><b>Use this video's first 4 seconds as the model:</b> a moving scene from the first frame and the payoff in the first sentence.</li>
+  <li><b>Remove filler setup lines</b> like the title panel at 7.6 s.</li>
+  <li><b>Move the share line and the comment question before the 75% mark</b> in every script, and end within 3 s of the recap.</li>
+  <li><b>Test the TikTok length rule.</b> For the next gaming video, post the 30–50 s TikTok cut as the workflow says. If it spreads less than this one, the evidence leans toward posting the main cut when the opening is this strong. One video isn't enough to change the rule.</li>
+  <li><b>Pin a comment with the question</b> on this video on both apps now ("تهرب ولا تبدل حوايجك؟"). It's still spreading and the comments are almost empty.</li>
+</ol>
+</div>
+
+<p class="note">Notes on the data: TikTok reports 4,095 unique viewers against 19,661 views. Windsor says TikTok delivers that number 24–48 h late and can under-report it on high-volume videos, so don't read it as each person watching 5 times. Instagram reach is 14,609. Instagram comment and like counts, and daily follower gains, came back empty through this connection (it uses Instagram Login), so Instagram follows from the video aren't shown. TikTok profile views also came back as 0 for every video, which is probably a reporting gap. Scene times come from <code>plans/gta6-police-memory-timeline.json</code>.</p>
+</div>
+
+<div id="tip"></div>
+
+<script>
+const rows = [
+  {n:"CAPTCHA", d:"Nov 1", ig:1239, tt:232, igSkip:.605, igW:14.87, ttW:6.65, len:95.7, full:.0076, igSv:15, ttSv:2, igSh:3, ttSh:0, fol:0},
+  {n:"Knight Capital", d:"Nov 5", ig:238, tt:417, igSkip:.697, igW:32.39, ttW:15.41, len:93.3, full:.0583, igSv:0, ttSv:6, igSh:0, ttSh:0, fol:4},
+  {n:"Phone slowing down", d:"Nov 8", ig:1457, tt:227, igSkip:.595, igW:9.76, ttW:12.21, len:106.2, full:.0307, igSv:3, ttSv:2, igSh:3, ttSh:0, fol:1},
+  {n:"Phone listening", d:"Nov 11", ig:1259, tt:200, igSkip:.483, igW:19.09, ttW:10.15, len:94.1, full:.0188, igSv:6, ttSv:2, igSh:3, ttSh:3, fol:2},
+  {n:"Cookies", d:"Nov 14", ig:146, tt:459, igSkip:.675, igW:7.76, ttW:17.46, len:84.5, full:.0443, igSv:0, ttSv:1, igSh:0, ttSh:0, fol:2},
+  {n:"Apple fine", d:"Nov 16", ig:1426, tt:662, igSkip:.473, igW:16.59, ttW:11.89, len:94.0, full:.0221, igSv:5, ttSv:1, igSh:2, ttSh:0, fol:2},
+  {n:"GTA 6 fake download", d:"Nov 18", ig:1844, tt:212, igSkip:.34, igW:21.23, ttW:9.99, len:64.5, full:.0117, igSv:2, ttSv:2, igSh:4, ttSh:1, fol:1},
+  {n:"BaridiMob scam", d:"Nov 21", ig:1514, tt:1940, igSkip:.325, igW:23.27, ttW:6.66, len:44.2, full:.0306, igSv:9, ttSv:14, igSh:39, ttSh:24, fol:4},
+  {n:"GTA 6 police", d:"Nov 27", ig:17745, tt:19661, igSkip:.234, igW:47.48, ttW:31.41, len:108.0, full:.0078, igSv:47, ttSv:72, igSh:31, ttSh:15, fol:49, hi:true},
+];
+const gta = {0:1,1:.8,2:.68,3:.63,4:.59,5:.56,6:.55,7:.53,8:.52,9:.5,10:.46,11:.44,12:.42,13:.41,14:.4,15:.39,16:.39,17:.38,18:.38,19:.37,20:.37,21:.37,22:.36,23:.36,24:.36,25:.35,26:.35,27:.35,28:.34,29:.34,30:.33,31:.32,32:.31,33:.3,34:.29,35:.29,36:.28,37:.28,38:.27,39:.27,40:.27,41:.27,42:.26,43:.26,44:.25,45:.24,46:.24,47:.24,48:.24,49:.24,50:.24,51:.23,52:.23,53:.23,54:.23,55:.23,56:.23,57:.22,58:.21,59:.21,60:.21,61:.2,62:.2,63:.2,64:.2,65:.2,66:.2,67:.19,68:.19,69:.19,70:.18,71:.18,72:.18,73:.17,74:.16,75:.16,76:.16,77:.16,78:.16,79:.15,80:.15,81:.15,82:.15,83:.15,84:.14,85:.14,86:.14,87:.14,88:.13,89:.13,90:.13,91:.12,92:.12,93:.11,94:.1,95:.09,96:.08,97:.08,98:.07,99:.07,100:.05,101:.02,102:.02,103:.01,104:.01,105:.01,106:.01,107:.01,108:.01};
+const bm = {0:1,1:.73,2:.5,3:.44,4:.39,5:.36,6:.32,7:.29,8:.28,9:.26,10:.24,11:.23,12:.22,13:.21,14:.21,15:.2,16:.2,17:.19,18:.19,19:.18,20:.18,21:.17,22:.16,23:.15,24:.14,25:.14,26:.14,27:.13,28:.13,29:.13,30:.12,31:.12,32:.11,33:.11,34:.1,35:.08,36:.06,37:.05,38:.04,39:.04,40:.04,41:.04,42:.04,43:.04,44:.03};
+const scenes = [
+  [0,"Hook"],[3.72,"GTA 5 escape"],[7.65,"Setup line"],[12.46,"Vision cone"],[18.5,"Hearing"],[22.55,"Radar"],[27.05,"State machine"],[34.45,"Patrol/chase/search"],[43.52,"Last known position"],[51.4,"Memory wiped"],[56.65,"Re-hook: GTA 6"],[58.7,"HUD icons"],[64.97,"Evidence board"],[72.35,"File not erased"],[81.27,"Change clothes"],[84.65,"Witnesses"],[92.4,"Recap card"],[98.56,"Share line"],[101.56,"Poll question"],[105.6,"Silent end"]
+];
+const marks = [[7.65,"Setup line: 52→42%"],[56.65,"Re-hook (21%)"],[92.4,"Recap 13%"],[101.56,"Poll: 2%"]];
+
+const fmt = n => n==null ? "—" : n.toLocaleString("en-US");
+const pct = (v,d=0) => v==null ? "—" : (v*100).toFixed(d)+"%";
+const sec = v => v==null ? "—" : v.toFixed(1)+"s";
+const tip = document.getElementById("tip");
+function showTip(e, html){ tip.innerHTML = html; tip.style.opacity = 1; moveTip(e); }
+function moveTip(e){
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  const y = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8);
+  tip.style.left = x+"px"; tip.style.top = y+"px";
+}
+function hideTip(){ tip.style.opacity = 0; }
+const NS = "http://www.w3.org/2000/svg";
+const el = (t, a={}, p) => { const n = document.createElementNS(NS,t); for(const k in a) n.setAttribute(k,a[k]); if(p) p.appendChild(n); return n; };
+
+function drawBars(){
+  const svg = document.getElementById("bars");
+  svg.innerHTML = "";
+  const W = svg.clientWidth || 800, narrow = W < 560;
+  const labelW = narrow ? 124 : 176, right = 54, barH = 9, gap = 2, rowH = 34, top = 18;
+  const H = top + rows.length*rowH + 6;
+  svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const max = 20000, plotW = W - labelW - right;
+  const x = v => labelW + (v/max)*plotW;
+  [0,5000,10000,15000,20000].forEach(t=>{
+    el("line",{x1:x(t),x2:x(t),y1:top-4,y2:H-4,stroke:"var(--grid)","stroke-width":1},svg);
+    const tx = el("text",{x:x(t),y:11,"text-anchor":"middle"},svg); tx.textContent = t ? (t/1000)+"k" : "0";
+  });
+  rows.forEach((r,i)=>{
+    const y0 = top + i*rowH + 6;
+    const lb = el("text",{x:labelW-10,y:y0+barH+gap/2+4,"text-anchor":"end"},svg);
+    lb.textContent = r.n; lb.style.fill = "var(--text)"; lb.style.fontSize = narrow ? "11px" : "12.5px";
+    if(r.hi) lb.style.fontWeight = "700";
+    [["ig",r.ig,"Instagram"],["tt",r.tt,"TikTok"]].forEach(([k,v,name],j)=>{
+      const y = y0 + j*(barH+gap);
+      const w = Math.max(3, x(v)-labelW);
+      el("rect",{x:labelW,y,width:w,height:barH,rx:Math.min(4,w/2),fill:`var(--${k})`},svg);
+      const t = el("text",{x:labelW+w+6,y:y+barH-1,class:"val"},svg); t.textContent = fmt(v);
+      const hit = el("rect",{x:labelW,y:y-1,width:Math.max(w+50,70),height:barH+2,fill:"transparent"},svg);
+      hit.addEventListener("mousemove",e=>showTip(e,`<b>${r.n}</b> (${r.d})<br>${name}: ${fmt(v)} views<br>${k==="ig"?`Skipped in first 3s: ${pct(r.igSkip)} · avg watch ${sec(r.igW)}`:`Avg watch ${sec(r.ttW)} of ${Math.round(r.len)}s · watched to the end ${pct(r.full,1)}`}`));
+      hit.addEventListener("mouseleave",hideTip);
+    });
+  });
+}
+
+function drawRet(){
+  const svg = document.getElementById("ret");
+  svg.innerHTML = "";
+  const W = svg.clientWidth || 800, narrow = W < 560, H = narrow ? 300 : 320;
+  svg.setAttribute("height",H); svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const L = 40, R = 14, T = 22, B = 62, maxS = 108;
+  const x = s => L + (s/maxS)*(W-L-R), y = v => T + (1-v)*(H-T-B);
+  [0,.25,.5,.75,1].forEach(v=>{
+    el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"var(--grid)"},svg);
+    const t = el("text",{x:L-6,y:y(v)+4,"text-anchor":"end"},svg); t.textContent = (v*100)+"%";
+  });
+  (narrow?[0,30,60,90]:[0,10,20,30,40,50,60,70,80,90,100]).forEach(s=>{ const t = el("text",{x:x(s),y:H-B+16,"text-anchor":"middle"},svg); t.textContent = s+"s"; });
+  // scene strip
+  scenes.forEach((s,i)=>{
+    const e = i<scenes.length-1 ? scenes[i+1][0] : maxS;
+    const r = el("rect",{x:x(s[0])+.5,y:H-B+26,width:Math.max(1,x(e)-x(s[0])-1),height:12,rx:2,fill:i%2?"var(--surface-2)":"var(--border)"},svg);
+    r.addEventListener("mousemove",ev=>showTip(ev,`<b>Scene ${i+1}: ${s[1]}</b>${s[0].toFixed(1)}–${e.toFixed(1)}s<br>Still watching at start: ${Math.round(gta[Math.round(s[0])]*100)}%`));
+    r.addEventListener("mouseleave",hideTip);
+  });
+  const st = el("text",{x:L,y:H-6},svg); st.textContent = "Scenes (hover for names)"; st.style.fontSize="11px"; st.style.fill="var(--muted)";
+  marks.forEach(([s,txt],i)=>{
+    if(narrow && i===0) return;
+    el("line",{x1:x(s),x2:x(s),y1:T,y2:H-B,stroke:"var(--text-2)","stroke-dasharray":"3 4","stroke-width":1},svg);
+    const anchorEnd = x(s) > W*0.7;
+    const t = el("text",{x:x(s)+(anchorEnd?-5:5),y:T+10+(i%2)*14,"text-anchor":anchorEnd?"end":"start"},svg); t.textContent = txt; t.style.fill="var(--text)"; t.style.fontSize="11.5px";
+  });
+  const line = (obj,color,w) => el("polyline",{points:Object.entries(obj).map(([s,v])=>`${x(+s)},${y(v)}`).join(" "),fill:"none",stroke:color,"stroke-width":w,"stroke-linejoin":"round"},svg);
+  line(bm,"var(--muted)",1.6);
+  line(gta,"var(--tt)",2.2);
+  const dot = el("circle",{r:4.5,fill:"var(--tt)",stroke:"var(--surface)","stroke-width":2,opacity:0},svg);
+  const hit = el("rect",{x:L,y:T,width:W-L-R,height:H-T-B,fill:"transparent"},svg);
+  hit.addEventListener("mousemove",e=>{
+    const b = svg.getBoundingClientRect();
+    const s = Math.max(0,Math.min(maxS,Math.round((e.clientX-b.left-L)/(W-L-R)*maxS)));
+    dot.setAttribute("cx",x(s)); dot.setAttribute("cy",y(gta[s])); dot.setAttribute("opacity",1);
+    const sc = scenes.filter(c=>c[0]<=s+.001).pop();
+    showTip(e,`<b>Second ${s}</b>GTA police: ${Math.round(gta[s]*100)}% still watching${bm[s]!=null?`<br>BaridiMob: ${Math.round(bm[s]*100)}%`:""}<br>Scene: ${sc[1]}`);
+  });
+  hit.addEventListener("mouseleave",()=>{hideTip();dot.setAttribute("opacity",0);});
+}
+
+function fillTable(){
+  const tb = document.querySelector("#tbl tbody");
+  tb.innerHTML = rows.map(r=>`<tr${r.hi?' style="font-weight:600"':''}><td>${r.n} <span style="color:var(--muted);font-weight:400">${r.d}</span></td><td>${fmt(r.ig)}</td><td>${fmt(r.tt)}</td><td>${pct(r.igSkip)}</td><td>${sec(r.igW)}</td><td>${sec(r.ttW)}</td><td>${Math.round(r.len)}s</td><td>${pct(r.full,1)}</td><td>${r.igSv}</td><td>${r.ttSv}</td><td>${r.igSh}</td><td>${r.ttSh}</td><td>${r.fol}</td></tr>`).join("");
+}
+function draw(){ drawBars(); drawRet(); }
+fillTable(); draw();
+let rt; addEventListener("resize",()=>{ clearTimeout(rt); rt = setTimeout(draw,120); });
+</script>
+</body>
+</html>

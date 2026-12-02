@@ -30,3 +30,21 @@ export const PhonePin: React.FC<{ size?: number; color?: string; pin?: string }>
     <circle cx="24" cy="20" r="2.2" fill={theme.light.ink} stroke="none" />
   </svg>
 );
+
+/** Car seen from the side (slot / panel glyph). */
+export const CarGlyph: React.FC<{ size?: number; color?: string; fill?: string }> = ({ size = 48, color = theme.light.ink, fill = 'none' }) => (
+  <Svg size={size} color={color}>
+    <path d="M5 30v-6l5-2 5-8h16l7 8 5 2v6z" fill={fill} />
+    <path d="M17 15l-3 7h20l-5-7" />
+    <circle cx="14" cy="31" r="4.5" fill={theme.light.surface} />
+    <circle cx="34" cy="31" r="4.5" fill={theme.light.surface} />
+  </Svg>
+);
+
+/** Ear / sound waves (hearing). */
+export const SoundGlyph: React.FC<{ size?: number; color?: string }> = ({ size = 48, color = theme.light.ink }) => (
+  <Svg size={size} color={color}>
+    <path d="M8 19h7l9-7v24l-9-7H8z" />
+    <path d="M30 18a8 8 0 010 12M35 13a15 15 0 010 22" />
+  </Svg>
+);
