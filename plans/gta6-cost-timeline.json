@@ -1,0 +1,883 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "videos/gta-cost/narration-master.wav",
+  "durationSec": 116.19,
+  "durationFrames": 3486,
+  "style": "report",
+  "slug": "gta6-cost",
+  "narrationEdit": [
+    {
+      "clip": "audio1.ogg",
+      "srcInSec": 1.72,
+      "srcOutSec": 7.1,
+      "masterStartSec": 0.0,
+      "masterEndSec": 5.38
+    },
+    {
+      "clip": "audio2.ogg",
+      "srcInSec": 1.0,
+      "srcOutSec": 11.8,
+      "masterStartSec": 5.63,
+      "masterEndSec": 16.43
+    },
+    {
+      "clip": "audio3.ogg",
+      "srcInSec": 0.8,
+      "srcOutSec": 14.76,
+      "masterStartSec": 16.68,
+      "masterEndSec": 30.64
+    },
+    {
+      "clip": "audio3.ogg",
+      "srcInSec": 14.76,
+      "srcOutSec": 18.4,
+      "masterStartSec": 30.99,
+      "masterEndSec": 34.63
+    },
+    {
+      "clip": "audio4.ogg",
+      "srcInSec": 0.95,
+      "srcOutSec": 3.7,
+      "masterStartSec": 34.93,
+      "masterEndSec": 37.68
+    },
+    {
+      "clip": "audio5.ogg",
+      "srcInSec": 0.95,
+      "srcOutSec": 21.15,
+      "masterStartSec": 37.93,
+      "masterEndSec": 58.13
+    },
+    {
+      "clip": "audio6.ogg",
+      "srcInSec": 0.65,
+      "srcOutSec": 21.55,
+      "masterStartSec": 58.38,
+      "masterEndSec": 79.28
+    },
+    {
+      "clip": "audio7.ogg",
+      "srcInSec": 1.05,
+      "srcOutSec": 25.6,
+      "masterStartSec": 81.78,
+      "masterEndSec": 106.33
+    },
+    {
+      "clip": "audio8.ogg",
+      "srcInSec": 1.85,
+      "srcOutSec": 7.36,
+      "masterStartSec": 106.68,
+      "masterEndSec": 112.19
+    }
+  ],
+  "notRecorded": [
+    "script line 9 (share line): ابعث الفيديو لصاحبك اللي يقول البرمجة ساهلة."
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "startSec": 0.0,
+      "endSec": 1.9,
+      "startFrame": 0,
+      "endFrame": 57,
+      "voiceover": "GTA 6 كلفت 2 مليار دولار؟",
+      "component": "HookPriceTag",
+      "props": {
+        "logo": "gta6-cost/images/gta6-logo.png",
+        "tag": "$2,000,000,000",
+        "sticker": "?"
+      },
+      "events": {
+        "hookText": 0.0,
+        "tagSwing": 0.15,
+        "counterRoll": 0.35,
+        "counterDone": 1.58,
+        "qSticker": 1.68
+      },
+      "onScreenText": "GTA 6 = 2 مليار $؟",
+      "sfx": [
+        "whoosh-short",
+        "tick-roll",
+        "hit"
+      ],
+      "tool": "remotion",
+      "role": "hook",
+      "style": "report"
+    },
+    {
+      "id": 2,
+      "startSec": 1.9,
+      "endSec": 5.63,
+      "startFrame": 57,
+      "endFrame": 169,
+      "voiceover": "والسر؟ أغلب هاد الدراهم شهريات... تاع آلاف الناس.",
+      "component": "SalaryReveal",
+      "props": {
+        "bill": {
+          "title": "GTA 6 · INVOICE",
+          "rows": [
+            "شهريات",
+            "?",
+            "?",
+            "?"
+          ]
+        }
+      },
+      "events": {
+        "secret": 2.03,
+        "billIn": 2.63,
+        "salaryRow": 3.73,
+        "peopleGrid": 4.38
+      },
+      "onScreenText": "أغلبها = شهريات",
+      "sfx": [
+        "pop",
+        "whoosh-short",
+        "pop",
+        "pop-soft"
+      ],
+      "tool": "remotion",
+      "role": "open loop",
+      "style": "report"
+    },
+    {
+      "id": 3,
+      "startSec": 5.63,
+      "endSec": 12.43,
+      "startFrame": 169,
+      "endFrame": 373,
+      "voiceover": "بصح أولا: الـ 2 مليار إشاعة. Rockstar ما قالتش الرقم، غير قالت بلي ما فاتش مليار ونص، يعني سومة Burj Khalifa.",
+      "component": "RumorCheck",
+      "props": {
+        "rockstarLogo": "gta6-cost/images/rockstar-logo.png",
+        "burj": "gta6-cost/images/burj-khalifa.jpg",
+        "burjCrop": {
+          "x": 250,
+          "y": 110,
+          "w": 300,
+          "h": 500
+        }
+      },
+      "events": {
+        "header": 5.68,
+        "rumorStamp": 6.93,
+        "rockstar": 7.53,
+        "noNumber": 8.58,
+        "bubble": 9.83,
+        "burjCard": 11.23,
+        "burjTag": 11.88
+      },
+      "onScreenText": "2 مليار = إشاعة · Rockstar: < 1.5 مليار",
+      "sfx": [
+        "stamp",
+        "pop",
+        "pop",
+        "whoosh-short",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 4,
+      "startSec": 12.43,
+      "endSec": 16.68,
+      "startFrame": 373,
+      "endFrame": 500,
+      "voiceover": "ومع هذا، كل التقديرات راهي تقول بلي أكثر من مليار دولار.",
+      "component": "CostScale",
+      "props": {
+        "scale": {
+          "min": 0,
+          "max": 2.0,
+          "unit": "B$"
+        },
+        "rumor": 2.0,
+        "cap": 1.5,
+        "estimate": 1.0
+      },
+      "events": {
+        "scaleDraw": 12.48,
+        "capMarker": 13.03,
+        "rumorFaded": 13.53,
+        "estimateBracket": 14.88
+      },
+      "onScreenText": "أكثر من مليار $ (تقديرات)",
+      "sfx": [
+        "draw",
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 5,
+      "startSec": 16.68,
+      "endSec": 20.58,
+      "startFrame": 500,
+      "endFrame": 617,
+      "voiceover": "خلينا نحسبو بشكل مبسط. Rockstar وصلت لـ 4,700 خدام.",
+      "component": "TeamCounter",
+      "props": {
+        "chapter": "حساب مبسط",
+        "sub": "SIMPLIFIED MATH",
+        "staff": 4700,
+        "dots": 470,
+        "dotValue": 10
+      },
+      "events": {
+        "chapterPill": 16.73,
+        "rockstar": 18.18,
+        "dotsFill": 18.48,
+        "staffCount": 19.18
+      },
+      "onScreenText": "حساب مبسط · 4,700 خدام",
+      "sfx": [
+        "pop-soft",
+        "tick-roll",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "re-hook",
+      "style": "report"
+    },
+    {
+      "id": 6,
+      "startSec": 20.58,
+      "endSec": 27.28,
+      "startFrame": 617,
+      "endFrame": 818,
+      "voiceover": "نقولو في المتوسط 3000 خدامين عليها، كل واحد يكلف 4000 دولار في الشهر، مدة 8 سنين.",
+      "component": "SalaryFormula",
+      "props": {
+        "mode": "dark",
+        "terms": [
+          {
+            "value": "3000",
+            "label": "PEOPLE"
+          },
+          {
+            "value": "$4000",
+            "label": "/ MONTH"
+          },
+          {
+            "value": "8",
+            "label": "YEARS"
+          }
+        ],
+        "assumption": "نقولو"
+      },
+      "events": {
+        "assume": 20.63,
+        "people3000": 21.63,
+        "salary4000": 24.63,
+        "years8": 26.43
+      },
+      "onScreenText": "3000 × 4000$ × 8 سنين",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report-dark"
+    },
+    {
+      "id": 7,
+      "startSec": 27.28,
+      "endSec": 34.93,
+      "startFrame": 818,
+      "endFrame": 1048,
+      "voiceover": "3000 ضرب 4000 ضرب 96 شهر... مليار و150 مليون دولار. غير الشهريات.",
+      "component": "SalaryResult",
+      "props": {
+        "mode": "dark",
+        "result": 1150000000,
+        "markerOn": "CostScale"
+      },
+      "events": {
+        "t3000": 28.03,
+        "t4000": 28.73,
+        "t96": 29.68,
+        "hold": 30.34,
+        "resultRoll": 30.68,
+        "resultHit": 32.33,
+        "onlySalaries": 33.28
+      },
+      "onScreenText": "3000 × 4000$ × 96 ≈ 1.15 مليار $",
+      "sfx": [
+        "tick",
+        "tick",
+        "tick",
+        "tick-roll",
+        "hit",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report-dark"
+    },
+    {
+      "id": 8,
+      "startSec": 34.93,
+      "endSec": 37.93,
+      "startFrame": 1048,
+      "endFrame": 1138,
+      "voiceover": "بصح سؤال: علاش لعبة تحتاج آلاف الناس؟",
+      "component": "WhyQuestion",
+      "props": {
+        "chapter": "علاش؟"
+      },
+      "events": {
+        "pill": 34.93,
+        "question": 35.83,
+        "qMarks": 36.88
+      },
+      "onScreenText": "علاش آلاف الناس؟",
+      "sfx": [
+        "whoosh-short",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "re-hook",
+      "style": "report"
+    },
+    {
+      "id": 9,
+      "startSec": 37.93,
+      "endSec": 44.53,
+      "startFrame": 1138,
+      "endFrame": 1336,
+      "voiceover": "خاطر GTA ماشي لعبة برك، هي software ضخم. كاين اللي يكتبو الـ engine، المحرك اللي يحسب الفيزيك، الضو، والطوموبيلات.",
+      "component": "EngineBox",
+      "props": {
+        "chapter": "1 · ENGINE",
+        "chips": [
+          "PHYSICS",
+          "LIGHT",
+          "CARS"
+        ],
+        "billRow": "engine + tools"
+      },
+      "events": {
+        "chapterPill": 37.98,
+        "software": 39.73,
+        "engineBox": 41.28,
+        "physics": 42.83,
+        "light": 43.43,
+        "cars": 43.93
+      },
+      "onScreenText": "engine = المحرك",
+      "sfx": [
+        "pop",
+        "draw",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 10,
+      "startSec": 44.53,
+      "endSec": 51.08,
+      "startFrame": 1336,
+      "endFrame": 1532,
+      "voiceover": "وكاين اللي يكتبو tools: برامج داخلية باش الفنانين يبنيو المدينة. يعني software باش يصنعو software.",
+      "component": "ToolsBox",
+      "props": {
+        "chapter": "2 · TOOLS",
+        "toolName": "CITY EDITOR"
+      },
+      "events": {
+        "chapterPill": 44.63,
+        "toolsCard": 45.68,
+        "artistUses": 47.28,
+        "loopArrow": 48.78,
+        "term": 50.03
+      },
+      "onScreenText": "software باش يصنعو software",
+      "sfx": [
+        "pop",
+        "draw",
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 11,
+      "startSec": 51.08,
+      "endSec": 58.38,
+      "startFrame": 1532,
+      "endFrame": 1751,
+      "voiceover": "ومن بعد الفنانين يبنيو كل عمارة، كل حانوت، كل شارع. وممثلين يلبسو motion capture باش كل حركة تبان حقيقية.",
+      "component": "CityBuild",
+      "props": {
+        "chapter": "3 · ART",
+        "buildings": 12,
+        "mocapDots": 13
+      },
+      "events": {
+        "chapterPill": 51.18,
+        "building": 52.58,
+        "shop": 53.43,
+        "street": 53.98,
+        "mocapRig": 54.53,
+        "mocapTerm": 55.78,
+        "motionLine": 56.93
+      },
+      "onScreenText": "كل عمارة = خدمة بنادم",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "draw",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 12,
+      "startSec": 58.38,
+      "endSec": 65.88,
+      "startFrame": 1751,
+      "endFrame": 1976,
+      "voiceover": "والأصعب هو الـ testing، يعني تجرب اللعبة وتقلب على الأخطاء. تخيل: طوموبيل، في الليل، تحت الشتا، في شارع معين، وسط mission.",
+      "component": "TestCombo",
+      "props": {
+        "chapter": "4 · TESTING",
+        "reels": [
+          "CAR",
+          "NIGHT",
+          "RAIN",
+          "STREET",
+          "MISSION"
+        ]
+      },
+      "events": {
+        "chapterPill": 58.38,
+        "term": 58.93,
+        "gloss": 59.78,
+        "car": 62.28,
+        "night": 63.08,
+        "rain": 63.58,
+        "street": 64.28,
+        "mission": 65.08
+      },
+      "onScreenText": "testing = تقلب على الأخطاء",
+      "sfx": [
+        "pop",
+        "pop",
+        "tick",
+        "tick",
+        "tick",
+        "tick",
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 13,
+      "startSec": 65.88,
+      "endSec": 68.28,
+      "startFrame": 1976,
+      "endFrame": 2048,
+      "voiceover": "هادي غير حالة وحدة من ملايين.",
+      "component": "ComboExplode",
+      "props": {
+        "cols": 40,
+        "rows": 60
+      },
+      "events": {
+        "oneCase": 66.03,
+        "multiply": 66.83,
+        "millions": 67.58
+      },
+      "onScreenText": "1 من ملايين",
+      "sfx": [
+        "pop",
+        "whoosh",
+        "tick-roll"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report"
+    },
+    {
+      "id": 14,
+      "startSec": 68.28,
+      "endSec": 75.68,
+      "startFrame": 2048,
+      "endFrame": 2270,
+      "voiceover": "وزيد: تصلح حاجة صغيرة في البوليس، تطيح mission ما عندها حتى علاقة. هذا اسمو regression: تصلح هنا، يتكسر لهيه.",
+      "component": "Regression",
+      "props": {
+        "nodes": [
+          "POLICE",
+          "MISSION"
+        ],
+        "hiddenLink": true
+      },
+      "events": {
+        "policeCard": 68.43,
+        "fix": 69.43,
+        "missionBreak": 70.78,
+        "noLink": 71.58,
+        "term": 73.28,
+        "fixHere": 73.98,
+        "breakThere": 74.68
+      },
+      "onScreenText": "regression = تصلح هنا، تكسر لهيه",
+      "sfx": [
+        "pop",
+        "tick",
+        "hit",
+        "pop",
+        "draw",
+        "hit"
+      ],
+      "tool": "remotion",
+      "role": "explain (hard)",
+      "style": "report"
+    },
+    {
+      "id": 15,
+      "startSec": 75.68,
+      "endSec": 79.33,
+      "startFrame": 2270,
+      "endFrame": 2380,
+      "voiceover": "لهذا كاين فرق كاملة خدمتها غير تعاود تجرب كلش من جديد.",
+      "component": "QATeams",
+      "props": {
+        "rows": 4,
+        "checks": 6,
+        "billRow": "testing"
+      },
+      "events": {
+        "teams": 75.83,
+        "loop": 77.13,
+        "recheck": 78.13
+      },
+      "onScreenText": "فرق كاملة تعاود تجرب",
+      "sfx": [
+        "pop",
+        "tick",
+        "tick",
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 16,
+      "startSec": 79.33,
+      "endSec": 81.78,
+      "startFrame": 2380,
+      "endFrame": 2453,
+      "voiceover": "(line 9 not recorded: visual-only share beat)",
+      "component": "ShareCard",
+      "props": {
+        "text": "ابعثو لصاحبك اللي يقول البرمجة ساهلة",
+        "icon": "send"
+      },
+      "events": {
+        "card": 79.38,
+        "sendIcon": 79.98
+      },
+      "onScreenText": "ابعثو لصاحبك اللي يقول البرمجة ساهلة 👀",
+      "sfx": [
+        "whoosh-short",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "share (visual only)",
+      "style": "report"
+    },
+    {
+      "id": 17,
+      "startSec": 81.78,
+      "endSec": 88.03,
+      "startFrame": 2453,
+      "endFrame": 2641,
+      "voiceover": "ودروك عندي سؤال: لو كنت انت المدير، باش تكمل اللعبة بكري: تزيد الناس ولا تزيد الوقت؟ قولها في الكومنت.",
+      "component": "ChoiceQuestion",
+      "props": {
+        "options": [
+          {
+            "label": "+ ناس",
+            "tone": "blue"
+          },
+          {
+            "label": "+ وقت",
+            "tone": "yellow"
+          }
+        ]
+      },
+      "events": {
+        "question": 81.88,
+        "boss": 83.33,
+        "optPeople": 85.28,
+        "optTime": 86.03,
+        "comment": 86.93
+      },
+      "onScreenText": "تزيد ناس ولا وقت؟",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "pop-soft"
+      ],
+      "tool": "remotion",
+      "role": "comment prompt",
+      "style": "report"
+    },
+    {
+      "id": 18,
+      "startSec": 88.03,
+      "endSec": 96.68,
+      "startFrame": 2641,
+      "endFrame": 2900,
+      "voiceover": "أغلبية الناس يقولو نزيدو الناس. بصح في البرمجة كاين قاعدة اسمها Brooks's law: كي تزيد ناس لمشروع معطل، يتعطل أكثر.",
+      "component": "BrooksLaw",
+      "props": {
+        "deadline": {
+          "from": "2025",
+          "to": "2026"
+        }
+      },
+      "events": {
+        "votePeople": 88.13,
+        "but": 90.98,
+        "term": 92.63,
+        "addPeople": 94.03,
+        "lateMore": 95.78
+      },
+      "onScreenText": "Brooks's law: تزيد ناس = يتعطل أكثر",
+      "sfx": [
+        "pop",
+        "stamp",
+        "pop",
+        "draw",
+        "hit"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report"
+    },
+    {
+      "id": 19,
+      "startSec": 96.68,
+      "endSec": 100.38,
+      "startFrame": 2900,
+      "endFrame": 3011,
+      "voiceover": "علاش؟ كل واحد جديد لازم يتعلم، ولازم يتفاهم مع الآخرين.",
+      "component": "Onboarding",
+      "props": {
+        "existing": 4
+      },
+      "events": {
+        "why": 96.78,
+        "newcomer": 97.43,
+        "learn": 98.53,
+        "talkLines": 99.33
+      },
+      "onScreenText": "يتعلم + يتفاهم",
+      "sfx": [
+        "pop",
+        "draw",
+        "draw"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 20,
+      "startSec": 100.38,
+      "endSec": 102.88,
+      "startFrame": 3011,
+      "endFrame": 3086,
+      "voiceover": "10 ناس عندهم 45 خط تواصل.",
+      "component": "NetworkGrow",
+      "props": {
+        "n": 10,
+        "lines": 45,
+        "formula": "n(n-1)/2"
+      },
+      "events": {
+        "nodes": 100.43,
+        "linesDraw": 100.93,
+        "count45": 101.73,
+        "formula": 102.33
+      },
+      "onScreenText": "10 ناس = 45 خط",
+      "sfx": [
+        "draw",
+        "tick-roll",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain (hardest idea)",
+      "style": "report"
+    },
+    {
+      "id": 21,
+      "startSec": 102.88,
+      "endSec": 106.68,
+      "startFrame": 3086,
+      "endFrame": 3200,
+      "voiceover": "4,700؟ أكثر من 11 مليون خط تواصل.",
+      "component": "NetworkExplode",
+      "props": {
+        "n": 4711,
+        "lines": 11094405
+      },
+      "events": {
+        "zoomOut": 102.93,
+        "countRoll": 104.13,
+        "count11M": 104.88,
+        "stamp": 105.83
+      },
+      "onScreenText": "4,700 = 11 مليون خط",
+      "sfx": [
+        "whoosh",
+        "tick-roll",
+        "hit",
+        "stamp"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report"
+    },
+    {
+      "id": 22,
+      "startSec": 106.68,
+      "endSec": 109.43,
+      "startFrame": 3200,
+      "endFrame": 3283,
+      "voiceover": "كيما يقولو: 9 نساء ما يجيبوش طفل في شهر.",
+      "component": "NineMonths",
+      "props": {
+        "figures": 9
+      },
+      "events": {
+        "figures": 107.23,
+        "calendar": 108.73,
+        "xStamp": 109.13
+      },
+      "onScreenText": "9 نساء ≠ طفل في شهر",
+      "sfx": [
+        "pop",
+        "pop",
+        "stamp"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report"
+    },
+    {
+      "id": 23,
+      "startSec": 109.43,
+      "endSec": 114.19,
+      "startFrame": 3283,
+      "endFrame": 3426,
+      "voiceover": "إذن الدراهم تشري الناس... بصح ما تشريش الوقت.",
+      "component": "SaveFrame",
+      "props": {
+        "bill": {
+          "title": "GTA 6 · INVOICE",
+          "rows": [
+            [
+              "شهريات",
+              "≈ $1.15B"
+            ],
+            [
+              "engine + tools",
+              "SOFTWARE"
+            ],
+            [
+              "فن + motion capture",
+              "PEOPLE"
+            ],
+            [
+              "testing",
+              "QA"
+            ]
+          ],
+          "footer": [
+            "الدراهم تشري الناس ✓",
+            "ما تشريش الوقت ✗"
+          ],
+          "formula": "n(n-1)/2"
+        }
+      },
+      "events": {
+        "billIn": 109.48,
+        "rows": 109.73,
+        "buyPeople": 110.78,
+        "notTime": 111.73,
+        "holdUntil": 114.19
+      },
+      "onScreenText": "الدراهم ما تشريش الوقت",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "ding",
+        "stamp"
+      ],
+      "tool": "remotion",
+      "role": "save frame / payoff",
+      "style": "report"
+    },
+    {
+      "id": 24,
+      "startSec": 114.19,
+      "endSec": 116.19,
+      "startFrame": 3426,
+      "endFrame": 3486,
+      "voiceover": "",
+      "component": "EndCard",
+      "props": {
+        "objects": [
+          "bill",
+          "network"
+        ],
+        "stamp": "EXPLAINED",
+        "tagline": "TECH · EXPLAINED SIMPLY",
+        "buttonText": "FOLLOW",
+        "teaser": "GTA 6 NPCs"
+      },
+      "events": {
+        "in": 114.24,
+        "button": 114.99
+      },
+      "onScreenText": "Runtime.tech",
+      "sfx": [
+        "whoosh-short",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "follow CTA",
+      "style": "report"
+    }
+  ]
+}

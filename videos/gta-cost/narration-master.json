@@ -1,0 +1,76 @@
+{
+  "file": "videos/gta-cost/narration-master.wav",
+  "samples": 5577120,
+  "durationSec": 116.19,
+  "speechEndSec": 112.19,
+  "tailSec": 4.0,
+  "shareHoldSec": 2.5,
+  "notRecorded": [
+    "script line 9 (share line): ابعث الفيديو لصاحبك اللي يقول البرمجة ساهلة."
+  ],
+  "narrationEdit": [
+    {
+      "clip": "audio1.ogg",
+      "srcInSec": 1.72,
+      "srcOutSec": 7.1,
+      "masterStartSec": 0.0,
+      "masterEndSec": 5.38
+    },
+    {
+      "clip": "audio2.ogg",
+      "srcInSec": 1.0,
+      "srcOutSec": 11.8,
+      "masterStartSec": 5.63,
+      "masterEndSec": 16.43
+    },
+    {
+      "clip": "audio3.ogg",
+      "srcInSec": 0.8,
+      "srcOutSec": 14.76,
+      "masterStartSec": 16.68,
+      "masterEndSec": 30.64
+    },
+    {
+      "clip": "audio3.ogg",
+      "srcInSec": 14.76,
+      "srcOutSec": 18.4,
+      "masterStartSec": 30.99,
+      "masterEndSec": 34.63
+    },
+    {
+      "clip": "audio4.ogg",
+      "srcInSec": 0.95,
+      "srcOutSec": 3.7,
+      "masterStartSec": 34.93,
+      "masterEndSec": 37.68
+    },
+    {
+      "clip": "audio5.ogg",
+      "srcInSec": 0.95,
+      "srcOutSec": 21.15,
+      "masterStartSec": 37.93,
+      "masterEndSec": 58.13
+    },
+    {
+      "clip": "audio6.ogg",
+      "srcInSec": 0.65,
+      "srcOutSec": 21.55,
+      "masterStartSec": 58.38,
+      "masterEndSec": 79.28
+    },
+    {
+      "clip": "audio7.ogg",
+      "srcInSec": 1.05,
+      "srcOutSec": 25.6,
+      "masterStartSec": 81.78,
+      "masterEndSec": 106.33
+    },
+    {
+      "clip": "audio8.ogg",
+      "srcInSec": 1.85,
+      "srcOutSec": 7.36,
+      "masterStartSec": 106.68,
+      "masterEndSec": 112.19
+    }
+  ]
+}

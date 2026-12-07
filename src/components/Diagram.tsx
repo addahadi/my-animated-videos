@@ -76,7 +76,7 @@ export const DrawPath: React.FC<{
           </marker>
         )}
         {dashed && (
-          <mask id={`m${id}`}>
+          <mask id={`m${id}`} maskUnits="userSpaceOnUse" x={-w} y={-h} width={w * 3} height={h * 3}>
             <path d={d} pathLength={1} stroke="#fff" strokeWidth={width + 8} fill="none" strokeDasharray={`${q} 1`} strokeLinecap="round" />
           </mask>
         )}

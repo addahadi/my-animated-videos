@@ -84,16 +84,18 @@ export const ImageCard: React.FC<{
   focus?: { x: number; y: number };
   blur?: { x: number; y: number; w: number; h: number }[];
   credit?: string;
+  /** optional crop box in image px: the card shows exactly this region (cover), push zooms about its centre */
+  crop?: { x: number; y: number; w: number; h: number };
   style?: React.CSSProperties;
   children?: React.ReactNode;
-}> = ({ src, width, height, natural, p = 1, push = 0, tilt = 0, focus = { x: 0.5, y: 0.5 }, blur = [], credit, style, children }) => {
+}> = ({ src, width, height, natural, p = 1, push = 0, tilt = 0, focus = { x: 0.5, y: 0.5 }, blur = [], credit, crop, style, children }) => {
   const q = Math.min(1, Math.max(0, p));
   // object-fit: cover math, so blur boxes (image pixels) land on the right spot
-  const k = Math.max(width / natural.w, height / natural.h) * (1 + 0.06 * push);
+  const k = (crop ? Math.max(width / crop.w, height / crop.h) : Math.max(width / natural.w, height / natural.h)) * (1 + 0.06 * push);
   const iw = natural.w * k;
   const ih = natural.h * k;
-  const ox = (width - iw) * focus.x;
-  const oy = (height - ih) * focus.y;
+  const ox = crop ? width / 2 - (crop.x + crop.w / 2) * k : (width - iw) * focus.x;
+  const oy = crop ? height / 2 - (crop.y + crop.h / 2) * k : (height - ih) * focus.y;
   return (
     <div
       style={{
@@ -484,7 +486,8 @@ export const AtmMock: React.FC<{ width: number; label?: string; screenText?: str
 /* ------------------------------------------------------------------ choice buttons */
 
 /** Two big answer buttons for the comment question (green / red). */
-export const ChoiceButton: React.FC<{ text: string; tone: 'green' | 'red'; p: number; style?: React.CSSProperties }> = ({ text, tone, p, style }) => (
+const CHOICE_FILL = { green: A.green, red: A.red, blue: A.blue, yellow: A.yellow } as const;
+export const ChoiceButton: React.FC<{ text: string; tone: 'green' | 'red' | 'blue' | 'yellow'; p: number; style?: React.CSSProperties; icon?: React.ReactNode }> = ({ text, tone, p, style, icon }) => (
   <div
     dir="rtl"
     style={{
@@ -492,7 +495,7 @@ export const ChoiceButton: React.FC<{ text: string; tone: 'green' | 'red'; p: nu
       width: 260,
       height: 120,
       borderRadius: 30,
-      background: tone === 'green' ? A.green : A.red,
+      background: CHOICE_FILL[tone],
       border: `3px solid ${L.ink}`,
       boxShadow: '6px 8px 0 rgba(11,15,21,0.2)',
       display: 'flex',
@@ -501,12 +504,14 @@ export const ChoiceButton: React.FC<{ text: string; tone: 'green' | 'red'; p: nu
       fontFamily: arabic,
       fontWeight: 900,
       fontSize: 66,
-      color: '#FFFFFF',
+      gap: 14,
+      color: tone === 'yellow' ? L.ink : '#FFFFFF',
       opacity: Math.min(1, p * 3),
       scale: `${0.5 + 0.5 * p}`,
       ...style,
     }}
   >
+    {icon}
     <span style={{ paddingTop: 10 }}>{text}</span>
   </div>
 );

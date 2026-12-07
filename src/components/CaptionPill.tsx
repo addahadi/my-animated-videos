@@ -79,6 +79,8 @@ export const CaptionPill: React.FC<{ pages: CaptionPage[]; hidden?: boolean }> =
           lineHeight: `${c.height - 14}px`,
           textAlign: 'center',
           whiteSpace: 'nowrap',
+          // Tajawal's space is narrow after non-joining letters (ر، و، ا); word-spacing is safe for Arabic, letter-spacing is not
+          wordSpacing: '0.12em',
           opacity: enter * (1 - exit),
           scale: `${0.94 + 0.06 * enter}`,
           translate: `0px ${(1 - enter) * 10}px`,

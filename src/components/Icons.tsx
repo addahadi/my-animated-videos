@@ -225,3 +225,123 @@ export const ProductGlyph: React.FC<{ kind: 'headphones' | 'watch' | 'bag' | 'ph
     )}
   </Svg>
 );
+
+/* ---- added for gta6-cost (generic, reusable) ---- */
+
+export const GearGlyph: React.FC<IconProps & { angle?: number }> = ({ angle = 0, ...p }) => (
+  <Svg {...p}>
+    <g style={{ rotate: `${angle}deg`, transformOrigin: '24px 24px', transformBox: 'view-box' }}>
+      <path
+        d="M21 4h6l1 5 4 2 4-3 4 4-3 4 2 4 5 1v6l-5 1-2 4 3 4-4 4-4-3-4 2-1 5h-6l-1-5-4-2-4 3-4-4 3-4-2-4-5-1v-6l5-1 2-4-3-4 4-4 4 3 4-2z"
+        fill={p.fill ?? 'none'}
+      />
+      <circle cx="24" cy="24" r="6.5" fill={theme.light.surface} />
+    </g>
+  </Svg>
+);
+
+export const WrenchGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M30 6a10 10 0 00-9 14L6 35a4 4 0 006 6l15-15A10 10 0 0042 17l-6 5-6-2-2-6 5-6a10 10 0 00-3-2z" fill={p.fill ?? 'none'} />
+  </Svg>
+);
+
+export const BugGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <ellipse cx="24" cy="28" rx="10" ry="13" fill={p.fill ?? 'none'} />
+    <path d="M18 16a6 6 0 0112 0M24 15v26M14 24H6M42 24h-8M14 33l-7 4M34 33l7 4M15 19l-6-5M33 19l6-5" />
+  </Svg>
+);
+
+export const BookGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M24 12c-5-4-12-4-18-2v28c6-2 13-2 18 2 5-4 12-4 18-2V10c-6-2-13-2-18 2z" fill={p.fill ?? 'none'} />
+    <path d="M24 12v28" />
+  </Svg>
+);
+
+export const CalendarGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <rect x="6" y="9" width="36" height="33" rx="5" fill={p.fill ?? 'none'} />
+    <path d="M6 18h36M16 5v8M32 5v8" />
+    <path d="M14 26h4M22 26h4M30 26h4M14 33h4M22 33h4" strokeWidth={(p.stroke ?? 3) * 1.1} />
+  </Svg>
+);
+
+/** Neutral standing figure: round head, simple dress/coat outline, no face. */
+export const FigureGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <circle cx="24" cy="10" r="6" fill={p.fill ?? 'none'} />
+    <path d="M17 19h14l5 18H12z" fill={p.fill ?? 'none'} />
+    <path d="M19 37v7M29 37v7" />
+  </Svg>
+);
+
+/** Manager: person with a tie. */
+export const BossGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <circle cx="24" cy="14" r="8" fill={p.fill ?? 'none'} />
+    <path d="M8 44c1-10 7-16 16-16s15 6 16 16z" fill={p.fill ?? 'none'} />
+    <path d="M24 28l-3 4 3 9 3-9z" fill={theme.light.ink} />
+  </Svg>
+);
+
+export const MoonGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M30 6a18 18 0 1012 30A15 15 0 0130 6z" fill={p.fill ?? 'none'} />
+  </Svg>
+);
+
+export const RainGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M13 28a9 9 0 01-1-18 12 12 0 0123 2 8 8 0 012 16z" fill={p.fill ?? 'none'} />
+    <path d="M16 34l-3 7M25 34l-3 7M34 34l-3 7" />
+  </Svg>
+);
+
+export const RoadGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M16 4L6 44M32 4l10 40" />
+    <path d="M24 6v6M24 19v7M24 33v8" />
+  </Svg>
+);
+
+export const FlagGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M10 44V5" />
+    <path d="M10 7h26l-6 8 6 8H10" fill={p.fill ?? 'none'} />
+  </Svg>
+);
+
+export const BulbGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M17 32c0-4-6-7-6-15a13 13 0 0126 0c0 8-6 11-6 15z" fill={p.fill ?? 'none'} />
+    <path d="M18 38h12M20 44h8" />
+  </Svg>
+);
+
+/** Physics: a ball on a dashed arc. */
+export const PhysicsGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M4 40C10 14 26 8 34 16" strokeDasharray="3 5" />
+    <circle cx="36" cy="22" r="7" fill={p.fill ?? 'none'} />
+    <path d="M4 44h40" />
+  </Svg>
+);
+
+export const BuildingGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <path d="M10 44V6h20v38M30 18h9v26M6 44h38" fill={p.fill ?? 'none'} />
+    <path d="M16 13h3M22 13h3M16 21h3M22 21h3M16 29h3M22 29h3M34 25h1M34 32h1" />
+  </Svg>
+);
+
+/** Two eyes looking sideways (a drawn stand-in for the 👀 emoji). */
+export const EyesGlyph: React.FC<IconProps> = (p) => (
+  <Svg {...p}>
+    <ellipse cx="15" cy="24" rx="9" ry="13" fill="#FFFFFF" />
+    <ellipse cx="34" cy="24" rx="9" ry="13" fill="#FFFFFF" />
+    <circle cx="19" cy="26" r="4.5" fill={p.color ?? theme.light.ink} stroke="none" />
+    <circle cx="38" cy="26" r="4.5" fill={p.color ?? theme.light.ink} stroke="none" />
+  </Svg>
+);

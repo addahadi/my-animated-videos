@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 cost: results</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f6f4; --surface:#fcfcfb; --surface-2:#f0efec; --border:#e2e1dc;
+  --text:#0b0b0b; --text-2:#52514e; --muted:#7a7974;
+  --ig:#2a78d6; --tt:#eb6834; --prev:#a3a29c;
+  --good:#008300; --warn:#b26f00; --bad:#c93a39;
+  --grid:#e6e5e0; --band:rgba(201,58,57,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#121211; --surface:#1a1a19; --surface-2:#232321; --border:#33332f;
+    --text:#f0efec; --text-2:#c3c2b7; --muted:#8f8e86;
+    --ig:#3987e5; --tt:#d95926; --prev:#6e6d67;
+    --good:#0ca30c; --warn:#d39a2a; --bad:#e66767;
+    --grid:#2c2c29; --band:rgba(230,103,103,.14);
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:32px 16px 64px}
+header h1{font-size:28px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+header p{margin:0;color:var(--text-2)}
+.brand{font-weight:600;color:var(--text-2);font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:20px;margin:40px 0 4px}
+h2 + .sub{color:var(--text-2);margin:0 0 16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.tile .label{font-size:13px;color:var(--text-2)}
+.tile .pair{display:flex;gap:18px;margin-top:6px;align-items:baseline;flex-wrap:wrap}
+.tile .v{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}
+.tile .k{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.tile .cmp{font-size:12px;color:var(--muted);margin-top:8px;border-top:1px solid var(--border);padding-top:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px}
+.sw.ig{background:var(--ig)} .sw.tt{background:var(--tt)} .sw.prev{background:var(--prev)}
+.verdict{margin-top:24px;border-left:4px solid var(--tt);padding:14px 18px;background:var(--surface);border-radius:0 12px 12px 0;border-top:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
+.verdict strong{display:block;margin-bottom:4px}
+.verdict p{margin:8px 0 0}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--text-2);margin-bottom:12px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--text-2);font-size:12px}
+svg .val{fill:var(--text);font-size:11.5px;font-variant-numeric:tabular-nums}
+svg .ann{fill:var(--bad);font-size:12px;font-weight:600}
+svg .ann2{fill:var(--text-2);font-size:11.5px}
+#tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 18px rgba(0,0,0,.18);opacity:0;transition:opacity .08s;z-index:10;max-width:280px}
+#tip b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font-weight:600;color:var(--text-2);font-size:12.5px}
+tr.hl td{background:var(--surface-2);font-weight:600}
+.tbl{overflow-x:auto}
+.reasons{display:grid;gap:12px}
+.reason{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.reason h3{margin:0 0 6px;font-size:16px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.reason h3 .n{color:var(--tt);font-variant-numeric:tabular-nums}
+.reason p{margin:6px 0;color:var(--text-2)}
+.reason .ev{font-size:13px;background:var(--surface-2);border-radius:8px;padding:8px 10px;color:var(--text);margin-top:8px}
+.fix{border-left:3px solid var(--good);padding-left:12px;margin-top:10px;color:var(--text-2)}
+.fix b{color:var(--text)}
+.tag{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--border);color:var(--text-2);white-space:nowrap}
+.tag.high{color:var(--bad);border-color:currentColor}
+.tag.med{color:var(--warn);border-color:currentColor}
+.tag.good{color:var(--good);border-color:currentColor}
+ol.plan{padding-left:20px;margin:0}
+ol.plan li{margin:10px 0}
+.note{font-size:13px;color:var(--muted);margin-top:28px}
+.ar{direction:rtl;unicode-bidi:plaintext}
+@media (max-width:600px){header h1{font-size:23px}.tile .v{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Runtime.tech · @runtime.elhadi</div>
+  <h1>GTA 6 cost: strong on TikTok, stalled on Instagram</h1>
+  <p>Posted Dec 2, 2026, 18:16. Data read Dec 7 (5 days after posting) from the Windsor.ai Instagram and TikTok Organic connectors, compared with the GTA 6 police video (Nov 27) and the other reels posted since Nov 11.</p>
+</header>
+
+<div class="tiles">
+  <div class="tile"><div class="label">Views</div>
+    <div class="pair"><div><div class="v">20,925</div><div class="k"><i class="sw tt"></i>TikTok</div></div>
+    <div><div class="v">3,567</div><div class="k"><i class="sw ig"></i>Instagram</div></div></div>
+    <div class="cmp">GTA police: 27,286 TT / 20,295 IG</div></div>
+  <div class="tile"><div class="label">Average watch time</div>
+    <div class="pair"><div><div class="v">32.6s</div><div class="k"><i class="sw tt"></i>28% of 116s</div></div>
+    <div><div class="v">35.5s</div><div class="k"><i class="sw ig"></i>31% of 116s</div></div></div>
+    <div class="cmp">GTA police: 22.3s TT / 47.0s IG</div></div>
+  <div class="tile"><div class="label">Skipped in the first 3 seconds</div>
+    <div class="pair"><div><div class="v">29.9%</div><div class="k"><i class="sw ig"></i>Instagram</div></div>
+    <div><div class="v">39%</div><div class="k"><i class="sw tt"></i>TikTok (gone by 3s)</div></div></div>
+    <div class="cmp">GTA police: 23.5% IG / 37% TT</div></div>
+  <div class="tile"><div class="label">Shares</div>
+    <div class="pair"><div><div class="v">34</div><div class="k"><i class="sw tt"></i>TikTok</div></div>
+    <div><div class="v" style="color:var(--bad)">3</div><div class="k"><i class="sw ig"></i>Instagram</div></div></div>
+    <div class="cmp">GTA police: 28 TT / 37 IG · BaridiMob: 39 IG</div></div>
+  <div class="tile"><div class="label">Saves</div>
+    <div class="pair"><div><div class="v">67</div><div class="k"><i class="sw tt"></i>TikTok</div></div>
+    <div><div class="v">7</div><div class="k"><i class="sw ig"></i>Instagram</div></div></div>
+    <div class="cmp">GTA police: 102 TT / 55 IG</div></div>
+  <div class="tile"><div class="label">Likes · new TikTok followers</div>
+    <div class="pair"><div><div class="v">677</div><div class="k"><i class="sw tt"></i>3.2% of views</div></div>
+    <div><div class="v">171</div><div class="k"><i class="sw ig"></i>4.8% of views</div></div>
+    <div><div class="v">59</div><div class="k"><i class="sw tt"></i>follows</div></div></div>
+    <div class="cmp">GTA police: 784 TT (2.9%) / 807 IG (4.0%) · 81 follows</div></div>
+</div>
+
+<div class="verdict">
+  <strong>The short answer</strong>
+  For its first 79 seconds the cost video held TikTok viewers <b>as well as or better than</b> the police video, your best video so far. Then, in 4 seconds, it lost most of the people still watching: <b>16% were there at 79 s, 6% at 83 s</b>. That's exactly where the <b>silent share card</b> (79.3–81.8 s, line 9 was never recorded) is followed by the comment question. Music playing over a card with no voice looks like an ending, so people swiped away. The payoff of the whole video (Brooks's law, "11 million lines", "9 women can't make a baby in a month") came after that point, and only 3–5% of TikTok viewers saw it.
+  <p>On Instagram the opening was good (30% skip, your second-best) and people who watched liked it (4.8% of views, your best rate), but it got only <b>3 shares</b>. Instagram spreads reels mostly through sends, and the one moment built to make people send it was the silent card. GTA police and BaridiMob both had a reason to send the video built into the topic and a spoken line asking for it.</p>
+</div>
+
+<h2>Where TikTok viewers leave</h2>
+<p class="sub">Share of TikTok viewers still watching at each second. The shaded band is the silent share card. Hover the chart for exact values.</p>
+<div class="card">
+  <div class="legend">
+    <span><i class="sw tt"></i>GTA 6 cost (116s)</span>
+    <span><i class="sw prev"></i>GTA 6 police (108s)</span>
+  </div>
+  <svg id="ret" viewBox="0 0 960 400" role="img" aria-label="TikTok retention curves for the two GTA 6 videos"></svg>
+</div>
+
+<h2>Views for each video on each app</h2>
+<p class="sub">Every reel since Nov 11. The Riemann carousel (39 IG / 55 TT) is left out because it's a photo post.</p>
+<div class="card">
+  <div class="legend"><span><i class="sw ig"></i>Instagram</span><span><i class="sw tt"></i>TikTok</span></div>
+  <svg id="views" viewBox="0 0 960 360" role="img" aria-label="Views per video on Instagram and TikTok"></svg>
+</div>
+
+<h2>What worked</h2>
+<p class="sub">Read from the numbers and the plan. Two GTA videos can't prove a cause, so treat these as the best explanation so far.</p>
+<div class="reasons">
+  <div class="reason">
+    <h3><span class="n">1</span>GTA 6 as a way into an engineering idea <span class="tag good">Confirmed twice</span></h3>
+    <p>Your two GTA 6 explainers are the two biggest videos on both apps, 7 to 9 times anything else. The "free GTA 6 download" video (1,847 IG / 231 TT) shows that the game alone isn't enough. What works is "how does something in GTA 6 work", with a real software idea underneath.</p>
+  </div>
+  <div class="reason">
+    <h3><span class="n">2</span>The opening and the first 79 seconds held <span class="tag good">Better than police</span></h3>
+    <p>The price-tag hook ("GTA 6 كلفت 2 مليار دولار؟") and the "it's a rumor" turn kept TikTok viewers watching. The middle (the salary sum, engine, tools, testing, regression) held better than the police video's mechanics did.</p>
+    <div class="ev">TikTok still watching at 10 / 30 / 45 / 75 s: cost 48% / 36% / 29% / 17%, police 46% / 33% / 24% / 16%. Average TikTok watch 32.6 s, the channel's best.</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">3</span>Long main cut on TikTok, again <span class="tag med">Pattern</span></h3>
+    <p>Like the police video, this was the 116-second main cut, not a 30–50 s TikTok cut, and it still got past TikTok's test groups to 20.9K views. A strong topic plus an opening that holds seems to matter more than length.</p>
+  </div>
+</div>
+
+<h2>What hurt</h2>
+<div class="reasons">
+  <div class="reason">
+    <h3><span class="n">1</span>The silent share card in the middle <span class="tag high">Biggest drop</span></h3>
+    <p>At 79.3 s the voice stops for 2.4 s: a card says <span class="ar">«ابعثو لصاحبك اللي يقول البرمجة ساهلة»</span> over the music bed. Then the comment question starts. Together they lost about 6 in 10 of the remaining TikTok viewers in 4 seconds, the steepest drop after the hook. Viewers who stayed past it almost all watched to the end (the curve is flat at 3% from 90 to 105 s).</p>
+    <div class="ev">Still watching: 79 s 16% → 80 s 15% → 81 s 12% → 82 s 8% → 83 s 6%. The police video lost only 1 point over the same seconds (15% → 14%).</div>
+    <div class="fix"><b>Fix:</b> never leave the voice silent mid-video. A share ask needs a recorded line, and it works best right <i>after</i> a payoff, not before it. Here that would have been after «الدراهم تشري الناس... بصح ما تشريش الوقت».</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">2</span>The best part came after the drop <span class="tag high">Wasted payoff</span></h3>
+    <p>Brooks's law, the 45 → 11 million communication lines and the "9 women" line are the most surprising and shareable ideas in the script. They start at 88 s, when only 5% of TikTok viewers were left. In the police video the strongest idea (memory of your face) was in the hook.</p>
+    <div class="fix"><b>Fix:</b> tease the payoff early, e.g. a line around 30 s like "and adding more people actually makes it slower, I'll show you why". Or move the question so it asks about something the viewer has already seen.</div>
+  </div>
+  <div class="reason">
+    <h3><span class="n">3</span>A topic people watch but don't send <span class="tag med">Instagram</span></h3>
+    <p>"How much did GTA 6 cost" is interesting but personal to no one, so Instagram viewers liked it and moved on. Shares per 1,000 views: police 1.8, BaridiMob 25.7, cost 0.8. TikTok shares held up (34) because TikTok pushes on watch time more than on sends.</p>
+    <div class="fix"><b>Fix:</b> give each video a person to send it to, and say it out loud: "send this to the friend who…". The police video had "6 stars: run or change clothes?", a side everyone wants to take.</div>
+  </div>
+</div>
+
+<h2>Full data</h2>
+<p class="sub">IG skip = share of Instagram views that left in the first 3 seconds. TT full = share who watched to the end. Follows are TikTok only (Instagram doesn't report follows per reel).</p>
+<div class="card tbl">
+<table>
+<thead><tr><th>Video</th><th>Posted</th><th>IG views</th><th>TT views</th><th>IG skip</th><th>IG avg watch</th><th>TT avg watch</th><th>Length</th><th>TT full</th><th>IG saves</th><th>TT saves</th><th>IG shares</th><th>TT shares</th><th>TT follows</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+
+<h2>Next steps</h2>
+<div class="card">
+<ol class="plan">
+  <li><b>Next video: another GTA 6 explainer.</b> The plan already teases NPCs on the end card. Pick an angle with a built-in side to take or a friend to send it to.</li>
+  <li><b>Put the comment question and the share line after the payoff,</b> both recorded in your voice. No silent cards in the middle; the 2.4 s silence cost more viewers than any scene.</li>
+  <li><b>Tease the best idea early</b> if it has to come late in the script, so viewers know there's something worth staying for.</li>
+  <li><b>Keep testing the long cut on TikTok</b> for strong topics. Two out of two GTA explainers spread at 108–116 s. Keep the 30–50 s TikTok cut for weaker topics, where it's still the safer bet.</li>
+  <li><b>Optional:</b> record line 9 now, move it after scene 23, and repost a fixed cut later as a test. The build notes already describe how to add <code>audio9.ogg</code>.</li>
+</ol>
+</div>
+
+<p class="note">Sources: Windsor.ai <code>tiktok_organic</code> and <code>instagram</code> connectors, read Dec 7, 2026 (cached copy; the Windsor trial plan can't force a fresh pull). Instagram reposts aren't available for this account's connection. TikTok views have grown since the Nov 29 report (police: 19,661 → 27,286 TT, 17,745 → 20,295 IG). The police video's TikTok average watch fell from 31.4 s to 22.3 s as it reached a wider, less engaged audience. When these numbers were read, the cost video was 5 days old and the police video 10 days old.</p>
+
+</div>
+<div id="tip"></div>
+
+<script>
+const cost=[1,.78,.66,.61,.57,.54,.52,.5,.49,.49,.48,.47,.47,.46,.45,.45,.44,.44,.42,.41,.4,.39,.39,.38,.38,.38,.37,.37,.36,.36,.36,.35,.35,.35,.35,.34,.34,.34,.33,.33,.32,.32,.31,.3,.3,.29,.28,.27,.26,.26,.25,.24,.23,.22,.22,.22,.21,.21,.21,.21,.21,.2,.2,.2,.2,.19,.19,.19,.19,.19,.19,.18,.18,.18,.18,.17,.17,.16,.16,.16,.15,.12,.08,.06,.06,.06,.05,.05,.05,.04,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.03,.02,.02,.02,.02,.02,.02,.02,.02,.02,.01,.01];
+const police=[1,.8,.68,.63,.59,.56,.55,.53,.52,.5,.46,.44,.42,.41,.4,.39,.39,.38,.38,.37,.37,.36,.36,.36,.35,.35,.35,.34,.34,.34,.33,.32,.31,.3,.29,.29,.28,.28,.27,.27,.27,.26,.26,.26,.25,.24,.24,.24,.24,.24,.23,.23,.23,.23,.23,.22,.22,.22,.21,.21,.2,.2,.2,.2,.2,.2,.19,.19,.19,.19,.18,.18,.18,.17,.16,.16,.16,.16,.15,.15,.15,.15,.15,.14,.14,.14,.14,.13,.13,.13,.13,.12,.12,.11,.1,.09,.08,.08,.07,.07,.05,.02,.01,.01,.01,.01,.01,.01,.01];
+const scenes=[[0,"hook: 2 billion?"],[5.63,"rumor"],[16.68,"the sum"],[34.93,"why thousands?"],[58.38,"testing"],[68.28,"regression"],[79.33,"silent share card"],[81.78,"question"],[88.03,"Brooks's law"],[102.88,"11 million"],[109.43,"conclusion"]];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const NS="http://www.w3.org/2000/svg";
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+const tip=document.getElementById('tip');
+const showTip=(ev,h)=>{tip.innerHTML=h;tip.style.opacity=1;const x=Math.min(ev.clientX+14,innerWidth-290);tip.style.left=x+'px';tip.style.top=(ev.clientY+14)+'px'};
+const hideTip=()=>tip.style.opacity=0;
+
+function drawRet(){
+  const s=document.getElementById('ret');s.innerHTML='';
+  const L=44,R=16,T=16,B=70,W=960,H=400,pw=W-L-R,ph=H-T-B,xm=116;
+  const X=t=>L+t/xm*pw, Y=v=>T+(1-v)*ph;
+  el('rect',{x:X(79.33),y:T,width:X(81.78)-X(79.33),height:ph,fill:css('--band')},s);
+  el('rect',{x:X(81.78),y:T,width:X(83)-X(81.78),height:ph,fill:css('--band'),opacity:.5},s);
+  for(let v=0;v<=1.001;v+=.2){el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:css('--grid')},s);const t=el('text',{x:L-8,y:Y(v)+4,'text-anchor':'end'},s);t.textContent=Math.round(v*100)+'%'}
+  for(let t=0;t<=110;t+=10){const x=el('text',{x:X(t),y:T+ph+16,'text-anchor':'middle'},s);x.textContent=t+'s'}
+  scenes.forEach(([t,n],i)=>{el('line',{x1:X(t),x2:X(t),y1:T+ph,y2:T+ph+24,stroke:css('--border')},s);const tx=el('text',{x:X(t)+3,y:T+ph+(i%2?52:38),class:'ann2'},s);tx.textContent=n});
+  const path=a=>a.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+  el('path',{d:path(police),fill:'none',stroke:css('--prev'),'stroke-width':2},s);
+  el('path',{d:path(cost),fill:'none',stroke:css('--tt'),'stroke-width':2.6},s);
+  el('circle',{cx:X(79),cy:Y(.16),r:4,fill:css('--tt')},s);el('circle',{cx:X(83),cy:Y(.06),r:4,fill:css('--tt')},s);
+  const a=el('text',{x:X(84.5),y:Y(.30),class:'ann'},s);a.textContent='16% → 6% in 4 seconds';
+  const b=el('text',{x:X(84.5),y:Y(.30)+16,class:'ann2'},s);b.textContent='silent card, then the question';
+  el('line',{x1:X(84),y1:Y(.27),x2:X(81.5),y2:Y(.13),stroke:css('--bad'),'stroke-width':1.2},s);
+  const hl=el('line',{y1:T,y2:T+ph,stroke:css('--muted'),'stroke-dasharray':'3 3',opacity:0},s);
+  const ov=el('rect',{x:L,y:T,width:pw,height:ph,fill:'transparent'},s);
+  ov.addEventListener('mousemove',ev=>{const r=s.getBoundingClientRect();const t=Math.max(0,Math.min(xm,Math.round(((ev.clientX-r.left)/r.width*W-L)/pw*xm)));hl.setAttribute('x1',X(t));hl.setAttribute('x2',X(t));hl.setAttribute('opacity',1);
+    let sc='';scenes.forEach(([st,n])=>{if(t>=st)sc=n});
+    showTip(ev,`<b>${t} s · ${sc}</b>GTA 6 cost: ${cost[t]!=null?Math.round(cost[t]*100)+'%':'–'}<br>GTA 6 police: ${police[t]!=null?Math.round(police[t]*100)+'%':'ended'}`)});
+  ov.addEventListener('mouseleave',()=>{hideTip();hl.setAttribute('opacity',0)});
+}
+
+const vids=[
+ ["Does your phone listen to you?","Nov 11",1262,210,.483,19.1,12.2,94,.021,6,2,3,3,3],
+ ["Accept cookies","Nov 14",148,475,.672,8.3,17.4,85,.042,0,1,0,0,2],
+ ["Apple slowed phones (fine)","Nov 16",1428,681,.472,16.6,12.4,94,.021,5,1,2,0,4],
+ ["Free GTA 6 download?","Nov 18",1847,231,.340,21.2,10.8,65,.014,2,2,4,1,1],
+ ["BaridiMob SMS scam","Nov 21",1520,3072,.325,23.3,6.7,44,.030,9,21,39,26,8],
+ ["GTA 6 police","Nov 27",20295,27286,.235,47.0,22.3,108,.007,55,102,37,28,81],
+ ["GTA 6 cost","Dec 2",3567,20925,.299,35.5,32.6,116,.017,7,67,3,34,59]
+];
+function drawViews(){
+  const s=document.getElementById('views');s.innerHTML='';
+  const L=56,R=12,T=24,B=58,W=960,H=360,pw=W-L-R,ph=H-T-B,ym=30000;
+  const Y=v=>T+(1-v/ym)*ph, g=pw/vids.length, bw=Math.min(34,g*.3);
+  for(let v=0;v<=ym;v+=10000){el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:css('--grid')},s);const t=el('text',{x:L-8,y:Y(v)+4,'text-anchor':'end'},s);t.textContent=v?(v/1000)+'K':'0'}
+  vids.forEach((d,i)=>{const cx=L+g*i+g/2;
+    [[d[2],'--ig',-1,'Instagram'],[d[3],'--tt',1,'TikTok']].forEach(([v,c,side,app])=>{
+      const x=side<0?cx-bw-2:cx+2;
+      const r=el('rect',{x,y:Y(v),width:bw,height:Math.max(1,Y(0)-Y(v)),rx:3,fill:css(c)},s);
+      r.addEventListener('mousemove',ev=>showTip(ev,`<b>${d[0]}</b>${app}: ${v.toLocaleString('en')} views`));r.addEventListener('mouseleave',hideTip);
+      const t=el('text',{x:x+bw/2,y:Y(v)-5,'text-anchor':'middle',class:'val'},s);t.textContent=v>=1000?(v/1000).toFixed(1)+'K':v});
+    const words=d[0].split(' ');let l1='',l2='';words.forEach(w=>{if((l1+' '+w).length<=18&&!l2)l1=(l1?l1+' ':'')+w;else l2=(l2?l2+' ':'')+w});
+    const t1=el('text',{x:cx,y:T+ph+18,'text-anchor':'middle'},s);t1.textContent=l1;
+    const t2=el('text',{x:cx,y:T+ph+33,'text-anchor':'middle'},s);t2.textContent=l2;
+    const t3=el('text',{x:cx,y:T+ph+49,'text-anchor':'middle',class:'ann2'},s);t3.textContent=d[1];
+  });
+}
+function fillTable(){
+  const p=v=>(v*100).toFixed(1)+'%', n=v=>v.toLocaleString('en');
+  document.getElementById('rows').innerHTML=vids.map(d=>`<tr class="${d[0]==='GTA 6 cost'?'hl':''}"><td>${d[0]}</td><td>${d[1]}</td><td>${n(d[2])}</td><td>${n(d[3])}</td><td>${p(d[4])}</td><td>${d[5].toFixed(1)}s</td><td>${d[6].toFixed(1)}s</td><td>${d[7]}s</td><td>${p(d[8])}</td><td>${d[9]}</td><td>${d[10]}</td><td>${d[11]}</td><td>${d[12]}</td><td>${d[13]}</td></tr>`).join('');
+}
+function all(){drawRet();drawViews()}
+fillTable();all();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',all);
+</script>
+</body>
+</html>

@@ -14,6 +14,8 @@ import baridimobTimeline from './videos/baridimob-scams/timeline.json';
 import { WorldStyleDemo, WORLD_DEMO_FRAMES } from './videos/world-style-demo/Video';
 import { Gta6PoliceMemory, TOTAL_FRAMES as gta6PoliceFrames } from './videos/gta6-police-memory/Video';
 import gta6PoliceTimeline from './videos/gta6-police-memory/timeline.json';
+import { Gta6Cost, TOTAL_FRAMES as gta6CostFrames } from './videos/gta6-cost/Video';
+import gta6CostTimeline from './videos/gta6-cost/timeline.json';
 import { CarouselDemo, SIZES, SLIDES } from './videos/carousel-demo/Carousel';
 import { RiemannCarousel, RIEMANN_SLIDES } from './videos/riemann-claude/Carousel';
 import { CAROUSEL_SIZES } from './components/carousel/Carousel';
@@ -81,6 +83,15 @@ export const RemotionRoot: React.FC = () => {
         component={Gta6PoliceMemory}
         durationInFrames={gta6PoliceFrames}
         fps={gta6PoliceTimeline.fps}
+        width={theme.canvas.width}
+        height={theme.canvas.height}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="Gta6Cost"
+        component={Gta6Cost}
+        durationInFrames={gta6CostFrames}
+        fps={gta6CostTimeline.fps}
         width={theme.canvas.width}
         height={theme.canvas.height}
         defaultProps={{ captions: true }}
