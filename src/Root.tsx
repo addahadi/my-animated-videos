@@ -16,6 +16,9 @@ import { Gta6PoliceMemory, TOTAL_FRAMES as gta6PoliceFrames } from './videos/gta
 import gta6PoliceTimeline from './videos/gta6-police-memory/timeline.json';
 import { Gta6Cost, TOTAL_FRAMES as gta6CostFrames } from './videos/gta6-cost/Video';
 import gta6CostTimeline from './videos/gta6-cost/timeline.json';
+import { Gta6Npcs, TOTAL_FRAMES as gta6NpcsFrames } from './videos/gta6-npcs/Video';
+import gta6NpcsTimeline from './videos/gta6-npcs/timeline.json';
+import { Gta6NpcsV2, Gta6NpcsV3 } from './videos/gta6-npcs/V2';
 import { CarouselDemo, SIZES, SLIDES } from './videos/carousel-demo/Carousel';
 import { RiemannCarousel, RIEMANN_SLIDES } from './videos/riemann-claude/Carousel';
 import { CAROUSEL_SIZES } from './components/carousel/Carousel';
@@ -92,6 +95,33 @@ export const RemotionRoot: React.FC = () => {
         component={Gta6Cost}
         durationInFrames={gta6CostFrames}
         fps={gta6CostTimeline.fps}
+        width={theme.canvas.width}
+        height={theme.canvas.height}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="Gta6NpcsV3"
+        component={Gta6NpcsV3}
+        durationInFrames={gta6NpcsFrames - 87}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="Gta6NpcsV2"
+        component={Gta6NpcsV2}
+        durationInFrames={gta6NpcsFrames - 87}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="Gta6Npcs"
+        component={Gta6Npcs}
+        durationInFrames={gta6NpcsFrames}
+        fps={gta6NpcsTimeline.fps}
         width={theme.canvas.width}
         height={theme.canvas.height}
         defaultProps={{ captions: true }}

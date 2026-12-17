@@ -1,0 +1,2200 @@
+{
+ "approximate": true,
+ "pages": [
+  {
+   "scene": 1,
+   "startMs": 580,
+   "endMs": 1760,
+   "words": [
+    {
+     "text": "الـNPC",
+     "startMs": 580,
+     "endMs": 958
+    },
+    {
+     "text": "اللي",
+     "startMs": 958,
+     "endMs": 1241
+    },
+    {
+     "text": "جاز",
+     "startMs": 1241,
+     "endMs": 1477
+    },
+    {
+     "text": "حداك…",
+     "startMs": 1477,
+     "endMs": 1760
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "startMs": 1760,
+   "endMs": 2400,
+   "words": [
+    {
+     "text": "دور،",
+     "startMs": 1760,
+     "endMs": 2400
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "startMs": 2400,
+   "endMs": 3140,
+   "words": [
+    {
+     "text": "يغبّر.",
+     "startMs": 2400,
+     "endMs": 3140,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 4120,
+   "endMs": 4220,
+   "words": [
+    {
+     "text": "جرب:",
+     "startMs": 4120,
+     "endMs": 4220
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 4220,
+   "endMs": 5960,
+   "words": [
+    {
+     "text": "شوف",
+     "startMs": 4220,
+     "endMs": 5045
+    },
+    {
+     "text": "طوموبيل",
+     "startMs": 5045,
+     "endMs": 5594
+    },
+    {
+     "text": "حمرا،",
+     "startMs": 5594,
+     "endMs": 5960
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 5960,
+   "endMs": 6822,
+   "words": [
+    {
+     "text": "دور",
+     "startMs": 5960,
+     "endMs": 6367
+    },
+    {
+     "text": "الكاميرا،",
+     "startMs": 6367,
+     "endMs": 6822
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 6822,
+   "endMs": 7140,
+   "words": [
+    {
+     "text": "وارجع.",
+     "startMs": 6822,
+     "endMs": 7140
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 7140,
+   "endMs": 7900,
+   "words": [
+    {
+     "text": "راحت.",
+     "startMs": 7140,
+     "endMs": 7900
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 7900,
+   "endMs": 8660,
+   "words": [
+    {
+     "text": "ماشي",
+     "startMs": 7900,
+     "endMs": 8478
+    },
+    {
+     "text": "bug،",
+     "startMs": 8478,
+     "endMs": 8660
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 8660,
+   "endMs": 10115,
+   "words": [
+    {
+     "text": "هادي",
+     "startMs": 8660,
+     "endMs": 9252
+    },
+    {
+     "text": "حيلة",
+     "startMs": 9252,
+     "endMs": 9525,
+     "key": true
+    },
+    {
+     "text": "باش",
+     "startMs": 9525,
+     "endMs": 9752
+    },
+    {
+     "text": "اللعبة",
+     "startMs": 9752,
+     "endMs": 10115
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "startMs": 10115,
+   "endMs": 10660,
+   "words": [
+    {
+     "text": "تقدر",
+     "startMs": 10115,
+     "endMs": 10388
+    },
+    {
+     "text": "تعيش.",
+     "startMs": 10388,
+     "endMs": 10660
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 11440,
+   "endMs": 12277,
+   "words": [
+    {
+     "text": "اللعبة",
+     "startMs": 11440,
+     "endMs": 11775
+    },
+    {
+     "text": "كيما",
+     "startMs": 11775,
+     "endMs": 12026
+    },
+    {
+     "text": "فيلم:",
+     "startMs": 12026,
+     "endMs": 12277
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 12277,
+   "endMs": 13400,
+   "words": [
+    {
+     "text": "30",
+     "startMs": 12277,
+     "endMs": 12605
+    },
+    {
+     "text": "صورة",
+     "startMs": 12605,
+     "endMs": 12856
+    },
+    {
+     "text": "في",
+     "startMs": 12856,
+     "endMs": 13023
+    },
+    {
+     "text": "الثانية.",
+     "startMs": 13023,
+     "endMs": 13400
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 13400,
+   "endMs": 14465,
+   "words": [
+    {
+     "text": "وقبل",
+     "startMs": 13400,
+     "endMs": 13975
+    },
+    {
+     "text": "كل",
+     "startMs": 13975,
+     "endMs": 14171
+    },
+    {
+     "text": "صورة،",
+     "startMs": 14171,
+     "endMs": 14465
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 14465,
+   "endMs": 15300,
+   "words": [
+    {
+     "text": "لازم",
+     "startMs": 14465,
+     "endMs": 14760
+    },
+    {
+     "text": "تحسب",
+     "startMs": 14760,
+     "endMs": 15055
+    },
+    {
+     "text": "كلش:",
+     "startMs": 15055,
+     "endMs": 15300
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 15300,
+   "endMs": 15887,
+   "words": [
+    {
+     "text": "الضو،",
+     "startMs": 15300,
+     "endMs": 15887
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 15887,
+   "endMs": 16639,
+   "words": [
+    {
+     "text": "الطوموبيلات،",
+     "startMs": 15887,
+     "endMs": 16639
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 16639,
+   "endMs": 17160,
+   "words": [
+    {
+     "text": "البوليس…",
+     "startMs": 16639,
+     "endMs": 17160
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 17160,
+   "endMs": 17740,
+   "words": [
+    {
+     "text": "والناس.",
+     "startMs": 17160,
+     "endMs": 17740
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 17740,
+   "endMs": 18817,
+   "words": [
+    {
+     "text": "يعني",
+     "startMs": 17740,
+     "endMs": 18431
+    },
+    {
+     "text": "عندها",
+     "startMs": 18431,
+     "endMs": 18817
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 18817,
+   "endMs": 19920,
+   "words": [
+    {
+     "text": "⁦33 millisecond⁩",
+     "startMs": 18817,
+     "endMs": 19644,
+     "key": true
+    },
+    {
+     "text": "برك،",
+     "startMs": 19644,
+     "endMs": 19920
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "startMs": 19920,
+   "endMs": 21020,
+   "words": [
+    {
+     "text": "أقل",
+     "startMs": 19920,
+     "endMs": 20360
+    },
+    {
+     "text": "من",
+     "startMs": 20360,
+     "endMs": 20536
+    },
+    {
+     "text": "غمضة",
+     "startMs": 20536,
+     "endMs": 20800
+    },
+    {
+     "text": "عين.",
+     "startMs": 20800,
+     "endMs": 21020
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 22040,
+   "endMs": 23207,
+   "words": [
+    {
+     "text": "ودروك",
+     "startMs": 22040,
+     "endMs": 22395
+    },
+    {
+     "text": "نقولو",
+     "startMs": 22395,
+     "endMs": 22750
+    },
+    {
+     "text": "كل",
+     "startMs": 22750,
+     "endMs": 22953
+    },
+    {
+     "text": "NPC",
+     "startMs": 22953,
+     "endMs": 23207
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 23207,
+   "endMs": 23765,
+   "words": [
+    {
+     "text": "يخمم",
+     "startMs": 23207,
+     "endMs": 23512
+    },
+    {
+     "text": "غير",
+     "startMs": 23512,
+     "endMs": 23765
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 23765,
+   "endMs": 24577,
+   "words": [
+    {
+     "text": "⁦0.01 millisecond⁩.",
+     "startMs": 23765,
+     "endMs": 24577
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 24577,
+   "endMs": 25440,
+   "words": [
+    {
+     "text": "عشرة",
+     "startMs": 24577,
+     "endMs": 24882
+    },
+    {
+     "text": "آلاف",
+     "startMs": 24882,
+     "endMs": 25186
+    },
+    {
+     "text": "NPC؟",
+     "startMs": 25186,
+     "endMs": 25440
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 25440,
+   "endMs": 26903,
+   "words": [
+    {
+     "text": "يوصلو",
+     "startMs": 25440,
+     "endMs": 26903
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 26903,
+   "endMs": 28420,
+   "words": [
+    {
+     "text": "⁦100 millisecond⁩.",
+     "startMs": 26903,
+     "endMs": 28420,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 28420,
+   "endMs": 29723,
+   "words": [
+    {
+     "text": "والوقت",
+     "startMs": 28420,
+     "endMs": 28987
+    },
+    {
+     "text": "اللي",
+     "startMs": 28987,
+     "endMs": 29247
+    },
+    {
+     "text": "عندها",
+     "startMs": 29247,
+     "endMs": 29550
+    },
+    {
+     "text": "33",
+     "startMs": 29550,
+     "endMs": 29723
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 29723,
+   "endMs": 29940,
+   "words": [
+    {
+     "text": "برك.",
+     "startMs": 29723,
+     "endMs": 29940
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 29940,
+   "endMs": 31192,
+   "words": [
+    {
+     "text": "الصورة",
+     "startMs": 29940,
+     "endMs": 30853
+    },
+    {
+     "text": "تعطل…",
+     "startMs": 30853,
+     "endMs": 31192
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "startMs": 31192,
+   "endMs": 32660,
+   "words": [
+    {
+     "text": "واللعبة",
+     "startMs": 31192,
+     "endMs": 31841
+    },
+    {
+     "text": "تولي",
+     "startMs": 31841,
+     "endMs": 32181
+    },
+    {
+     "text": "تقطع.",
+     "startMs": 32181,
+     "endMs": 32660,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 33220,
+   "endMs": 33934,
+   "words": [
+    {
+     "text": "الحيلة",
+     "startMs": 33220,
+     "endMs": 33577
+    },
+    {
+     "text": "الأولى:",
+     "startMs": 33577,
+     "endMs": 33934
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 33934,
+   "endMs": 35140,
+   "words": [
+    {
+     "text": "المدينة",
+     "startMs": 33934,
+     "endMs": 34336
+    },
+    {
+     "text": "ما",
+     "startMs": 34336,
+     "endMs": 34515
+    },
+    {
+     "text": "تعيشش",
+     "startMs": 34515,
+     "endMs": 34827
+    },
+    {
+     "text": "كاملة.",
+     "startMs": 34827,
+     "endMs": 35140
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 35140,
+   "endMs": 36472,
+   "words": [
+    {
+     "text": "اللعبة",
+     "startMs": 35140,
+     "endMs": 35785
+    },
+    {
+     "text": "تخلق",
+     "startMs": 35785,
+     "endMs": 36014
+    },
+    {
+     "text": "الناس",
+     "startMs": 36014,
+     "endMs": 36281
+    },
+    {
+     "text": "غير",
+     "startMs": 36281,
+     "endMs": 36472
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 36472,
+   "endMs": 37120,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 36472,
+     "endMs": 36624
+    },
+    {
+     "text": "دايرة",
+     "startMs": 36624,
+     "endMs": 36891,
+     "key": true
+    },
+    {
+     "text": "حداك.",
+     "startMs": 36891,
+     "endMs": 37120
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 37120,
+   "endMs": 38486,
+   "words": [
+    {
+     "text": "اللي",
+     "startMs": 37120,
+     "endMs": 37810
+    },
+    {
+     "text": "قدامك",
+     "startMs": 37810,
+     "endMs": 38148
+    },
+    {
+     "text": "يتصور،",
+     "startMs": 38148,
+     "endMs": 38486
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 38486,
+   "endMs": 39500,
+   "words": [
+    {
+     "text": "واللي",
+     "startMs": 38486,
+     "endMs": 38824
+    },
+    {
+     "text": "موراك",
+     "startMs": 38824,
+     "endMs": 39162
+    },
+    {
+     "text": "يتمسح.",
+     "startMs": 39162,
+     "endMs": 39500
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "startMs": 39500,
+   "endMs": 40700,
+   "words": [
+    {
+     "text": "هادي",
+     "startMs": 39500,
+     "endMs": 40104
+    },
+    {
+     "text": "اسمها",
+     "startMs": 40104,
+     "endMs": 40365
+    },
+    {
+     "text": "culling.",
+     "startMs": 40365,
+     "endMs": 40700,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 41640,
+   "endMs": 43080,
+   "words": [
+    {
+     "text": "يعني",
+     "startMs": 41640,
+     "endMs": 41938
+    },
+    {
+     "text": "المدينة",
+     "startMs": 41938,
+     "endMs": 42385
+    },
+    {
+     "text": "تتبنى",
+     "startMs": 42385,
+     "endMs": 42732,
+     "key": true
+    },
+    {
+     "text": "قدامك…",
+     "startMs": 42732,
+     "endMs": 43080
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "startMs": 43080,
+   "endMs": 44060,
+   "words": [
+    {
+     "text": "وتتهدم",
+     "startMs": 43080,
+     "endMs": 43715
+    },
+    {
+     "text": "موراك.",
+     "startMs": 43715,
+     "endMs": 44060
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 44740,
+   "endMs": 45849,
+   "words": [
+    {
+     "text": "بصح",
+     "startMs": 44740,
+     "endMs": 44992
+    },
+    {
+     "text": "تخلق",
+     "startMs": 44992,
+     "endMs": 45295
+    },
+    {
+     "text": "وتمسح",
+     "startMs": 45295,
+     "endMs": 45648
+    },
+    {
+     "text": "في",
+     "startMs": 45648,
+     "endMs": 45849
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 45849,
+   "endMs": 46404,
+   "words": [
+    {
+     "text": "كل",
+     "startMs": 45849,
+     "endMs": 46051
+    },
+    {
+     "text": "ثانية،",
+     "startMs": 46051,
+     "endMs": 46404
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 46404,
+   "endMs": 47160,
+   "words": [
+    {
+     "text": "حتى",
+     "startMs": 46404,
+     "endMs": 46656
+    },
+    {
+     "text": "هي",
+     "startMs": 46656,
+     "endMs": 46858
+    },
+    {
+     "text": "تكلف.",
+     "startMs": 46858,
+     "endMs": 47160,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 47160,
+   "endMs": 48829,
+   "words": [
+    {
+     "text": "لهذا",
+     "startMs": 47160,
+     "endMs": 47827
+    },
+    {
+     "text": "بزاف",
+     "startMs": 47827,
+     "endMs": 48113
+    },
+    {
+     "text": "ألعاب",
+     "startMs": 48113,
+     "endMs": 48447
+    },
+    {
+     "text": "يعاودو",
+     "startMs": 48447,
+     "endMs": 48829
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 48829,
+   "endMs": 49880,
+   "words": [
+    {
+     "text": "يستعملو",
+     "startMs": 48829,
+     "endMs": 49259
+    },
+    {
+     "text": "نفس",
+     "startMs": 49259,
+     "endMs": 49498,
+     "key": true
+    },
+    {
+     "text": "الـNPC:",
+     "startMs": 49498,
+     "endMs": 49880
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 49880,
+   "endMs": 51400,
+   "words": [
+    {
+     "text": "الراجل",
+     "startMs": 49880,
+     "endMs": 50654
+    },
+    {
+     "text": "اللي",
+     "startMs": 50654,
+     "endMs": 50890
+    },
+    {
+     "text": "تمسح",
+     "startMs": 50890,
+     "endMs": 51125
+    },
+    {
+     "text": "موراك،",
+     "startMs": 51125,
+     "endMs": 51400
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 51400,
+   "endMs": 52906,
+   "words": [
+    {
+     "text": "يرجع",
+     "startMs": 51400,
+     "endMs": 51912
+    },
+    {
+     "text": "قدامك",
+     "startMs": 51912,
+     "endMs": 52228
+    },
+    {
+     "text": "بوجه",
+     "startMs": 52228,
+     "endMs": 52500
+    },
+    {
+     "text": "آخر",
+     "startMs": 52500,
+     "endMs": 52906
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "startMs": 52906,
+   "endMs": 53540,
+   "words": [
+    {
+     "text": "وحوايج",
+     "startMs": 52906,
+     "endMs": 53268
+    },
+    {
+     "text": "أخرى.",
+     "startMs": 53268,
+     "endMs": 53540
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 53980,
+   "endMs": 55045,
+   "words": [
+    {
+     "text": "وهادي",
+     "startMs": 53980,
+     "endMs": 54304
+    },
+    {
+     "text": "التقنية",
+     "startMs": 54304,
+     "endMs": 54721
+    },
+    {
+     "text": "اسمها",
+     "startMs": 54721,
+     "endMs": 55045
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "startMs": 55045,
+   "endMs": 55740,
+   "words": [
+    {
+     "text": "⁦object pooling⁩.",
+     "startMs": 55045,
+     "endMs": 55740,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 56300,
+   "endMs": 57546,
+   "words": [
+    {
+     "text": "بصح",
+     "startMs": 56300,
+     "endMs": 56597
+    },
+    {
+     "text": "علاش",
+     "startMs": 56597,
+     "endMs": 56953,
+     "key": true
+    },
+    {
+     "text": "ما",
+     "startMs": 56953,
+     "endMs": 57190
+    },
+    {
+     "text": "تحسش؟",
+     "startMs": 57190,
+     "endMs": 57546
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 57546,
+   "endMs": 58080,
+   "words": [
+    {
+     "text": "بالحساب:",
+     "startMs": 57546,
+     "endMs": 58080
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 58080,
+   "endMs": 58920,
+   "words": [
+    {
+     "text": "20",
+     "startMs": 58080,
+     "endMs": 58698
+    },
+    {
+     "text": "وجه،",
+     "startMs": 58698,
+     "endMs": 58920
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 58920,
+   "endMs": 59640,
+   "words": [
+    {
+     "text": "30",
+     "startMs": 58920,
+     "endMs": 59296
+    },
+    {
+     "text": "قميجة،",
+     "startMs": 59296,
+     "endMs": 59640
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 59640,
+   "endMs": 60768,
+   "words": [
+    {
+     "text": "15",
+     "startMs": 59640,
+     "endMs": 60152
+    },
+    {
+     "text": "سروال،",
+     "startMs": 60152,
+     "endMs": 60768
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 60768,
+   "endMs": 62140,
+   "words": [
+    {
+     "text": "10",
+     "startMs": 60768,
+     "endMs": 61120
+    },
+    {
+     "text": "تاع",
+     "startMs": 61120,
+     "endMs": 61700
+    },
+    {
+     "text": "شعر.",
+     "startMs": 61700,
+     "endMs": 62140
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 62140,
+   "endMs": 63160,
+   "words": [
+    {
+     "text": "ضربهم:",
+     "startMs": 62140,
+     "endMs": 63160
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "startMs": 63160,
+   "endMs": 64520,
+   "words": [
+    {
+     "text": "90",
+     "startMs": 63160,
+     "endMs": 63620,
+     "key": true
+    },
+    {
+     "text": "ألف",
+     "startMs": 63620,
+     "endMs": 63870,
+     "key": true
+    },
+    {
+     "text": "واحد",
+     "startMs": 63870,
+     "endMs": 64170
+    },
+    {
+     "text": "مختلف.",
+     "startMs": 64170,
+     "endMs": 64520
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 65240,
+   "endMs": 66542,
+   "words": [
+    {
+     "text": "ابعثها",
+     "startMs": 65240,
+     "endMs": 65612
+    },
+    {
+     "text": "لصاحبك",
+     "startMs": 65612,
+     "endMs": 65984,
+     "key": true
+    },
+    {
+     "text": "اللي",
+     "startMs": 65984,
+     "endMs": 66263
+    },
+    {
+     "text": "عايش",
+     "startMs": 66263,
+     "endMs": 66542
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 66542,
+   "endMs": 67053,
+   "words": [
+    {
+     "text": "كيما",
+     "startMs": 66542,
+     "endMs": 66821
+    },
+    {
+     "text": "NPC،",
+     "startMs": 66821,
+     "endMs": 67053
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 67053,
+   "endMs": 67657,
+   "words": [
+    {
+     "text": "نفس",
+     "startMs": 67053,
+     "endMs": 67285,
+     "key": true
+    },
+    {
+     "text": "الطريق،",
+     "startMs": 67285,
+     "endMs": 67657
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 67657,
+   "endMs": 68262,
+   "words": [
+    {
+     "text": "نفس",
+     "startMs": 67657,
+     "endMs": 67890,
+     "key": true
+    },
+    {
+     "text": "اللبسة،",
+     "startMs": 67890,
+     "endMs": 68262
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "startMs": 68262,
+   "endMs": 68680,
+   "words": [
+    {
+     "text": "كل",
+     "startMs": 68262,
+     "endMs": 68448
+    },
+    {
+     "text": "يوم.",
+     "startMs": 68448,
+     "endMs": 68680
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 69360,
+   "endMs": 70169,
+   "words": [
+    {
+     "text": "الحيلة",
+     "startMs": 69360,
+     "endMs": 69741
+    },
+    {
+     "text": "الثالثة:",
+     "startMs": 69741,
+     "endMs": 70169
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 70169,
+   "endMs": 71454,
+   "words": [
+    {
+     "text": "الـNPC",
+     "startMs": 70169,
+     "endMs": 70550
+    },
+    {
+     "text": "البعيد",
+     "startMs": 70550,
+     "endMs": 70931
+    },
+    {
+     "text": "ما",
+     "startMs": 70931,
+     "endMs": 71121
+    },
+    {
+     "text": "يخممش",
+     "startMs": 71121,
+     "endMs": 71454
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 71454,
+   "endMs": 71740,
+   "words": [
+    {
+     "text": "بزاف.",
+     "startMs": 71454,
+     "endMs": 71740
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 71740,
+   "endMs": 72880,
+   "words": [
+    {
+     "text": "كيما",
+     "startMs": 71740,
+     "endMs": 72175
+    },
+    {
+     "text": "العمارة",
+     "startMs": 72175,
+     "endMs": 72528
+    },
+    {
+     "text": "البعيدة،",
+     "startMs": 72528,
+     "endMs": 72880
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 72880,
+   "endMs": 74480,
+   "words": [
+    {
+     "text": "اللعبة",
+     "startMs": 72880,
+     "endMs": 73510
+    },
+    {
+     "text": "ترسمها",
+     "startMs": 73510,
+     "endMs": 73879
+    },
+    {
+     "text": "بلا",
+     "startMs": 73879,
+     "endMs": 74110
+    },
+    {
+     "text": "تفاصيل.",
+     "startMs": 74110,
+     "endMs": 74480
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 74480,
+   "endMs": 76000,
+   "words": [
+    {
+     "text": "هادي",
+     "startMs": 74480,
+     "endMs": 75118
+    },
+    {
+     "text": "اسمها",
+     "startMs": 75118,
+     "endMs": 75559
+    },
+    {
+     "text": "⁦AI LOD⁩،",
+     "startMs": 75559,
+     "endMs": 76000,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 76000,
+   "endMs": 77060,
+   "words": [
+    {
+     "text": "⁦level of detail⁩.",
+     "startMs": 76000,
+     "endMs": 77060
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 77060,
+   "endMs": 78386,
+   "words": [
+    {
+     "text": "والعقل",
+     "startMs": 77060,
+     "endMs": 77743
+    },
+    {
+     "text": "حتى",
+     "startMs": 77743,
+     "endMs": 77957
+    },
+    {
+     "text": "هو",
+     "startMs": 77957,
+     "endMs": 78129
+    },
+    {
+     "text": "عندو",
+     "startMs": 78129,
+     "endMs": 78386
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "startMs": 78386,
+   "endMs": 78600,
+   "words": [
+    {
+     "text": "LOD.",
+     "startMs": 78386,
+     "endMs": 78600,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 79120,
+   "endMs": 80080,
+   "words": [
+    {
+     "text": "القريب",
+     "startMs": 79120,
+     "endMs": 79440
+    },
+    {
+     "text": "منك",
+     "startMs": 79440,
+     "endMs": 79640
+    },
+    {
+     "text": "عندو",
+     "startMs": 79640,
+     "endMs": 79880
+    },
+    {
+     "text": "عقل",
+     "startMs": 79880,
+     "endMs": 80080,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 80080,
+   "endMs": 80320,
+   "words": [
+    {
+     "text": "كامل:",
+     "startMs": 80080,
+     "endMs": 80320
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 80320,
+   "endMs": 80983,
+   "words": [
+    {
+     "text": "يشوفك،",
+     "startMs": 80320,
+     "endMs": 80983
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 80983,
+   "endMs": 81860,
+   "words": [
+    {
+     "text": "ويختار",
+     "startMs": 80983,
+     "endMs": 81352
+    },
+    {
+     "text": "وين",
+     "startMs": 81352,
+     "endMs": 81583
+    },
+    {
+     "text": "يروح.",
+     "startMs": 81583,
+     "endMs": 81860
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 81860,
+   "endMs": 83230,
+   "words": [
+    {
+     "text": "اللي",
+     "startMs": 81860,
+     "endMs": 82503
+    },
+    {
+     "text": "بعيد",
+     "startMs": 82503,
+     "endMs": 82745
+    },
+    {
+     "text": "شوية",
+     "startMs": 82745,
+     "endMs": 82988
+    },
+    {
+     "text": "يمشي",
+     "startMs": 82988,
+     "endMs": 83230
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 83230,
+   "endMs": 84120,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 83230,
+     "endMs": 83392
+    },
+    {
+     "text": "طريق",
+     "startMs": 83392,
+     "endMs": 83635,
+     "key": true
+    },
+    {
+     "text": "مرسوم",
+     "startMs": 83635,
+     "endMs": 83918
+    },
+    {
+     "text": "برك.",
+     "startMs": 83918,
+     "endMs": 84120
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 84120,
+   "endMs": 85630,
+   "words": [
+    {
+     "text": "واللي",
+     "startMs": 84120,
+     "endMs": 85030
+    },
+    {
+     "text": "بعيد",
+     "startMs": 85030,
+     "endMs": 85330
+    },
+    {
+     "text": "بزاف؟",
+     "startMs": 85330,
+     "endMs": 85630
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 85630,
+   "endMs": 86580,
+   "words": [
+    {
+     "text": "ماهوش",
+     "startMs": 85630,
+     "endMs": 85980
+    },
+    {
+     "text": "حتى",
+     "startMs": 85980,
+     "endMs": 86230
+    },
+    {
+     "text": "إنسان،",
+     "startMs": 86230,
+     "endMs": 86580
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 86580,
+   "endMs": 87343,
+   "words": [
+    {
+     "text": "غير",
+     "startMs": 86580,
+     "endMs": 87162
+    },
+    {
+     "text": "رقم:",
+     "startMs": 87162,
+     "endMs": 87343,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 87343,
+   "endMs": 88142,
+   "words": [
+    {
+     "text": "هاد",
+     "startMs": 87343,
+     "endMs": 87525
+    },
+    {
+     "text": "الشارع",
+     "startMs": 87525,
+     "endMs": 87815
+    },
+    {
+     "text": "فيه",
+     "startMs": 87815,
+     "endMs": 87997
+    },
+    {
+     "text": "30",
+     "startMs": 87997,
+     "endMs": 88142
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 88142,
+   "endMs": 88360,
+   "words": [
+    {
+     "text": "واحد.",
+     "startMs": 88142,
+     "endMs": 88360
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 88360,
+   "endMs": 89125,
+   "words": [
+    {
+     "text": "تقرب؟",
+     "startMs": 88360,
+     "endMs": 89125
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "startMs": 89125,
+   "endMs": 90340,
+   "words": [
+    {
+     "text": "الرقم",
+     "startMs": 89125,
+     "endMs": 89598
+    },
+    {
+     "text": "يولي",
+     "startMs": 89598,
+     "endMs": 90002
+    },
+    {
+     "text": "ناس.",
+     "startMs": 90002,
+     "endMs": 90340,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 91340,
+   "endMs": 92494,
+   "words": [
+    {
+     "text": "والـNPC",
+     "startMs": 91340,
+     "endMs": 91773
+    },
+    {
+     "text": "القريب",
+     "startMs": 91773,
+     "endMs": 92158
+    },
+    {
+     "text": "كيفاش",
+     "startMs": 92158,
+     "endMs": 92494
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 92494,
+   "endMs": 92943,
+   "words": [
+    {
+     "text": "يخمم؟",
+     "startMs": 92494,
+     "endMs": 92943
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 92943,
+   "endMs": 93520,
+   "words": [
+    {
+     "text": "بشكل",
+     "startMs": 92943,
+     "endMs": 93231
+    },
+    {
+     "text": "مبسط،",
+     "startMs": 93231,
+     "endMs": 93520
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 93520,
+   "endMs": 95541,
+   "words": [
+    {
+     "text": "كل",
+     "startMs": 93520,
+     "endMs": 93976
+    },
+    {
+     "text": "حاجة",
+     "startMs": 93976,
+     "endMs": 94420
+    },
+    {
+     "text": "عندها",
+     "startMs": 94420,
+     "endMs": 95097
+    },
+    {
+     "text": "نقطة:",
+     "startMs": 95097,
+     "endMs": 95541,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 95541,
+   "endMs": 96355,
+   "words": [
+    {
+     "text": "جيعان",
+     "startMs": 95541,
+     "endMs": 96059,
+     "key": true
+    },
+    {
+     "text": "0.8،",
+     "startMs": 96059,
+     "endMs": 96355
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 96355,
+   "endMs": 97094,
+   "words": [
+    {
+     "text": "عيان",
+     "startMs": 96355,
+     "endMs": 96798,
+     "key": true
+    },
+    {
+     "text": "0.3،",
+     "startMs": 96798,
+     "endMs": 97094
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 97094,
+   "endMs": 97760,
+   "words": [
+    {
+     "text": "خايف",
+     "startMs": 97094,
+     "endMs": 97538
+    },
+    {
+     "text": "0.",
+     "startMs": 97538,
+     "endMs": 97760
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 97760,
+   "endMs": 99291,
+   "words": [
+    {
+     "text": "القيمة",
+     "startMs": 97760,
+     "endMs": 98605
+    },
+    {
+     "text": "الأكبر",
+     "startMs": 98605,
+     "endMs": 98910
+    },
+    {
+     "text": "هي",
+     "startMs": 98910,
+     "endMs": 99062
+    },
+    {
+     "text": "اللي",
+     "startMs": 99062,
+     "endMs": 99291
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 99291,
+   "endMs": 99520,
+   "words": [
+    {
+     "text": "تربح،",
+     "startMs": 99291,
+     "endMs": 99520,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 99520,
+   "endMs": 100626,
+   "words": [
+    {
+     "text": "في",
+     "startMs": 99520,
+     "endMs": 100010
+    },
+    {
+     "text": "هاد",
+     "startMs": 100010,
+     "endMs": 100172
+    },
+    {
+     "text": "الحالة",
+     "startMs": 100172,
+     "endMs": 100431
+    },
+    {
+     "text": "يروح",
+     "startMs": 100431,
+     "endMs": 100626
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 100626,
+   "endMs": 100820,
+   "words": [
+    {
+     "text": "ياكل.",
+     "startMs": 100626,
+     "endMs": 100820
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 100820,
+   "endMs": 102180,
+   "words": [
+    {
+     "text": "تيري؟",
+     "startMs": 100820,
+     "endMs": 102180
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 102180,
+   "endMs": 103320,
+   "words": [
+    {
+     "text": "خايف",
+     "startMs": 102180,
+     "endMs": 102751
+    },
+    {
+     "text": "تطلع",
+     "startMs": 102751,
+     "endMs": 103061
+    },
+    {
+     "text": "لـ1،",
+     "startMs": 103061,
+     "endMs": 103320
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 103320,
+   "endMs": 104375,
+   "words": [
+    {
+     "text": "تولي",
+     "startMs": 103320,
+     "endMs": 103818
+    },
+    {
+     "text": "هي",
+     "startMs": 103818,
+     "endMs": 104004
+    },
+    {
+     "text": "الأكبر…",
+     "startMs": 104004,
+     "endMs": 104375
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 104375,
+   "endMs": 104700,
+   "words": [
+    {
+     "text": "ويهرب.",
+     "startMs": 104375,
+     "endMs": 104700,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "startMs": 104700,
+   "endMs": 106520,
+   "words": [
+    {
+     "text": "هادي",
+     "startMs": 104700,
+     "endMs": 105500
+    },
+    {
+     "text": "اسمها",
+     "startMs": 105500,
+     "endMs": 105897
+    },
+    {
+     "text": "⁦utility AI⁩.",
+     "startMs": 105897,
+     "endMs": 106520,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 107060,
+   "endMs": 107400,
+   "words": [
+    {
+     "text": "وانت،",
+     "startMs": 107060,
+     "endMs": 107400
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 107400,
+   "endMs": 108660,
+   "words": [
+    {
+     "text": "لو",
+     "startMs": 107400,
+     "endMs": 107796
+    },
+    {
+     "text": "كنت",
+     "startMs": 107796,
+     "endMs": 108066
+    },
+    {
+     "text": "NPC",
+     "startMs": 108066,
+     "endMs": 108336
+    },
+    {
+     "text": "دروك،",
+     "startMs": 108336,
+     "endMs": 108660
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 108660,
+   "endMs": 110088,
+   "words": [
+    {
+     "text": "واش",
+     "startMs": 108660,
+     "endMs": 109314
+    },
+    {
+     "text": "هي",
+     "startMs": 109314,
+     "endMs": 109468
+    },
+    {
+     "text": "النقطة",
+     "startMs": 109468,
+     "endMs": 109778
+    },
+    {
+     "text": "الأكبر",
+     "startMs": 109778,
+     "endMs": 110088
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 110088,
+   "endMs": 110320,
+   "words": [
+    {
+     "text": "عندك؟",
+     "startMs": 110088,
+     "endMs": 110320
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 110320,
+   "endMs": 111380,
+   "words": [
+    {
+     "text": "جيعان",
+     "startMs": 110320,
+     "endMs": 110854,
+     "key": true
+    },
+    {
+     "text": "ولا",
+     "startMs": 110854,
+     "endMs": 111093
+    },
+    {
+     "text": "عيان؟",
+     "startMs": 111093,
+     "endMs": 111380,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "startMs": 111380,
+   "endMs": 112480,
+   "words": [
+    {
+     "text": "قولها",
+     "startMs": 111380,
+     "endMs": 111921
+    },
+    {
+     "text": "في",
+     "startMs": 111921,
+     "endMs": 112093
+    },
+    {
+     "text": "الكومنت.",
+     "startMs": 112093,
+     "endMs": 112480
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "startMs": 113080,
+   "endMs": 114312,
+   "words": [
+    {
+     "text": "والمرة",
+     "startMs": 113080,
+     "endMs": 113459
+    },
+    {
+     "text": "الجاية",
+     "startMs": 113459,
+     "endMs": 113838
+    },
+    {
+     "text": "كي",
+     "startMs": 113838,
+     "endMs": 114027
+    },
+    {
+     "text": "يغبّر",
+     "startMs": 114027,
+     "endMs": 114312,
+     "key": true
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "startMs": 114312,
+   "endMs": 114880,
+   "words": [
+    {
+     "text": "NPC",
+     "startMs": 114312,
+     "endMs": 114548
+    },
+    {
+     "text": "موراك…",
+     "startMs": 114548,
+     "endMs": 114880
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "startMs": 114880,
+   "endMs": 115980,
+   "words": [
+    {
+     "text": "راك",
+     "startMs": 114880,
+     "endMs": 115500
+    },
+    {
+     "text": "تعرف",
+     "startMs": 115500,
+     "endMs": 115740
+    },
+    {
+     "text": "علاش.",
+     "startMs": 115740,
+     "endMs": 115980,
+     "key": true
+    }
+   ]
+  }
+ ]
+}

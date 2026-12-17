@@ -1,0 +1,863 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "videos/gta-npcs/narration-master.wav",
+  "durationSec": 120.1,
+  "durationFrames": 3603,
+  "style": "world",
+  "slug": "gta6-npcs",
+  "narrationEdit": [
+    {
+      "clip": "audio1.wav",
+      "srcInSec": 1.0,
+      "srcOutSec": 4.25,
+      "masterStartSec": 0.0,
+      "masterEndSec": 3.25
+    },
+    {
+      "clip": "audio2.wav",
+      "srcInSec": 0.25,
+      "srcOutSec": 7.55,
+      "masterStartSec": 3.45,
+      "masterEndSec": 10.75
+    },
+    {
+      "clip": "audio3.wav",
+      "srcInSec": 1.55,
+      "srcOutSec": 11.65,
+      "masterStartSec": 11.0,
+      "masterEndSec": 21.1
+    },
+    {
+      "clip": "audio4.wav",
+      "srcInSec": 1.35,
+      "srcOutSec": 12.75,
+      "masterStartSec": 21.35,
+      "masterEndSec": 32.75
+    },
+    {
+      "clip": "audio5.wav",
+      "srcInSec": 2.25,
+      "srcOutSec": 10.06,
+      "masterStartSec": 33.05,
+      "masterEndSec": 40.86
+    },
+    {
+      "clip": "audio5.wav",
+      "srcInSec": 10.06,
+      "srcOutSec": 12.95,
+      "masterStartSec": 41.21,
+      "masterEndSec": 44.1
+    },
+    {
+      "clip": "audio6.wav",
+      "srcInSec": 1.8,
+      "srcOutSec": 11.05,
+      "masterStartSec": 44.35,
+      "masterEndSec": 53.6
+    },
+    {
+      "clip": "audio7.wav",
+      "srcInSec": 1.4,
+      "srcOutSec": 3.45,
+      "masterStartSec": 53.75,
+      "masterEndSec": 55.8
+    },
+    {
+      "clip": "audio8.wav",
+      "srcInSec": 1.65,
+      "srcOutSec": 10.15,
+      "masterStartSec": 56.05,
+      "masterEndSec": 64.55
+    },
+    {
+      "clip": "audio9.wav",
+      "srcInSec": 2.3,
+      "srcOutSec": 6.15,
+      "masterStartSec": 64.85,
+      "masterEndSec": 68.7
+    },
+    {
+      "clip": "audio10.wav",
+      "srcInSec": 1.1,
+      "srcOutSec": 22.45,
+      "masterStartSec": 69.0,
+      "masterEndSec": 90.35
+    },
+    {
+      "clip": "audio11.wav",
+      "srcInSec": 1.05,
+      "srcOutSec": 17.05,
+      "masterStartSec": 90.6,
+      "masterEndSec": 106.6
+    },
+    {
+      "clip": "audio12.wav",
+      "srcInSec": 1.85,
+      "srcOutSec": 11.05,
+      "masterStartSec": 106.9,
+      "masterEndSec": 116.1
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "startSec": 0.0,
+      "endSec": 3.45,
+      "startFrame": 0,
+      "endFrame": 104,
+      "voiceover": "الـ NPC اللي جاز حداك... دور، يغبّر.",
+      "component": "HookVanish",
+      "props": {
+        "hero": "yellow",
+        "npc": "neutral",
+        "cone": "blue",
+        "hookText": "دور… يغبّر 👀"
+      },
+      "events": {
+        "hookText": 0.0,
+        "npcPass": 0.1,
+        "turnAway": 1.55,
+        "npcPuff": 2.3,
+        "qMark": 2.8
+      },
+      "onScreenText": "دور… يغبّر 👀",
+      "sfx": [
+        "steps",
+        "whoosh-short",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "hook",
+      "style": "world"
+    },
+    {
+      "id": 2,
+      "startSec": 3.45,
+      "endSec": 11.0,
+      "startFrame": 104,
+      "endFrame": 330,
+      "voiceover": "جرب: شوف طوموبيل حمرا، دور الكاميرا، وارجع. راحت. ماشي bug، هادي حيلة باش اللعبة تقدر تعيش.",
+      "component": "CameraTest",
+      "props": {
+        "car": "red",
+        "steps": [
+          "شوف",
+          "دور",
+          "ارجع"
+        ],
+        "stamp": "ماشي bug",
+        "sticker": "حيلة ✓"
+      },
+      "events": {
+        "try": 3.55,
+        "redCar": 5.35,
+        "turn": 5.75,
+        "turnBack": 6.65,
+        "gone": 7.0,
+        "notBug": 7.65,
+        "trick": 8.9,
+        "budgetTease": 10.1
+      },
+      "onScreenText": "ماشي bug… حيلة",
+      "sfx": [
+        "pop",
+        "whoosh-short",
+        "whoosh-short",
+        "hit",
+        "stamp",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "open loop",
+      "style": "world"
+    },
+    {
+      "id": 3,
+      "startSec": 11.0,
+      "endSec": 21.35,
+      "startFrame": 330,
+      "endFrame": 640,
+      "voiceover": "اللعبة كيما فيلم: 30 صورة في الثانية. وقبل كل صورة، لازم تحسب كلش: الضو، الطوموبيلات، البوليس... والناس. يعني عندها 33 millisecond برك، أقل من غمضة عين.",
+      "component": "FrameBudget",
+      "props": {
+        "frames": 30,
+        "checklist": [
+          "الضو",
+          "الطوموبيلات",
+          "البوليس",
+          "الناس"
+        ],
+        "budgetMs": 33,
+        "blinkMs": 150,
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "filmStrip": 11.75,
+        "count30": 12.1,
+        "oneFrame": 13.3,
+        "light": 15.15,
+        "cars": 15.7,
+        "police": 16.3,
+        "people": 17.0,
+        "stopwatch": 18.35,
+        "ms33": 18.8,
+        "hudBudgetIn": 19.25,
+        "blink": 20.25
+      },
+      "onScreenText": "30 صورة · 33 ms ⏱️",
+      "sfx": [
+        "whoosh-short",
+        "tick-roll",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "ding",
+        "pop-soft"
+      ],
+      "tool": "remotion",
+      "role": "explain (hard)",
+      "style": "report"
+    },
+    {
+      "id": 4,
+      "startSec": 21.35,
+      "endSec": 33.05,
+      "startFrame": 640,
+      "endFrame": 991,
+      "voiceover": "ودروك نقولو كل NPC يخمم غير 0.01 millisecond. عشرة آلاف NPC؟ يوصلو 100 millisecond. والوقت اللي عندها 33 برك. الصورة تعطل... واللعبة تولي تقطع.",
+      "component": "CrowdOverload",
+      "props": {
+        "perNpcMs": 0.01,
+        "npcs": 10000,
+        "totalMs": 100,
+        "assumption": "نقولو",
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "assume": 21.9,
+        "oneNpc": 22.6,
+        "cost001": 23.7,
+        "crowdFill": 25.4,
+        "budgetRise": 26.9,
+        "ms100": 27.45,
+        "limitLine": 29.1,
+        "stutter": 30.5,
+        "lagStamp": 31.8
+      },
+      "onScreenText": "100 ms > 33 ms ❌",
+      "sfx": [
+        "pop",
+        "pop",
+        "tick-roll",
+        "buzz",
+        "hit",
+        "strike"
+      ],
+      "tool": "remotion",
+      "role": "explain (scale)",
+      "style": "world"
+    },
+    {
+      "id": 5,
+      "startSec": 33.05,
+      "endSec": 41.21,
+      "startFrame": 991,
+      "endFrame": 1236,
+      "voiceover": "الحيلة الأولى: المدينة ما تعيشش كاملة. اللعبة تخلق الناس غير في دايرة حداك. اللي قدامك يتصور، واللي موراك يتمسح. هادي اسمها culling.",
+      "component": "CullingRing",
+      "props": {
+        "chapter": "1 · culling",
+        "ringRadius": 320,
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "chapterPill": 33.1,
+        "emptyCity": 33.8,
+        "ring": 36.3,
+        "spawnFront": 37.45,
+        "deleteBack": 38.55,
+        "term": 40.05,
+        "slot1": 40.25,
+        "budgetDrop": 40.5
+      },
+      "onScreenText": "culling: غير حداك",
+      "sfx": [
+        "pop-soft",
+        "zoom",
+        "draw",
+        "pop",
+        "pop",
+        "strike",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "world"
+    },
+    {
+      "id": 6,
+      "startSec": 41.21,
+      "endSec": 44.35,
+      "startFrame": 1236,
+      "endFrame": 1330,
+      "voiceover": "يعني المدينة تتبنى قدامك... وتتهدم موراك.",
+      "component": "CityBuildsAhead",
+      "props": {
+        "stamp": "تتبنى قدامك"
+      },
+      "events": {
+        "heroWalks": 40.9,
+        "buildAhead": 41.85,
+        "tearBehind": 42.85,
+        "stamp": 43.45
+      },
+      "onScreenText": "تتبنى قدامك 🏗️",
+      "sfx": [
+        "pop",
+        "pop",
+        "strike"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "world"
+    },
+    {
+      "id": 7,
+      "startSec": 44.35,
+      "endSec": 53.75,
+      "startFrame": 1330,
+      "endFrame": 1612,
+      "voiceover": "بصح تخلق وتمسح في كل ثانية، حتى هي تكلف. (لهذا) بزاف ألعاب يعاودو يستعملو نفس الـ NPC: الراجل اللي تمسح موراك، يرجع قدامك بوجه آخر وحوايج أخرى.",
+      "component": "RecycleNpc",
+      "props": {
+        "chapter": "2 · pooling",
+        "swap": {
+          "face": true,
+          "shirt": true
+        },
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "churn": 44.85,
+        "costTicks": 46.15,
+        "chapterPill": 47.35,
+        "sameNpc": 49.0,
+        "manBehind": 50.1,
+        "intoPool": 50.85,
+        "outFront": 51.35,
+        "newFace": 52.05,
+        "newShirt": 52.55
+      },
+      "onScreenText": "نفس الـ NPC… وجه جديد",
+      "sfx": [
+        "tick",
+        "tick",
+        "buzz",
+        "pop-soft",
+        "whoosh-short",
+        "pop",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "world"
+    },
+    {
+      "id": 8,
+      "startSec": 53.75,
+      "endSec": 56.05,
+      "startFrame": 1612,
+      "endFrame": 1682,
+      "voiceover": "وهادي (التقنية) اسمها object pooling.",
+      "component": "PoolTerm",
+      "props": {
+        "pool": 5,
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "poolBox": 53.8,
+        "term": 54.75,
+        "slot2": 55.25,
+        "budgetDrop": 55.45
+      },
+      "onScreenText": "object pooling ♻️",
+      "sfx": [
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain",
+      "style": "report"
+    },
+    {
+      "id": 9,
+      "startSec": 56.05,
+      "endSec": 64.85,
+      "startFrame": 1682,
+      "endFrame": 1945,
+      "voiceover": "بصح (علاش ما تحسش)؟ بالحساب: 20 وجه، 30 قميجة، 15 سروال، 10 تاع شعر. ضربهم: 90 ألف واحد مختلف.",
+      "component": "OutfitCombos",
+      "props": {
+        "reels": [
+          {
+            "n": 20,
+            "label": "وجه"
+          },
+          {
+            "n": 30,
+            "label": "قميجة"
+          },
+          {
+            "n": 15,
+            "label": "سروال"
+          },
+          {
+            "n": 10,
+            "label": "شعر"
+          }
+        ],
+        "result": 90000
+      },
+      "events": {
+        "why": 57.1,
+        "math": 57.95,
+        "faces": 58.95,
+        "shirts": 59.5,
+        "pants": 60.25,
+        "hair": 61.15,
+        "multiply": 62.05,
+        "roll": 62.85,
+        "result": 63.4,
+        "crowdGrid": 63.95
+      },
+      "onScreenText": "90,000 شخص 🤯",
+      "sfx": [
+        "pop",
+        "tick",
+        "tick",
+        "tick",
+        "tick",
+        "whoosh",
+        "tick-roll",
+        "hit"
+      ],
+      "tool": "remotion",
+      "role": "aha",
+      "style": "report"
+    },
+    {
+      "id": 10,
+      "startSec": 64.85,
+      "endSec": 69.0,
+      "startFrame": 1945,
+      "endFrame": 2070,
+      "voiceover": "ابعثها لصاحبك اللي عايش كيما NPC، نفس الطريق، نفس اللبسة، كل يوم.",
+      "component": "ShareNpcFriend",
+      "props": {
+        "text": "ابعثها لصاحبك اللي عايش كيما NPC",
+        "icon": "send",
+        "loopPath": true
+      },
+      "events": {
+        "card": 64.85,
+        "sendIcon": 65.35,
+        "loopRoute": 66.6,
+        "sameClothes": 67.45,
+        "everyDay": 68.0
+      },
+      "onScreenText": "لصاحبك الـ NPC 😅",
+      "sfx": [
+        "whoosh-short",
+        "pop",
+        "draw",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "share",
+      "style": "report"
+    },
+    {
+      "id": 11,
+      "startSec": 69.0,
+      "endSec": 78.9,
+      "startFrame": 2070,
+      "endFrame": 2367,
+      "voiceover": "الحيلة الثالثة: الـ NPC البعيد ما يخممش بزاف. كيما العمارة البعيدة، اللعبة ترسمها بلا تفاصيل. هادي اسمها AI LOD، level of detail. والعقل حتى هو عندو LOD.",
+      "component": "LodBuildings",
+      "props": {
+        "chapter": "3 · LOD",
+        "levels": [
+          "detailed",
+          "simple",
+          "box"
+        ],
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "chapterPill": 69.0,
+        "farNpc": 69.9,
+        "zoomOut": 71.8,
+        "lodSimplify": 73.25,
+        "term": 75.25,
+        "termLong": 75.85,
+        "brainLod": 77.3
+      },
+      "onScreenText": "العقل حتى هو LOD 🧠",
+      "sfx": [
+        "pop-soft",
+        "zoom",
+        "morph",
+        "ding",
+        "pop"
+      ],
+      "tool": "remotion",
+      "role": "re-hook / explain",
+      "style": "world"
+    },
+    {
+      "id": 12,
+      "startSec": 78.9,
+      "endSec": 90.6,
+      "startFrame": 2367,
+      "endFrame": 2718,
+      "voiceover": "القريب منك عندو عقل كامل: يشوفك، ويختار وين يروح. اللي بعيد شوية يمشي في طريق مرسوم برك. واللي بعيد بزاف؟ ماهوش حتى إنسان، غير رقم: هاد الشارع فيه 30 واحد. تقرب؟ الرقم يولي ناس.",
+      "component": "AiLodRings",
+      "props": {
+        "rings": [
+          {
+            "label": "عقل",
+            "r": 220
+          },
+          {
+            "label": "طريق",
+            "r": 420
+          },
+          {
+            "label": "رقم",
+            "r": 640
+          }
+        ],
+        "streetCount": 30,
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "ring1": 78.9,
+        "brainBadge": 79.65,
+        "looks": 80.25,
+        "chooses": 80.9,
+        "ring2": 82.05,
+        "rail": 83.15,
+        "ring3": 84.45,
+        "notHuman": 85.25,
+        "numberTag": 86.25,
+        "count30": 87.6,
+        "approach": 88.3,
+        "numberToPeople": 89.15,
+        "slot3": 89.8
+      },
+      "onScreenText": "قريب: عقل · بعيد: طريق · بزاف: رقم",
+      "sfx": [
+        "draw",
+        "pop",
+        "pop",
+        "draw",
+        "pop",
+        "morph",
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain (hardest idea)",
+      "style": "world"
+    },
+    {
+      "id": 13,
+      "startSec": 90.6,
+      "endSec": 106.9,
+      "startFrame": 2718,
+      "endFrame": 3207,
+      "voiceover": "والـ NPC القريب كيفاش يخمم؟ بشكل مبسط، كل حاجة عندها نقطة: جيعان 0.8، عيان 0.3، خايف 0. القيمة الأكبر هي اللي تربح، في هاد الحالة يروح ياكل. (كون) تيري؟ خايف تطلع لـ 1، تولي هي الأكبر... ويهرب. هادي اسمها utility AI.",
+      "component": "UtilityScores",
+      "props": {
+        "scores": [
+          {
+            "label": "جيعان",
+            "v": 0.8,
+            "action": "ياكل"
+          },
+          {
+            "label": "عيان",
+            "v": 0.3,
+            "action": "يرقد"
+          },
+          {
+            "label": "خايف",
+            "v": 0.0,
+            "action": "يهرب"
+          }
+        ],
+        "gunshot": {
+          "scared": 1.0
+        },
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "npcCard": 90.6,
+        "simplified": 92.55,
+        "hungry": 94.45,
+        "tired": 95.5,
+        "scared": 96.7,
+        "biggestWins": 98.25,
+        "goEat": 100.2,
+        "gunshot": 101.25,
+        "scaredTo1": 102.5,
+        "newWinner": 103.25,
+        "flees": 104.05,
+        "term": 105.45,
+        "slot4": 105.95
+      },
+      "onScreenText": "الأكبر يربح 🏆",
+      "sfx": [
+        "pop",
+        "pop-soft",
+        "tick",
+        "tick",
+        "tick",
+        "ding",
+        "pop",
+        "hit",
+        "tick-roll",
+        "whoosh",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "explain + aha",
+      "style": "report"
+    },
+    {
+      "id": 14,
+      "startSec": 106.9,
+      "endSec": 112.75,
+      "startFrame": 3207,
+      "endFrame": 3382,
+      "voiceover": "وانت، لو كنت NPC دروك، واش هي النقطة الأكبر عندك؟ جيعان ولا عيان؟ قولها في الكومنت.",
+      "component": "ViewerScores",
+      "props": {
+        "options": [
+          {
+            "label": "جيعان",
+            "tone": "yellow"
+          },
+          {
+            "label": "عيان",
+            "tone": "blue"
+          }
+        ]
+      },
+      "events": {
+        "youCard": 106.95,
+        "question": 109.05,
+        "optHungry": 110.15,
+        "optTired": 110.75,
+        "comment": 111.5
+      },
+      "onScreenText": "جيعان ولا عيان؟ 👇",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop-soft"
+      ],
+      "tool": "remotion",
+      "role": "comment prompt",
+      "style": "report"
+    },
+    {
+      "id": 15,
+      "startSec": 112.75,
+      "endSec": 116.15,
+      "startFrame": 3382,
+      "endFrame": 3484,
+      "voiceover": "والمرة الجاية كي يغبّر NPC موراك... راك تعرف علاش.",
+      "component": "CallbackVanish",
+      "props": {
+        "labels": [
+          "culling",
+          "pooling",
+          "LOD"
+        ],
+        "budget": {
+          "limitMs": 33
+        },
+        "slots": [
+          "culling",
+          "pooling",
+          "LOD",
+          "utility AI"
+        ]
+      },
+      "events": {
+        "mapBack": 112.8,
+        "npcPuff": 113.65,
+        "labelsOn": 114.35,
+        "wink": 114.9
+      },
+      "onScreenText": "دروك تعرف علاش 😉",
+      "sfx": [
+        "steps",
+        "whoosh-short",
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "payoff / loop",
+      "style": "world"
+    },
+    {
+      "id": 16,
+      "startSec": 116.15,
+      "endSec": 118.3,
+      "startFrame": 3484,
+      "endFrame": 3549,
+      "voiceover": "",
+      "component": "SaveFrame",
+      "props": {
+        "title": "كيفاش اللعبة تعيّش مدينة",
+        "budget": "33 ms / صورة",
+        "rows": [
+          [
+            "culling",
+            "غير الناس اللي حداك"
+          ],
+          [
+            "object pooling",
+            "نفس الـ NPC بوجه جديد"
+          ],
+          [
+            "AI LOD",
+            "البعيد = طريق ولا رقم"
+          ],
+          [
+            "utility AI",
+            "النقطة الأكبر تربح"
+          ]
+        ]
+      },
+      "events": {
+        "card": 116.2,
+        "rows": 116.4,
+        "holdUntil": 118.3
+      },
+      "onScreenText": "33 ms · 4 حيل",
+      "sfx": [
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "save frame",
+      "style": "report"
+    },
+    {
+      "id": 17,
+      "startSec": 118.3,
+      "endSec": 120.1,
+      "startFrame": 3549,
+      "endFrame": 3603,
+      "voiceover": "",
+      "component": "EndCard",
+      "props": {
+        "objects": [
+          "npc",
+          "ring"
+        ],
+        "stamp": "EXPLAINED",
+        "tagline": "TECH · EXPLAINED SIMPLY",
+        "buttonText": "FOLLOW",
+        "teaser": null
+      },
+      "events": {
+        "in": 118.35,
+        "button": 119.0
+      },
+      "onScreenText": "Runtime.tech",
+      "sfx": [
+        "whoosh-short",
+        "ding"
+      ],
+      "tool": "remotion",
+      "role": "follow CTA",
+      "style": "report"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "file": "videos/gta-npcs/narration-master.wav",
+  "samples": 5764800,
+  "durationSec": 120.1,
+  "speechEndSec": 116.1,
+  "tailSec": 4.0,
+  "narrationEdit": [
+    {
+      "clip": "audio1.wav",
+      "srcInSec": 1.0,
+      "srcOutSec": 4.25,
+      "masterStartSec": 0.0,
+      "masterEndSec": 3.25
+    },
+    {
+      "clip": "audio2.wav",
+      "srcInSec": 0.25,
+      "srcOutSec": 7.55,
+      "masterStartSec": 3.45,
+      "masterEndSec": 10.75
+    },
+    {
+      "clip": "audio3.wav",
+      "srcInSec": 1.55,
+      "srcOutSec": 11.65,
+      "masterStartSec": 11.0,
+      "masterEndSec": 21.1
+    },
+    {
+      "clip": "audio4.wav",
+      "srcInSec": 1.35,
+      "srcOutSec": 12.75,
+      "masterStartSec": 21.35,
+      "masterEndSec": 32.75
+    },
+    {
+      "clip": "audio5.wav",
+      "srcInSec": 2.25,
+      "srcOutSec": 10.06,
+      "masterStartSec": 33.05,
+      "masterEndSec": 40.86
+    },
+    {
+      "clip": "audio5.wav",
+      "srcInSec": 10.06,
+      "srcOutSec": 12.95,
+      "masterStartSec": 41.21,
+      "masterEndSec": 44.1
+    },
+    {
+      "clip": "audio6.wav",
+      "srcInSec": 1.8,
+      "srcOutSec": 11.05,
+      "masterStartSec": 44.35,
+      "masterEndSec": 53.6
+    },
+    {
+      "clip": "audio7.wav",
+      "srcInSec": 1.4,
+      "srcOutSec": 3.45,
+      "masterStartSec": 53.75,
+      "masterEndSec": 55.8
+    },
+    {
+      "clip": "audio8.wav",
+      "srcInSec": 1.65,
+      "srcOutSec": 10.15,
+      "masterStartSec": 56.05,
+      "masterEndSec": 64.55
+    },
+    {
+      "clip": "audio9.wav",
+      "srcInSec": 2.3,
+      "srcOutSec": 6.15,
+      "masterStartSec": 64.85,
+      "masterEndSec": 68.7
+    },
+    {
+      "clip": "audio10.wav",
+      "srcInSec": 1.1,
+      "srcOutSec": 22.45,
+      "masterStartSec": 69.0,
+      "masterEndSec": 90.35
+    },
+    {
+      "clip": "audio11.wav",
+      "srcInSec": 1.05,
+      "srcOutSec": 17.05,
+      "masterStartSec": 90.6,
+      "masterEndSec": 106.6
+    },
+    {
+      "clip": "audio12.wav",
+      "srcInSec": 1.85,
+      "srcOutSec": 11.05,
+      "masterStartSec": 106.9,
+      "masterEndSec": 116.1
+    }
+  ]
+}

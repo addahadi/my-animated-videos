@@ -121,12 +121,19 @@ Audio: `src/lib/sfx.tsx` (`SfxTrack`, `SFX_FILES`) plays files from `public/sfx/
 | `EraChip` | world/Hud.tsx | `text`, `p`, `flash` | small HUD chip left of the meter (`GTA 5` / `GTA 6`, mode, version) |
 | `EvidenceBoard` | world/Boards.tsx | `x`, `y`, `width`, `height`, `title`, `label`, `p`, `subject`, `items [{icon,label,x,y,p,rotate,string}]`, `grow`, `count` | "file about you": folder card, pinned items, red strings |
 | `PollCard` | world/Boards.tsx | `x`, `y`, `width`, `question`, `p`, `options [{tag,label,tone,p,icon}]` | comment question with A/B options |
+| `NpcToken` | world/GameAi.tsx | `x`, `y`, `size`, `face`, `shirt`, `hair`, `kind: npc/hero/deleted`, `p`, `ghost` (0..1 dashed red outline), `tag`, `tagTone`, `zoom` | a person from above (head on shoulders); swap `face`/`shirt` to show "same object, new look" |
+| `BudgetBar` | world/GameAi.tsx | `value`, `limit`, `max`, `unit`, `label`, `p`, `flash`, `y`, `width` | HUD budget bar with a limit line; over = red, under = green (frame time, RAM, battery) |
+| `LodRings` | world/GameAi.tsx | `x`, `y`, `rings [{r,label,p}]` (p sweeps each dashed ring in), `zoom`, `fill` | concentric dashed rings with labels (spawn ring, LOD / AI LOD distance levels, range) |
+| `PoolBin` | world/GameAi.tsx | `x`, `y`, `w`, `h`, `p`, `count`, `glow`, `label` | object pool box (blue, recycle mark, idle slots) |
+| `RingGlyph` `RecycleGlyph` `LodGlyph` `BarsGlyph` `ForkGlyph` `BedGlyph` `RunGlyph` `FaceGlyph` `PantsGlyph` `HairGlyph` `StopwatchGlyph` | world/GameAi.tsx | `size`, `color`, `fill` (`hand` 0..1 on the stopwatch) | 48 px ink glyphs for game-AI topics |
 
 ## Diagrams shared by both styles
 
 | Component | File | Props (main) | Example |
 |---|---|---|---|
 | `StateMachine` | StateMachine.tsx | `states [{id,label,sub,x,y,tone,icon,p,on,dim}]`, `arrows [{from,to,label,p,bend,hl}]`, `cardW`, `cardH` | state cards that light one at a time + labelled arrows that draw (game AI, traffic light, order status) |
+| `ScoreBars` | Scores.tsx | `rows [{label,value,p,icon,unknown,tone}]`, `winner`, `crown`, `width`, `rowH` | labelled score bars with values, action icons and a crown on the winner (utility AI, ranking, votes) |
+| `FilmStrip` | Scores.tsx | `y`, `scroll` (frames), `render(i)`, `frameW`, `frameH`, `visible`, `p`, `highlight`, `lift` | scrolling film strip with sprockets (fps, animation, video frames) |
 Example of everything together: `src/videos/world-style-demo/` (composition `WorldStyleDemo`).
 
 ## Carousels (photo posts)

@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill } from 'remotion';
 import { world } from '../../theme-world';
+import { CoastalMap, CoastalMode } from './Coastal';
 
 const M = world.map;
 
@@ -181,6 +182,7 @@ export const CityMap: React.FC<{ seed?: number; cam: Cam; tints?: RoadTint[]; ve
   children,
 }) => {
   const s = cam.scale;
+  const coastal = React.useContext(CoastalMode);
   return (
     <AbsoluteFill style={{ background: M.ground, overflow: 'hidden' }}>
       <AbsoluteFill style={{ rotate: `${cam.rotate ?? 0}deg`, transformOrigin: '540px 960px' }}>
@@ -195,7 +197,7 @@ export const CityMap: React.FC<{ seed?: number; cam: Cam; tints?: RoadTint[]; ve
             transform: `translate(${540 - cam.x * s}px, ${960 - cam.y * s}px) scale(${s})`,
           }}
         >
-          <CityArt seed={seed} />
+          {coastal ? <CoastalMap wash={.26 + .17 * Math.max(0, Math.min(1, (.9-s)/.35))} /> : <CityArt seed={seed} />}
           <svg width={CITY.width} height={CITY.height} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
             {tints.map((r, i) => {
               const p = r.p ?? 1;
@@ -219,6 +221,7 @@ export const CityMap: React.FC<{ seed?: number; cam: Cam; tints?: RoadTint[]; ve
         </div>
       </AbsoluteFill>
       {veil > 0 && <AbsoluteFill style={{ background: M.veil, opacity: veil }} />}
+      {coastal && <AbsoluteFill style={{ background: 'linear-gradient(#f2f1e9cc, #f2f1e9ee 26%, #f2f1e9b0 32%, transparent 40%, transparent 69%, #f2f1e980)' }} />}
       {/* the Report vignette: centre slightly brighter */}
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse 90% 75% at 50% 48%, rgba(0,0,0,0) 55%, rgba(11,15,21,0.08) 100%)' }} />
     </AbsoluteFill>
