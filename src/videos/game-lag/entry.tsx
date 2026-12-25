@@ -1,0 +1,1 @@
+import React from 'react';import {registerRoot,Composition} from 'remotion';import {GameLag} from './Video';registerRoot(()=> <Composition id="game-lag" component={GameLag} defaultProps={{captions:true}} durationInFrames={2758} width={1080} height={1920} fps={30}/>);

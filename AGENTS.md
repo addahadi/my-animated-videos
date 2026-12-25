@@ -1,11 +1,9 @@
-# Runtime.tech gaming explainers
+# Runtime.tech · Codex
 
-The user prefers this approach for gaming videos, based on the December 2026 GTA NPC Reels.
+Read [RUNTIME.md](RUNTIME.md) at the start of every task in this workspace. It contains shared preferences, creative decisions, project handoffs and production conventions. Write new shared decisions there so Claude sees them too.
 
-- Open on recognizable gameplay in motion. In the first three seconds, use a circle or another simple cue to direct attention to one detail.
-- Ask a short question in Algerian Darija that a casual player can answer or wonder about. Let viewers see the puzzle before introducing technical terms.
-- By roughly 7–12 seconds, reveal the engineering problem. Carry the highlighted object into the custom animation so the viewer can follow the explanation.
-- Return to the opening footage for the payoff. Give viewers a detail they can spot the next time they play.
-- Adapt the timing for shorter cuts. Treat this as a creative default. Compare three-second skip rate, average watch time and shares per view across future posts.
+Use the relevant workspace skill under `.agents/skills/` for the requested stage. The four production entries link to the shared workflow files under `.claude/skills/`. If the session has not discovered a skill, open its SKILL.md directly. Keep the existing Remotion skills in place.
 
-The December 15 Reel had a lower skip rate (25.4% vs 32.4%), longer average watch time (36.4s vs 27.1s) and more shares per view (1.25% vs 0.45%) than December 7. The comparison suggests a useful test and does not establish causation.
+## Reel performance and creative decisions
+
+Before choosing a Reel topic, writing a hook, planning the opening or reviewing results, read [the shared Reel lessons](reports/reel-lessons.md). Use the evidence to guide experiments and respect the creator’s chosen approach. After a performance review, append dated findings, uncertainties and the next test there so Claude and Codex share the same record.

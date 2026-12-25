@@ -1,0 +1,552 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "game-lag-guide.flac",
+  "audioBase": "timeline directory",
+  "style": "world",
+  "durationInFrames": 2758,
+  "sampleRate": 48000,
+  "fadeMsPerEdge": 10,
+  "sourceBase": "project root",
+  "edits": [
+    {
+      "file": "videos/game-lag/audio1.ogg",
+      "startSample": 0,
+      "samples": 402432,
+      "probeSec": 8.384,
+      "silencePairsSec": [
+        0,
+        0.975,
+        0.975,
+        1.971,
+        4.461,
+        4.777,
+        7.37,
+        7.717,
+        7.944,
+        8.35
+      ],
+      "inFrame": 55,
+      "outFrame": 226,
+      "startFrame": 0,
+      "endFrame": 171
+    },
+    {
+      "file": "videos/game-lag/audio2.ogg",
+      "startSample": 402432,
+      "samples": 346112,
+      "probeSec": 7.210667,
+      "silencePairsSec": [
+        0,
+        0.673,
+        0.674,
+        1.889,
+        6.414,
+        6.736,
+        6.794,
+        7.211
+      ],
+      "inFrame": 52,
+      "outFrame": 197,
+      "startFrame": 171,
+      "endFrame": 316
+    },
+    {
+      "file": "videos/game-lag/audio3.ogg",
+      "startSample": 748544,
+      "samples": 559104,
+      "probeSec": 11.648,
+      "silencePairsSec": [
+        11.295,
+        11.648
+      ],
+      "inFrame": 17,
+      "outFrame": 335,
+      "startFrame": 316,
+      "endFrame": 634
+    },
+    {
+      "file": "videos/game-lag/audio4.ogg",
+      "startSample": 1307648,
+      "samples": 799744,
+      "probeSec": 16.661333,
+      "silencePairsSec": [
+        0,
+        1.694,
+        1.894,
+        2.501,
+        15.844,
+        16.185,
+        16.329,
+        16.661
+      ],
+      "inFrame": 72,
+      "outFrame": 480,
+      "startFrame": 634,
+      "endFrame": 1042
+    },
+    {
+      "file": "videos/game-lag/audio5.ogg",
+      "startSample": 2107392,
+      "samples": 827392,
+      "probeSec": 17.237333,
+      "silencePairsSec": [
+        0,
+        0.383,
+        0.42,
+        1.044,
+        2.701,
+        3.076,
+        6.192,
+        6.525,
+        8.696,
+        8.98,
+        16.386,
+        16.831,
+        16.843,
+        17.237
+      ],
+      "inFrame": 27,
+      "outFrame": 497,
+      "startFrame": 1042,
+      "endFrame": 1512
+    },
+    {
+      "file": "videos/game-lag/audio6.ogg",
+      "startSample": 2934784,
+      "samples": 447488,
+      "probeSec": 9.322667,
+      "silencePairsSec": [
+        0.133,
+        1.107,
+        8.25,
+        8.592,
+        8.603,
+        9.323
+      ],
+      "inFrame": 29,
+      "outFrame": 253,
+      "startFrame": 1512,
+      "endFrame": 1736
+    },
+    {
+      "file": "videos/game-lag/audio7.ogg",
+      "startSample": 3382272,
+      "samples": 547840,
+      "probeSec": 11.413333,
+      "silencePairsSec": [
+        0,
+        0.601,
+        11.071,
+        11.334
+      ],
+      "inFrame": 14,
+      "outFrame": 329,
+      "startFrame": 1736,
+      "endFrame": 2051
+    },
+    {
+      "file": "videos/game-lag/audio8.ogg",
+      "startSample": 3930112,
+      "samples": 648192,
+      "probeSec": 13.504,
+      "silencePairsSec": [
+        0,
+        0.516,
+        6.525,
+        6.906,
+        7.635,
+        7.894,
+        9.534,
+        9.82,
+        13.071,
+        13.504
+      ],
+      "inFrame": 12,
+      "outFrame": 398,
+      "startFrame": 2051,
+      "endFrame": 2437
+    },
+    {
+      "file": "videos/game-lag/audio9.ogg",
+      "startSample": 4578304,
+      "samples": 555008,
+      "probeSec": 11.562667,
+      "silencePairsSec": [
+        0,
+        0.356,
+        3.81,
+        4.152,
+        11.048,
+        11.563
+      ],
+      "inFrame": 7,
+      "outFrame": 328,
+      "startFrame": 2437,
+      "endFrame": 2758
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "startFrame": 0,
+      "endFrame": 85,
+      "startSec": 0,
+      "endSec": 2.8333333333333335,
+      "voiceover": "شوف هذا، دخل مور الصندوق ومن بعد مات.",
+      "component": "CrateReplay",
+      "props": {
+        "motion": "Open on the moving replay near 0:14. Keep doorway and red edge together. Ring the last gap, let the death land on مات.",
+        "exampleLabel": null
+      },
+      "onScreenText": "تخبّى… ومات؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "hook",
+      "effort": "M"
+    },
+    {
+      "id": 2,
+      "startFrame": 85,
+      "endFrame": 171,
+      "startSec": 2.8333333333333335,
+      "endSec": 5.7,
+      "voiceover": "ودروك قولّي، لي قتلو راه يغشّ ولا اللعبة راهي مخلّطة؟",
+      "component": "CrateReplay",
+      "props": {
+        "motion": "Back up to the final living frame. Magnify the actual 22 HP inset and keep the crate in view. Leave the cause open.",
+        "exampleLabel": null
+      },
+      "onScreenText": "يغشّ؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "question",
+      "effort": "S"
+    },
+    {
+      "id": 3,
+      "startFrame": 171,
+      "endFrame": 316,
+      "startSec": 5.7,
+      "endSec": 10.533333333333333,
+      "voiceover": "بصح على بالك بلي خصمك راه يشوف فيك في الماضي؟ إيه كيما سمعت، في الماضي. بصح كيفاش؟",
+      "component": "TwinViews",
+      "props": {
+        "motion": "Match the red edge to two stacked diagram views. Yellow shoulder still peeks out below while already hidden above. Label the example immediately.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "عندك / عندو",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "reveal",
+      "effort": "L"
+    },
+    {
+      "id": 4,
+      "startFrame": 316,
+      "endFrame": 486,
+      "startSec": 10.533333333333333,
+      "endSec": 16.2,
+      "voiceover": "كي تضغط على الـA باش تتخبّى، لوكان البيسي تاعك يستنّى الرد تاع السيرفر كل مرة غادي تحس اللعبة ثقيلة.",
+      "component": "KeyMove",
+      "props": {
+        "motion": "Show the hypothetical wait. A key depresses, a request makes a round trip before the yellow token moves. Keep the server on the right.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "لوكان تستنّى؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "contrast",
+      "effort": "M"
+    },
+    {
+      "id": 5,
+      "startFrame": 486,
+      "endFrame": 634,
+      "startSec": 16.2,
+      "endSec": 21.133333333333333,
+      "voiceover": "على هاذيك اللعبة عندك تحسب الحركة وتورّيهالك طول. هاذي يسمّوها Client-Side Prediction.",
+      "component": "KeyMove",
+      "props": {
+        "motion": "Reset to the same spot. Move on keydown while the command is still travelling. A thin outline marks the later confirmation.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Client-Side Prediction",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "prediction",
+      "effort": "M"
+    },
+    {
+      "id": 6,
+      "startFrame": 634,
+      "endFrame": 775,
+      "startSec": 21.133333333333333,
+      "endSec": 25.833333333333332,
+      "voiceover": "وفي نفس الوقت تبعث أمر الحركة في Packet، يعني حزمة صغيرة تاع داتا.",
+      "component": "Route",
+      "props": {
+        "motion": "Follow the A command into a folded packet. Let the earlier key remain visible on its face.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Packet",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "command",
+      "effort": "M"
+    },
+    {
+      "id": 7,
+      "startFrame": 775,
+      "endFrame": 897,
+      "startSec": 25.833333333333332,
+      "endSec": 29.9,
+      "voiceover": "تخرج من البيسي، تفوت على الروتر ومن ثم عبر الإنترنت للسيرفر.",
+      "component": "Route",
+      "props": {
+        "motion": "Expand one route at a time. Router blinks as the packet passes. Server catches it. Keep the A symbol distinct from the player.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "البيسي ← الروتر ← السيرفر",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "transport",
+      "effort": "M"
+    },
+    {
+      "id": 8,
+      "startFrame": 897,
+      "endFrame": 1042,
+      "startSec": 29.9,
+      "endSec": 34.733333333333334,
+      "voiceover": "السيرفر هو لي يحسب وين راك بالضبط ويبعث لخصمك تحديثات على حالة الماتش، يسمّوهم Snapshots.",
+      "component": "Route",
+      "props": {
+        "motion": "Server computes the position. Send successive tiny copies of the arena state to the opponent, each with a different shoulder position.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Snapshots",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "state",
+      "effort": "M"
+    },
+    {
+      "id": 9,
+      "startFrame": 1042,
+      "endFrame": 1234,
+      "startSec": 34.733333333333334,
+      "endSec": 41.13333333333333,
+      "voiceover": "تقولّي يا خويا أنا عندي غير أربعين Ping. هاذي أربعين ميلي ثانية روحة ورجعة بينك وبين السيرفر.",
+      "component": "PingLoop",
+      "props": {
+        "motion": "Trace the local trip out and back. One bracket covers both directions. Never label a single leg 40 or infer symmetric legs.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "مثال · 40 ms",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "measurement",
+      "effort": "M"
+    },
+    {
+      "id": 10,
+      "startFrame": 1234,
+      "endFrame": 1310,
+      "startSec": 41.13333333333333,
+      "endSec": 43.666666666666664,
+      "voiceover": "وخصمك؟ عندو الكونكسيون تاعو هو ثاني.",
+      "component": "PingLoop",
+      "props": {
+        "motion": "Light the opponent’s separate connection. Leave its latency unknown. Keep 40 beside the local loop only.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "وهو؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "distinction",
+      "effort": "S"
+    },
+    {
+      "id": 11,
+      "startFrame": 1310,
+      "endFrame": 1512,
+      "startSec": 43.666666666666664,
+      "endSec": 50.4,
+      "voiceover": "وزيد، باش يشوفك تتحرك بطريقة سلسة، اللعبة عندو تستنى شوية وتحسب الحركة بين زوج تحديثات. هاذي يسمّوها Interpolation.",
+      "component": "SnapshotBlend",
+      "props": {
+        "motion": "Pin two snapshots at the endpoints. Move a hollow marker between them on a slightly delayed playback strip. Return to the same exposed shoulder.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Interpolation",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "smoothing",
+      "effort": "L"
+    },
+    {
+      "id": 12,
+      "startFrame": 1512,
+      "endFrame": 1644,
+      "startSec": 50.4,
+      "endSec": 54.8,
+      "voiceover": "دروك نفرضو بلي نتا تخبّيت، وعندو هو ما زال كتفك باين. تيرا.",
+      "component": "TwinViews",
+      "props": {
+        "motion": "Stack the two views again. Freeze the lower sightline at تيرا. Keep the top token behind cover. A small flash only in the lower view.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "عندك / عندو",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "test",
+      "effort": "M"
+    },
+    {
+      "id": 13,
+      "startFrame": 1644,
+      "endFrame": 1736,
+      "startSec": 54.8,
+      "endSec": 57.86666666666667,
+      "voiceover": "كي يوصل أمر الطلقة للسيرفر يلقاك ديجا مورا الصندوق.",
+      "component": "Route",
+      "props": {
+        "motion": "Follow a click message from the opponent to the referee. The server’s current position is already hidden. No bullet travels on the network.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "أمر الطلقة",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "conflict",
+      "effort": "M"
+    },
+    {
+      "id": 14,
+      "startFrame": 1736,
+      "endFrame": 1851,
+      "startSec": 57.86666666666667,
+      "endSec": 61.7,
+      "voiceover": "السيرفر يقولك حبس حبس، خلّيني نشوف وين كان كتفك كي تيرا.",
+      "component": "Referee",
+      "props": {
+        "motion": "Server eyes dart between views. Freeze on the second حبس. Whistle stays silent under the voice. Raise one eyebrow and open the history strip.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "حبس حبس",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "reaction",
+      "effort": "M"
+    },
+    {
+      "id": 15,
+      "startFrame": 1851,
+      "endFrame": 2051,
+      "startSec": 61.7,
+      "endSec": 68.36666666666666,
+      "voiceover": "السيرفر يحتافظ بآخر بلايص لي كنت فيهم. يرجع مؤقتا للـHitbox تاعك، يعني المنطقة لي تتحسب فيها الإصابة.",
+      "component": "Rewind",
+      "props": {
+        "motion": "Keep the solid current token still. A dotted collision outline scrubs backward through a short position history. Enlarge the shoulder edge.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Hitbox",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "rewind",
+      "effort": "L"
+    },
+    {
+      "id": 16,
+      "startFrame": 2051,
+      "endFrame": 2144,
+      "startSec": 68.36666666666666,
+      "endSec": 71.46666666666667,
+      "voiceover": "تقريبا لنفس البلاصة لي كنت باين فيها عند خصمك كي تيرا.",
+      "component": "Rewind",
+      "props": {
+        "motion": "Stop at the estimated earlier outline, shoulder exposed. Keep the opaque crate fixed. Never move the live character back.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "تقدير وقت الطلقة",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "estimate",
+      "effort": "M"
+    },
+    {
+      "id": 17,
+      "startFrame": 2144,
+      "endFrame": 2333,
+      "startSec": 71.46666666666667,
+      "endSec": 77.76666666666667,
+      "voiceover": "ومن ثم يشوف، الرصاصة جات في كتفك ولا لالا؟ إذا جات فيه يحسبلك الإصابة ويبعثلك الخبر.",
+      "component": "Rewind",
+      "props": {
+        "motion": "Extend the aim ray only as far as the earlier shoulder, outside the crate. Confirm on contact, restore current state, send result back.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "صابت الكتف؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "decision",
+      "effort": "M"
+    },
+    {
+      "id": 18,
+      "startFrame": 2333,
+      "endFrame": 2437,
+      "startSec": 77.76666666666667,
+      "endSec": 81.23333333333333,
+      "voiceover": "هاذي يسمّوها Lag Compensation، يعني تعويض التأخّر.",
+      "component": "Referee",
+      "props": {
+        "motion": "Referee nods. Hold the term over the return path and show تعويض التأخّر in the caption.",
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Lag Compensation",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "name",
+      "effort": "S"
+    },
+    {
+      "id": 19,
+      "startFrame": 2437,
+      "endFrame": 2615,
+      "startSec": 81.23333333333333,
+      "endSec": 87.16666666666667,
+      "voiceover": "نرجعو لهذا، راه مور الصندوق لحمر، عندو اثنين وعشرين في الدم. هاذ اللقطة وحدها ما تثبتش الغشّ.",
+      "component": "CrateReplay",
+      "props": {
+        "motion": "Match cut to the original last living frame. Remove example tag. Highlight the real health number, then show اللقطة وحدها ما تكفيش.",
+        "exampleLabel": null
+      },
+      "onScreenText": "22 HP",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "evidence",
+      "effort": "M"
+    },
+    {
+      "id": 20,
+      "startFrame": 2615,
+      "endFrame": 2758,
+      "startSec": 87.16666666666667,
+      "endSec": 91.93333333333334,
+      "voiceover": "بالاك الرصاصة ما فاتتش ڨاع من الصندوق، غير الخبر بلي تبليسا هو لي وصل روطار.",
+      "component": "CrateReplay",
+      "props": {
+        "motion": "Play through the death. Let the result icon arrive beside the HUD on الخبر as an editorial annotation. End cleanly on روطار.",
+        "exampleLabel": null
+      },
+      "onScreenText": "الخبر وصل روطار",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "callback",
+      "effort": "S"
+    }
+  ]
+}

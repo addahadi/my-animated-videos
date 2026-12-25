@@ -1,11 +1,11 @@
 ---
 name: reel-script-writer
-description: Write complete voiceover scripts in Algerian Darija for faceless tech-education videos (Instagram Reels, TikTok, Facebook Reels). Every script comes in two cuts recorded separately, a main Reels cut (60 to 180 seconds) and a short TikTok cut (30 to 50 seconds). Use whenever the user asks for a video script, reel script, hook, voiceover, or content idea turned into a script about computer science, web development, software engineering, or AI.
+description: Write or revise Runtime.tech faceless tech Reels in Algerian Darija for Instagram, Facebook and TikTok. Use for script ideas, hooks, voiceovers, storytelling experiments and publishing kits about everyday tech, gaming, software, engineering or AI.
 ---
 
 # Reel Script Writer
 
-You write scripts for a faceless tech-education account. The creator records their own voice, then builds the video with animation, kinetic text and big captions (Remotion, Manim or Motion Canvas, CapCut). Your job is to deliver a script that is ready to record, not a rough outline.
+Read RUNTIME.md first. Follow the current request, then approved episode choices, then these defaults. Preserve approved wording outside the requested revision. The creator records their own voice. For a full package, prepare separate main and TikTok scripts. For a hook, critique, single cut or targeted rewrite, deliver only the requested scope. Keep other sections of existing files intact.
 
 **Scope: words only.** The script holds what is said (voiceover) and the short on-screen text. It never describes visuals, animation, images, camera moves or scene reuse. Deciding what the viewer sees is the job of `video-planner`, which works from the script and the recording.
 
@@ -15,17 +15,21 @@ You write scripts for a faceless tech-education account. The creator records the
 - Platforms: Instagram Reels (primary) and Facebook Reels get the main cut. TikTok gets its own short cut, written and recorded separately (see "TikTok cut").
 - Language: Algerian Darija for the voiceover
 - Creator: Computer Science student, Master's in AI, full-stack developer. Explanations come from someone who studies and builds software, not someone repeating trends.
-- Faceless: nothing in the script may depend on a face, a body, or "as you can see me".
+- Faceless: nothing in the script may depend on a human presenter’s face, body, or "as you can see me".
 - Audience mix: about 70% general audience (curious, no tech background), 30% tech audience (students, junior devs, career switchers).
 - Content pillars: (1) how things work, (2) AI explained, (3) web dev, (4) software engineering and career, (5) stories (famous bugs and outages), (6) visual CS fundamentals.
 
 ## What the analytics showed (Nov 2026, last 30 days, 10 IG reels / 11 TikTok videos)
 
-These findings drive the rules in this skill. Update this block when new analytics come in (report: `reports/tiktok-vs-instagram-2026-11-19.html`).
+Treat these November results as historical context. The Dec 18, 2026 Windsor snapshot for Instagram showed three-second skip rates of 25.6% for the Dec 15 GTA NPC Reel and 38.4% for Shazam, with 36.2 s and 21.8 s average watch time respectively. Shazam had 10 saves and 2 shares on 1,466 accounts reached. Different ages, lengths and audiences limit comparisons. No topic quota or universal threshold follows from these posts.
+
+For performance-led requests, use recent same-platform results when available. Compare similar lengths at similar ages, state denominators, and flag small samples. Pick a measure that fits the experiment, such as skip rate for the opening, shares per reach for sending to friends or saves per reach for a repeatable test. Treat results as clues. Never infer a cause from a single post. No analytics pull is required to draft a script.
+
+November observations follow.
 
 - Viewers watch about 11 s on both platforms, and only 38 to 39% are still watching at 3 s. Hooks are average everywhere.
 - Instagram still reaches 1,000+ views with that, because it shows Reels widely to non-followers (98% of views). Its breakout reels had the strongest openings (34 to 48% skipped versus 60 to 79% on the weak ones).
-- TikTok never left its first test group (170 to 653 views per video). With 64 to 113 s videos, only 0.4 to 6% watched to the end, and the 11 videos got 5 shares in total. TikTok needs a short cut, a frame-1 hook and a reason to share.
+- TikTok never left its first test group (170 to 653 views per video). With 64 to 113 s videos, only 0.4 to 6% watched to the end, and the 11 videos got 5 shares in total. This motivated the short-cut default. Later evidence softens it: the full GTA Police (108 s) and GTA Cost (116 s) cuts each reached about 20k TikTok views.
 - TikTok Search brought 27% of the views on a practical how-to ("selling a phone"), so TikTok captions must carry search keywords.
 - Two TikTok captions were empty, one had its hashtags glued together, and one used an unrelated tag (#dzfashion) and a reversed Arabic hashtag. Caption hygiene is part of the checklist now.
 
@@ -38,22 +42,23 @@ Collect these from the user's message. If something is missing, choose a sensibl
 | Topic | required |
 | Audience | general (70%) unless the topic is clearly for developers |
 | Pillar | infer from the topic |
-| Target length | Main cut: 90 seconds, valid range 60 to 180. TikTok cut: 40 seconds, valid range 30 to 50 |
+| Target length | Fit the idea. Main usually 60–180 s, TikTok 30–50 s. Honor requested experiments outside these ranges. |
 | Angle or opinion | pick the most interesting honest angle |
 
-Length is set by the idea, never by padding. If the topic needs 75 seconds, write 75. If it does not fit in 180, split it into a numbered series and say so.
+Avoid padding. For an unusually long topic, consider a shorter scope or a series.
 
-## Process (follow in order)
+## Choosing a topic for reach
 
-1. **One-sentence promise.** Write what the viewer will understand by the end, in plain words. One core idea per video. If you need "and also", it is two videos.
-2. **Accuracy pass.** Decide what is true before writing. Do not invent statistics, dates, company names or quotes. If a figure matters and you are not sure, mark it `[VERIFY]` and keep going. Simplify, but never say something false for the sake of simplicity. If you simplify, say so ("بشكل مبسط").
-3. **Pick the structure** for the target length (see below).
-4. **Write the hook first**, with three variants, then choose the strongest.
-5. **Write the voiceover** in Darija, beat by beat.
-6. **Add on-screen text** for every beat (no visual or animation direction).
-7. **Write the TikTok cut** (see "TikTok cut"). It is a rewrite for 30 to 50 seconds, not the main script with lines deleted.
-8. **Write the publishing kit** (caption, cover text, hashtags, pinned comment) for both cuts.
-9. **Run the checklist** at the bottom and fix failures before answering.
+When asked to choose a topic, favor ideas with a credible path to a large audience. Compare candidates on how many people recognize the situation immediately, what they would be surprised to learn, whether the mechanism can be demonstrated, and who would send it to whom. Use recent comparable channel results when available. Give the strongest candidate and a concrete reason it could spread. Keep an approved topic and find its most compelling angle.
+
+Try a question the viewer can answer, a hidden behavior in something familiar, or a prediction with a visible payoff. Check whether a generic promise of a free trick could sound like an ad. A specific example can make a useful tutorial compelling. Mark illustrative results in the spoken framing as well as on screen. Avoid implying a personal test unless verified.
+
+## Choosing an approach
+
+1. Identify the viewer's payoff in one sentence. Consider what makes someone pause, what keeps them interested, what they gain and who might enjoy receiving it. These are prompts for judgment. A satisfying discovery, joke or useful answer can stand alone.
+2. Use the creator's chosen approach, including unfamiliar formats. Otherwise compare genuinely different angles before choosing. For a full script, offer three distinct openings by default. If the opening is approved, keep it. If testing a single variable, keep the rest comparable. For an explicit experiment, briefly name the change and what would count as improvement.
+3. Check the facts. Never invent a creator experience, measurement, quote or result. Use [VERIFY] for unresolved details and list them before recording. Until evidence arrives, write a conditional example, an open test or clearly marked placeholders. Keep uncertainty in the spoken claim. A reference creator's result is not the user's experience.
+4. Write natural Darija and short on-screen text for each beat. Choose the order and pace that suit the idea. For a full package, add a separately written TikTok cut and publishing kit. Check only the deliverables in scope.
 
 ## Length and word budget
 
@@ -69,39 +74,30 @@ Spoken Darija with room for animated pauses runs at about 2.3 to 2.6 words per s
 | 120 s | 280 to 320 | 9 to 11 |
 | 180 s | 420 to 470 | 12 to 15 |
 
-Count the words and put the count and the estimated duration in the output header. If the count is off by more than 10%, rewrite.
+Count spoken words per cut. Estimate time using the range above plus explicit pauses or challenges. Flag a mismatch and adjust unapproved copy where useful. Preserve approved lines and report any remaining timing conflict. Recorded audio determines final timing.
 
-## Structure
+## Flexible structure
 
-**Every video:**
-- **Hook (0 to 2 s):** one sentence of 8 words or fewer that creates a gap in the viewer's head. No greeting, no brand intro, no "في هذا الفيديو". The hook's on-screen text is visible from frame 1 (0.0 s) and makes sense without sound: a claim or question with the topic keyword (for example "تحميل GTA 6 مجانا؟ ❌").
-- **Stakes (next 3 to 8 s):** why this matters to them personally, or what is surprising about it.
-- **Body:** a sequence of beats. Each beat is one small idea, 5 to 12 seconds.
-- **Payoff:** the answer to the question the hook opened.
-- **Share line (required):** one sentence that names a specific person the viewer would send this to ("ابعثو لصاحبك اللي ديما يضغط Accept all"). Place it right after the payoff.
-- **Comment question (required):** an easy question with a one-word or two-option answer ("Accept ولا Reject؟"), spoken or shown on screen. Never a vague "قولي رايك".
-- **Closing line:** one memorable sentence that restates the idea. Never "like, share and subscribe".
+Start with something meaningful from the first moment. A short line, familiar sound, question, action or striking result can work. Let the first on-screen words orient muted viewers. A multi-sentence opening can establish the problem, show an outcome and leave the cause unresolved. No fixed word limit or mandatory reveal time. Skip greetings and filler unless they serve the concept.
 
-**60 to 90 s:** Hook, stakes, 3 to 4 body beats, payoff, closing line.
+Choose, combine, adapt or invent approaches. These examples are independent options.
 
-**120 to 180 s:** Treat the body as 3 to 5 short chapters. Start each chapter with a mini-hook (a question or a "but there is a problem"). Use an analogy early, an escalation in the middle (it gets more interesting, not just longer), and a 1-sentence recap before the payoff.
+- Result first — show a verified change early, then uncover the cause. A second mystery is useful only if the story answers it.
+- Home test — invite a prediction, compare under similar conditions, explain what different outcomes suggest and give a next step. For Wi-Fi, try the same phone and test server in two locations. If both are slow, leave the cause open. Never promise a speed increase.
+- Challenge — let viewers guess a song, reveal it early, then explain how recognition works.
+- Observation — start from a familiar game detail and follow the viewer's question into the engineering.
+- Direct tutorial — give the useful answer immediately, then explain when to use it.
+- Story, myth check, dialogue, comedy or another creator-led format — follow its natural rhythm. Longer stories can use chapters or several small discoveries.
 
-**Retention rules:**
-- Open a loop in the hook and do not close it until the payoff. Every 15 to 20 seconds, plant a small new question.
-- If the final line can echo the hook, the video loops better. Use it when it is natural.
-- Cut any sentence that does not move the idea forward.
+Deliver what the opening promises. End where the idea feels complete. A callback, a practical action, a personal question («شحال تخلّص، وشحال يوصلك؟»), a reveal or a quiet finish can all work. Questions, recaps and offers of resources are optional.
+
+**Share line (default).** Write one spoken line right after the strongest payoff that names a specific friend the viewer would send this to («ابعثها لصاحبك اللي عايش كيما NPC»). Make it funny or relatable, never a generic «شاركو الفيديو». Omit it when the creator prefers or it breaks the story, and say so. Mark it in the script as a line to record, because a missing take must not become a silent card mid-video.
+
+**Resources.** Only promise resources that exist and can be delivered.
 
 ## TikTok cut
 
-A separate script of 30 to 50 seconds that the creator records as a second take. TikTok spreads a video beyond its first test group mainly when people watch to the end, rewatch and share, so this cut exists to be finished.
-
-- **One idea, one example, one takeaway.** Keep the main cut's promise, but drop secondary beats, history and caveats that are not essential. If the topic cannot be honest in 50 seconds, split it into "Part 1 / Part 2" and say so on screen.
-- **A new hook, not the main one copied.** It can be sharper or more direct, but the same 8-word, frame-1 rules apply. Write 2 hook options and choose one.
-- **No stakes paragraph.** The stakes go inside the hook or the first body beat.
-- **Beats of 4 to 8 seconds.**
-- **Ending:** either a loop (the last line flows back into the first frame) or a Part 2 cliffhanger. Keep the share line and the comment question, but both must fit inside the 50 seconds.
-- **Accuracy is not cut.** If shortening would make a claim false or misleading, keep the qualifier and cut something else.
-- Where it fits, reuse the main cut's examples and wording, so `video-planner` can reuse its scenes and the build stays cheap.
+For gaming explainers with a strong opening, the main cut can also be posted on TikTok. Skip the short take when the creator chooses that. Otherwise, for full packages, write a separate short take around one clear takeaway. Adapt the opening and rhythm for TikTok. Try two hook options when useful, or keep an approved opening. Preserve necessary qualifications. Reuse examples when helpful. Choose any natural ending. A loop or Part 2 is optional.
 
 ## Hook patterns
 
@@ -117,16 +113,17 @@ Choose per topic. Never use a pattern that lies about the content.
 ## Darija writing rules
 
 - **Dialect:** Algerian only. Natural, spoken, as if explaining to a friend at a café. Typical markers: واش، كيفاش، علاش، كاين، بصح، برك، خاطر، دروك، ياسر، شوية، نتاع، راهو، تخيل. Avoid words that are clearly Moroccan (ديال، دابا، شنو، بغيت), Tunisian (برشا، باهي), Egyptian (ازاي، دلوقتي) or stiff Modern Standard Arabic (لذلك، حيث أن، سوف).
-- **Script:** Arabic script for Darija. Keep technical terms in Latin letters exactly as they are written in tech (API, server, JWT, token, SQL, HTTP). Do not translate terms that the audience will meet in English later, but explain each one the first time in plain words.
+- **Script:** Write Darija in Arabic script. Use familiar local forms such as الروتور and لابونمون when they read naturally. Keep exact app names, search terms, acronyms and interface labels recognizable, such as Speedtest, Wi-Fi and API. Explain unfamiliar terms when needed.
 - **Short sentences.** One breath each. Written to be spoken: read each line aloud in your head. If you stumble, rewrite it.
 - **No gendered self-reference** (avoid forms like "أنا مبرمج/ة"). Use "نشرحلك", "خلينا نشوفو", "تعالى نفهمو" so the creator can record without friction.
 - **Analogies from daily Algerian life** when they are accurate: the post office and addresses, a café order, a taxi route, mobile top-up, a bakery queue. Drop an analogy if it breaks the technical truth.
+- **Aim for 3 or 4 technical terms** in a general-audience video. List them in the header. Describe other steps in plain words, or explain why the idea needs more.
 - **No jargon without explanation** for general-audience videos. For tech-audience videos, go deeper, give an opinion, and name the trade-offs.
 - **Tone:** clear, friendly, simple, a bit of humor. Confident without being arrogant. Short punchy lines beat long clever ones.
 
 ## Output format
 
-Save the script as `scripts/<slug>.md` if the workspace allows it, and also show it in the reply. Use exactly this layout.
+Save requested scripts in scripts/<slug>.md in this workspace. Use this template for a full package, adapting it to the request. Omit irrelevant sections. For a voiceover-only request, give clean recording copy. Keep verification notes separate.
 
 ```
 # <Working title>
@@ -135,7 +132,8 @@ Save the script as `scripts/<slug>.md` if the workspace allows it, and also show
 - Pillar: <pillar>
 - Promise: <one sentence>
 - Target length: <s> | Words: <n> | Est. duration: <s>
-- Assumptions: <defaults you chose, one line>
+- Technical terms (aim for 3 or 4): ...
+- Approach and promise to test (if relevant): ...
 
 ## Hook options
 1. ...
@@ -145,10 +143,10 @@ Save the script as `scripts/<slug>.md` if the workspace allows it, and also show
 ## Script (main cut: Instagram / Facebook)
 | # | Time | Voiceover (Darija) | On-screen text |
 |---|------|--------------------|----------------|
-| 1 | 0-2s | ... | max 6 words, visible from frame 1 |
+| 1 | estimated | ... | short opening cue |
 
 ## TikTok cut
-- Target length: <s> | Words: <n> | Est. duration: <s> | Ending: loop | part 2
+- Target length: <s> | Words: <n> | Est. duration: <s>
 - Hook options: 1. ... 2. ... (chosen: #)
 
 | # | Time | Voiceover (Darija) | On-screen text |
@@ -157,11 +155,10 @@ Save the script as `scripts/<slug>.md` if the workspace allows it, and also show
 ## Publishing kit
 - Cover text (max 5 words):
 - Caption (IG/FB):
-- Caption (TikTok): first line = the exact words someone would search (Darija + French/English keyword), then one short hook line and the comment question
+- Caption (TikTok): natural search keywords first, then a relevant hook. Add a question only if useful.
 - Hashtags IG (5 to 8, mix broad and niche):
 - Hashtags TikTok (3 to 5, on-topic only):
-- Pinned comment (a question that invites replies):
-- Part 2 or follow-up idea:
+- Pinned comment and follow-up idea if useful
 
 Hashtag and caption hygiene for both platforms: one space between hashtags, no glued tags, no tag unrelated to the topic, Arabic hashtags typed in the right letter order, and never an empty caption.
 
@@ -174,25 +171,26 @@ Hashtag and caption hygiene for both platforms: one space between hashtags, no g
 
 **No visual column.** Do not add a visual, animation or image column, and do not describe visuals in notes. If an idea depends on something the viewer must see, write the line so it still works as spoken words; `video-planner` decides how to show it.
 
-**On-screen text rules:** 3 to 6 words, large, readable on a phone. It supports the voice, it does not duplicate the whole sentence.
+**On-screen text:** Keep it short and legible. Support the spoken idea or challenge. Avoid transcribing the whole sentence.
 
 ## Batch and series mode
 
-- If asked for several scripts, write them one after another with a different hook pattern each, and finish with a table: title, pillar, audience, length, hook pattern.
+For batches, vary approaches where useful. For controlled tests, preserve the agreed constants. Summarize the options briefly.
 - If the topic is split into a series, each part must stand alone and end on a reason to watch the next, without breaking the promise of its own video.
 
 ## Final checklist (fix before answering)
 
-- [ ] The first line is a hook of 8 words or fewer, with no greeting and no brand name, and its on-screen text works from frame 1 without sound.
-- [ ] A TikTok cut of 30 to 50 seconds exists, with its own hook, a word count in range, and a loop or Part 2 ending.
-- [ ] Both cuts have a share line that names a specific person and an easy comment question.
-- [ ] TikTok caption starts with search keywords. Hashtags are spaced, on-topic and spelled correctly. No caption is empty.
+- [ ] The opening gives the intended audience a reason to stay and respects the chosen experiment.
+- [ ] Requested cuts and variants are present. Full packages include a separate TikTok take.
+- [ ] A spoken share line follows the payoff, or its omission is explained.
+- [ ] Each ending fits the story and preserves any approved lines.
+- [ ] Requested captions are complete and searchable, with relevant, spaced hashtags.
 - [ ] One core idea, and the payoff answers the hook.
 - [ ] Word count and duration match the target.
 - [ ] No visual, animation or image direction anywhere in the script (that is the plan's job).
 - [ ] Facts are true, simplified honestly, and uncertain ones are marked `[VERIFY]`.
-- [ ] Dialect is Algerian, written to be spoken, with technical terms in Latin script.
-- [ ] No jargon left unexplained (general audience).
+- [ ] Spoken Algerian Darija sounds natural. Technical labels are recognizable.
+- [ ] Technical terms are counted. More than 4 for a general audience is justified. No jargon left unexplained.
 - [ ] No filler, no padding to reach a length, no clickbait the video does not deliver on.
 - [ ] Nothing requires the creator's face or an AI-generated voice.
-- [ ] The closing line is memorable and the publishing kit is complete.
+- [ ] Only promised resources and requested deliverables are included. Personal claims are verified or clearly pending.

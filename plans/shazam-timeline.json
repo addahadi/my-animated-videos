@@ -1,0 +1,540 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": "report",
+  "audioFile": "public/shazam/guide.wav",
+  "durationInFrames": 2222,
+  "voiceEdits": [
+    {
+      "source": "videos/shazam/audio1.ogg",
+      "sourceFrames": 187.52,
+      "inFrame": 61,
+      "outFrame": 138,
+      "startFrame": 0,
+      "endFrame": 77
+    },
+    {
+      "source": "videos/shazam/audio2.ogg",
+      "sourceFrames": 145.28,
+      "inFrame": 36,
+      "outFrame": 113,
+      "startFrame": 167,
+      "endFrame": 244
+    },
+    {
+      "source": "videos/shazam/audio3.ogg",
+      "sourceFrames": 242.56,
+      "inFrame": 18,
+      "outFrame": 213,
+      "startFrame": 244,
+      "endFrame": 439
+    },
+    {
+      "source": "videos/shazam/audio4.ogg",
+      "sourceFrames": 247.04,
+      "inFrame": 35,
+      "outFrame": 213,
+      "startFrame": 529,
+      "endFrame": 707
+    },
+    {
+      "source": "videos/shazam/audio5.ogg",
+      "sourceFrames": 229.12,
+      "inFrame": 60,
+      "outFrame": 203,
+      "startFrame": 707,
+      "endFrame": 850
+    },
+    {
+      "source": "videos/shazam/audio6.ogg",
+      "sourceFrames": 269.44,
+      "inFrame": 29,
+      "outFrame": 236,
+      "startFrame": 850,
+      "endFrame": 1057
+    },
+    {
+      "source": "videos/shazam/audio7.ogg",
+      "sourceFrames": 208.0,
+      "inFrame": 25,
+      "outFrame": 176,
+      "startFrame": 1057,
+      "endFrame": 1208
+    },
+    {
+      "source": "videos/shazam/audio8.ogg",
+      "sourceFrames": 289.92,
+      "inFrame": 32,
+      "outFrame": 259,
+      "startFrame": 1208,
+      "endFrame": 1435
+    },
+    {
+      "source": "videos/shazam/audio9.ogg",
+      "sourceFrames": 210.56,
+      "inFrame": 33,
+      "outFrame": 181,
+      "startFrame": 1435,
+      "endFrame": 1583
+    },
+    {
+      "source": "videos/shazam/audio10.ogg",
+      "sourceFrames": 229.76,
+      "inFrame": 31,
+      "outFrame": 195,
+      "startFrame": 1583,
+      "endFrame": 1747
+    },
+    {
+      "source": "videos/shazam/audio11.ogg",
+      "sourceFrames": 359.04,
+      "inFrame": 18,
+      "outFrame": 332,
+      "startFrame": 1747,
+      "endFrame": 2061
+    },
+    {
+      "source": "videos/shazam/audio12.ogg",
+      "sourceFrames": 99.2,
+      "inFrame": 11,
+      "outFrame": 82,
+      "startFrame": 2061,
+      "endFrame": 2132
+    }
+  ],
+  "music": {
+    "status": "select at implementation",
+    "windows": [
+      {
+        "startFrame": 77,
+        "endFrame": 167
+      },
+      {
+        "startFrame": 439,
+        "endFrame": 529
+      },
+      {
+        "startFrame": 2132,
+        "endFrame": 2222
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "startFrame": 0,
+      "startSec": 0.0,
+      "component": "Challenge",
+      "role": "hook",
+      "voiceover": "شكون يعرف الغنية اللّول، نتا ولا شازام؟",
+      "onScreenText": "نتا ولا شازام؟",
+      "props": {
+        "motion": "Moving trace between two ink cards. Pop نتا then the Shazam icon. Hide title behind a flap.",
+        "events": [
+          0,
+          39,
+          57
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 77,
+      "endSec": 2.566666666666667
+    },
+    {
+      "id": 2,
+      "startFrame": 77,
+      "startSec": 2.566666666666667,
+      "component": "Challenge",
+      "role": "hook",
+      "voiceover": "—",
+      "onScreenText": "٣ · ٢ · ١",
+      "props": {
+        "motion": "Sweep the strip once. Replace the numeral each second. Keep محاكاة visible by the app.",
+        "events": [
+          77,
+          107,
+          137
+        ]
+      },
+      "sfx": [
+        "excerpt"
+      ],
+      "tool": "remotion",
+      "endFrame": 167,
+      "endSec": 5.566666666666666
+    },
+    {
+      "id": 3,
+      "startFrame": 167,
+      "startSec": 5.566666666666666,
+      "component": "Challenge",
+      "role": "aha",
+      "voiceover": "عرفتها؟ شوف شازام، بصح كيفاش دارها؟",
+      "onScreenText": "محاكاة",
+      "props": {
+        "motion": "Keep the flap down through عرفتها؟. Flip to real title and artist on شوف شازام. Circle the strip on كيفاش.",
+        "events": [
+          167,
+          190,
+          211
+        ]
+      },
+      "sfx": [
+        "paper flip"
+      ],
+      "tool": "remotion",
+      "endFrame": 244,
+      "endSec": 8.133333333333333
+    },
+    {
+      "id": 4,
+      "startFrame": 244,
+      "startSec": 8.133333333333333,
+      "component": "TrackWindow",
+      "role": "open loop",
+      "voiceover": "بديتلو من نص الغنية، منين عرف وين يبدا يقارن؟",
+      "onScreenText": "من وين بدا المقطع؟",
+      "props": {
+        "motion": "Shrink the strip inside a long track. Cover its start with a question mark. Slide the window to suggest the search.",
+        "events": [
+          244,
+          282
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 327,
+      "endSec": 10.9
+    },
+    {
+      "id": 5,
+      "startFrame": 327,
+      "startSec": 10.9,
+      "component": "TrackWindow",
+      "role": "explain",
+      "voiceover": "نعاودلكم نفس الثلاث ثواني، بصح هاذي المرة راح تشوفو الصوت.",
+      "onScreenText": "نفس الثلاث ثواني",
+      "props": {
+        "motion": "Lift out just the strip. Expand to chart width. Trade paper for navy while retaining both boundaries.",
+        "events": [
+          327,
+          379,
+          421
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 439,
+      "endSec": 14.633333333333333
+    },
+    {
+      "id": 6,
+      "startFrame": 439,
+      "startSec": 14.633333333333333,
+      "component": "Spectrum",
+      "role": "explain",
+      "voiceover": "—",
+      "onScreenText": "شوف الصوت",
+      "props": {
+        "motion": "Replay. Reveal the measured spectrum column by column directly under the playhead. Freeze the completed image.",
+        "events": [
+          439,
+          469,
+          499
+        ]
+      },
+      "sfx": [
+        "excerpt"
+      ],
+      "tool": "remotion",
+      "endFrame": 529,
+      "endSec": 17.633333333333333
+    },
+    {
+      "id": 7,
+      "startFrame": 529,
+      "startSec": 17.633333333333333,
+      "component": "Spectrum",
+      "role": "explain",
+      "voiceover": "هاذي يسمّوها سبيكتروغرام. الوقت يمشي هاكا من اليسار لليمين. الصوت الغليظ لتحت والحاد للفوق.",
+      "onScreenText": "Spectrogram",
+      "props": {
+        "motion": "Pin the name. Trace the bottom axis left to right. Light the low band then the high band.",
+        "events": [
+          529,
+          575,
+          636,
+          677
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 707,
+      "endSec": 23.566666666666666
+    },
+    {
+      "id": 8,
+      "startFrame": 707,
+      "startSec": 23.566666666666666,
+      "component": "Spectrum",
+      "role": "explain",
+      "voiceover": "وين الضو قوي راه كاين تردّد بارز. ركّز مع هاذو زوج نقاط. شحال فات بيناتهم؟",
+      "onScreenText": "شحال فات بيناتهم؟",
+      "props": {
+        "motion": "Spotlight a bright local peak. Ring a second one. Drop vertical guides to the time axis and span the distance.",
+        "events": [
+          707,
+          758,
+          816
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 850,
+      "endSec": 28.333333333333332
+    },
+    {
+      "id": 9,
+      "startFrame": 850,
+      "startSec": 28.333333333333332,
+      "component": "PeakPair",
+      "role": "explain",
+      "voiceover": "شازام يختار النقاط البارزة ويربط زوج بزوج. كل زوج يشدّ منهم التردّد اللول، الثاني، وشحال من الوقت فات بيناتهم.",
+      "onScreenText": "تردّد ١ · تردّد ٢ · المدّة",
+      "props": {
+        "motion": "Dim the spectrum. Join the two rings. Project each height onto the frequency axis, then lift the time bracket into the third slot.",
+        "events": [
+          850,
+          908,
+          949,
+          984,
+          1003
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1057,
+      "endSec": 35.233333333333334
+    },
+    {
+      "id": 10,
+      "startFrame": 1057,
+      "startSec": 35.233333333333334,
+      "component": "PeakPair",
+      "role": "explain",
+      "voiceover": "هاذ المعلومات يردّها كود صغير. ومجموعة هاذ الكودات هي البصمة تاع الصوت.",
+      "onScreenText": "بصمة الصوت",
+      "props": {
+        "motion": "Fold the three slots into one blue square. During the breath, repeat on other pairs. Collect the codes along the strip.",
+        "events": [
+          1057,
+          1091,
+          1117,
+          1164
+        ]
+      },
+      "sfx": [
+        "click"
+      ],
+      "tool": "remotion",
+      "endFrame": 1208,
+      "endSec": 40.266666666666666
+    },
+    {
+      "id": 11,
+      "startFrame": 1208,
+      "startSec": 40.266666666666666,
+      "component": "IndexCard",
+      "role": "explain",
+      "voiceover": "وهنا وين يربح الوقت. راهو وجّد من قبل الفهرس. دروك تعطيه الكود يخرّجلك الغنايات اللي جا فيها الكود، وفي أيّ ثانية جا.",
+      "onScreenText": "الفهرس · غنية ووقت",
+      "props": {
+        "motion": "Return to paper. Fan prefilled index tabs, insert the blue key, unfold matching song rows, then expose their time tags.",
+        "events": [
+          1208,
+          1243,
+          1298,
+          1340,
+          1390
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1435,
+      "endSec": 47.833333333333336
+    },
+    {
+      "id": 12,
+      "startFrame": 1435,
+      "startSec": 47.833333333333336,
+      "component": "MatchBoard",
+      "role": "open loop",
+      "voiceover": "بصح نقولو شازام لقى نفس الكود في زوج غنايات. كيفاش يعرف شكون فيهم اللي سمعناها؟",
+      "onScreenText": "مثال · شكون فيهم؟",
+      "props": {
+        "motion": "Keep the two hits, stack A and B under the original strip. Anchor all blue squares on one guide. Leave both answers open.",
+        "events": [
+          1435,
+          1491,
+          1523
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1583,
+      "endSec": 52.766666666666666
+    },
+    {
+      "id": 13,
+      "startFrame": 1583,
+      "startSec": 52.766666666666666,
+      "component": "MatchBoard",
+      "role": "explain",
+      "voiceover": "نرجعو للثلاث ثواني تاع التحدّي. شوف الكود لزرق. من بعدو بثانية بالضبط جا الكود لصفر.",
+      "onScreenText": "بيناتهم ثانية وحدة",
+      "props": {
+        "motion": "Dim A and B. Tap blue on the sample. Extend a one-second bracket and lock the yellow diamond to its end.",
+        "events": [
+          1583,
+          1623,
+          1673,
+          1719
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1747,
+      "endSec": 58.233333333333334
+    },
+    {
+      "id": 14,
+      "startFrame": 1747,
+      "startSec": 58.233333333333334,
+      "component": "MatchBoard",
+      "role": "explain",
+      "voiceover": "فالغنية اللولة، الأزرق راه في بلاصتو، بصح الأصفر جا بكري.",
+      "onScreenText": "اللولة · جا بكري",
+      "props": {
+        "motion": "Drop a ghost diamond onto A at the expected time. Reveal A’s real diamond to its left. Cross the empty target.",
+        "events": [
+          1747,
+          1773,
+          1802
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1845,
+      "endSec": 61.5
+    },
+    {
+      "id": 15,
+      "startFrame": 1845,
+      "startSec": 61.5,
+      "component": "MatchBoard",
+      "role": "aha",
+      "voiceover": "شوف فالثانية، جا في وقتو!",
+      "onScreenText": "الثانية · في وقتو",
+      "props": {
+        "motion": "Move the ghost straight down to B. Let viewers predict during the breath. Fill the target on في وقتو.",
+        "events": [
+          1845,
+          1872
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 1890,
+      "endSec": 63.0
+    },
+    {
+      "id": 16,
+      "startFrame": 1890,
+      "startSec": 63.0,
+      "component": "MatchBoard",
+      "role": "aha",
+      "voiceover": "وزيد، شوف شحال من كود جا في بلاصتو!",
+      "onScreenText": "نفس الترتيب ونفس التوقيت",
+      "props": {
+        "motion": "Drop three extra markers onto B together. Only now stamp a green check. Fade A away.",
+        "events": [
+          1890,
+          1918,
+          1940
+        ]
+      },
+      "sfx": [
+        "soft lock"
+      ],
+      "tool": "remotion",
+      "endFrame": 1968,
+      "endSec": 65.6
+    },
+    {
+      "id": 17,
+      "startFrame": 1968,
+      "startSec": 65.6,
+      "component": "TrackWindow",
+      "role": "save frame",
+      "voiceover": "هاكا شازام عرف الغنية وحتى من وين بدا المقطع.",
+      "onScreenText": "البصمة · الغنية · البداية",
+      "props": {
+        "motion": "Zoom out from B to the initial long track. Replace the question mark with the excerpt start. Keep matching ticks, title and start readable for 66 frames.",
+        "events": [
+          1968,
+          1995
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 2061,
+      "endSec": 68.7
+    },
+    {
+      "id": 18,
+      "startFrame": 2061,
+      "startSec": 68.7,
+      "component": "Challenge",
+      "role": "CTA",
+      "voiceover": "ونتا، من أيّ نوتة عرفت الغنية؟",
+      "onScreenText": "من أيّ نوتة عرفتها؟",
+      "props": {
+        "motion": "Bring back the viewer card. Pulse the first note marker on نوتة and tuck the answer away.",
+        "events": [
+          2061,
+          2082
+        ]
+      },
+      "sfx": [],
+      "tool": "remotion",
+      "endFrame": 2132,
+      "endSec": 71.06666666666666
+    },
+    {
+      "id": 19,
+      "startFrame": 2132,
+      "startSec": 71.06666666666666,
+      "component": "Challenge",
+      "role": "recap",
+      "voiceover": "—",
+      "onScreenText": "نتا ولا شازام؟",
+      "props": {
+        "motion": "Replay with onset pulses. Restore both cards and return trace to its opening position over the final six frames.",
+        "events": [
+          2132,
+          2162,
+          2192,
+          2216
+        ]
+      },
+      "sfx": [
+        "excerpt"
+      ],
+      "tool": "remotion",
+      "endFrame": 2222,
+      "endSec": 74.06666666666666
+    }
+  ]
+}

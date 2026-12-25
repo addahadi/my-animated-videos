@@ -148,3 +148,18 @@ Example of everything together: `src/videos/world-style-demo/` (composition `Wor
 | `SlideTitle` / `SlideBody` | `top`, `size`, `color` | Arabic RTL headline / body |
 | `Hl` | `color` | marker highlight behind words |
 | `SwipeCue` | `text` | dark pill with Darija verb + arrow to the next slide |
+
+## Wi-Fi 100 Mega
+
+Local SVG scenes in `src/videos/wifi-100-mega/Video.tsx` share the clock returned by `timing(frame)`. Use `<Picture {...timing(frame)}/>` for the animated sequence or `<Apartment {...timing(T.scenes[3].startFrame)}/>` for the cover.
+
+| Scene | Purpose |
+| --- | --- |
+| Apartment | Phone, modem, floor plan and speed test |
+| Wall | Signal attenuation through a wall |
+| Symbols | Two and four signal points with bit labels |
+| Checklist | Home experiment steps |
+| Finish | Closing question |
+
+## Character
+See [Presenter](character/README.md) for the charcoal hoodie presenter, timed speech cues and Studio controls.

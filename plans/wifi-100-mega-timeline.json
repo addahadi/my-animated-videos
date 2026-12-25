@@ -1,0 +1,799 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": "world",
+  "durationInFrames": 2845,
+  "audioFile": "plans/wifi-100-mega-guide.wav",
+  "sampleRate": 48000,
+  "sourceClips": [
+    {
+      "file": "videos/100mg/audio1.ogg",
+      "samples": 615424,
+      "sourceInFrame": 40,
+      "sourceOutFrame": 360,
+      "startFrame": 0,
+      "endFrame": 320
+    },
+    {
+      "file": "videos/100mg/audio2.ogg",
+      "samples": 448512,
+      "sourceInFrame": 25,
+      "sourceOutFrame": 249,
+      "startFrame": 320,
+      "endFrame": 544
+    },
+    {
+      "file": "videos/100mg/audio3.ogg",
+      "samples": 711680,
+      "sourceInFrame": 20,
+      "sourceOutFrame": 417,
+      "startFrame": 544,
+      "endFrame": 941
+    },
+    {
+      "file": "videos/100mg/audio4.ogg",
+      "samples": 845824,
+      "sourceInFrame": 5,
+      "sourceOutFrame": 503,
+      "startFrame": 941,
+      "endFrame": 1439
+    },
+    {
+      "file": "videos/100mg/audio5.ogg",
+      "samples": 942080,
+      "sourceInFrame": 2,
+      "sourceOutFrame": 566,
+      "startFrame": 1439,
+      "endFrame": 2003
+    },
+    {
+      "file": "videos/100mg/audio6.ogg",
+      "samples": 528384,
+      "sourceInFrame": 13,
+      "sourceOutFrame": 309,
+      "startFrame": 2003,
+      "endFrame": 2299
+    },
+    {
+      "file": "videos/100mg/audio7.ogg",
+      "samples": 571392,
+      "sourceInFrame": 7,
+      "sourceOutFrame": 321,
+      "startFrame": 2299,
+      "endFrame": 2613
+    },
+    {
+      "file": "videos/100mg/audio8.ogg",
+      "samples": 284672,
+      "sourceInFrame": 3,
+      "sourceOutFrame": 157,
+      "startFrame": 2613,
+      "endFrame": 2767
+    },
+    {
+      "file": "videos/100mg/audio9.ogg",
+      "samples": 152576,
+      "sourceInFrame": 0,
+      "sourceOutFrame": 78,
+      "startFrame": 2767,
+      "endFrame": 2845
+    }
+  ],
+  "edit": "30 fps, exclusive out frames. Keep source intervals only. 4 ms fades at each outer cut, no overlap, no internal cuts.",
+  "exampleLabel": "مثال توضيحي",
+  "scenes": [
+    {
+      "id": 1,
+      "startFrame": 0,
+      "startSec": 0,
+      "voiceover": "كنت نخلّص على مية ميغا ويوصلني غير عشرين.",
+      "component": "PhoneFootage",
+      "props": {
+        "take": 1,
+        "action": "Play the processed phone footage once from zero, muted. The loader, 100 plan and 20 reading are baked in. Add the example label below and captions above.",
+        "illustrative": true,
+        "shot": 1,
+        "exampleLabel": "مثال توضيحي",
+        "file": "public/wifi-100-mega/wifi-phone-demo.mp4",
+        "mediaStartFrame": 0,
+        "muted": true,
+        "continuous": true
+      },
+      "onScreenText": "الاشتراك 100 · وصلني 20",
+      "sfx": [
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "hook",
+      "endFrame": 87,
+      "endSec": 2.9
+    },
+    {
+      "id": 2,
+      "startFrame": 87,
+      "startSec": 2.9,
+      "voiceover": "بدّلت حاجة وحدة فالدار بلا ما نزيد نخلّص حتى دورو، وطلعتلي الكونكسيون لخمسة وستين ميغا.",
+      "component": "PhoneFootage",
+      "props": {
+        "take": 1,
+        "action": "Continue the same video without restarting. Keep the +0 DA and rising 65 visible. Do not redraw the dial.",
+        "illustrative": true,
+        "shot": 1,
+        "exampleLabel": "مثال توضيحي",
+        "file": "public/wifi-100-mega/wifi-phone-demo.mp4",
+        "mediaStartFrame": 0,
+        "muted": true,
+        "continuous": true
+      },
+      "onScreenText": "20 → 65 Mbps",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "teaser",
+      "endFrame": 235,
+      "endSec": 7.833333333333333
+    },
+    {
+      "id": 3,
+      "startFrame": 235,
+      "startSec": 7.833333333333333,
+      "voiceover": "والحاجة اللي كانت تحبسلي الانترنت كانت قدّام عيني.",
+      "component": "RoomTest",
+      "props": {
+        "take": 1,
+        "action": "At frame 235 match the last screen dial to a drawn phone at the same centre. Straighten the phone over 12 frames, pull out to the overhead bedroom by frame 310. Hide the blue modem behind the TV.",
+        "illustrative": true,
+        "shot": 1,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "واش تبدّل؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "mystery",
+      "endFrame": 320,
+      "endSec": 10.666666666666666
+    },
+    {
+      "id": 4,
+      "startFrame": 320,
+      "startSec": 10.666666666666666,
+      "voiceover": "عشرين هاذي لقيتها في الشومبرا تاعي.",
+      "component": "RoomTest",
+      "props": {
+        "take": 2,
+        "action": "Stamp A on bedside tile and pin the 20 result there. This tile stays fixed.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "الشمبرة · 20 Mbps",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "baseline",
+      "endFrame": 371,
+      "endSec": 12.366666666666667
+    },
+    {
+      "id": 5,
+      "startFrame": 371,
+      "startSec": 12.366666666666667,
+      "voiceover": "أيا هزّيت تليفوني ورحت وقفت قدّام المودام. عاودت السپيد تاست.",
+      "component": "RoomTest",
+      "props": {
+        "take": 2,
+        "action": "Slide the same phone through the doorway to B. Reset the meter, keeping A dim. Generic speed measurement only.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "نفس التليفون",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "test",
+      "endFrame": 477,
+      "endSec": 15.9
+    },
+    {
+      "id": 6,
+      "startFrame": 477,
+      "startSec": 15.9,
+      "voiceover": "خمّم شحال لقيت؟",
+      "component": "RoomTest",
+      "props": {
+        "take": 2,
+        "action": "Hold both pins completely still for the spoken guess. Keep the reading blank until the next beat. No countdown or sound cue.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "خمّم شحال؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "guess",
+      "endFrame": 507,
+      "endSec": 16.9
+    },
+    {
+      "id": 7,
+      "startFrame": 507,
+      "startSec": 16.9,
+      "voiceover": "خمسة وتسعين ميغا.",
+      "component": "RoomTest",
+      "props": {
+        "take": 2,
+        "action": "Flip B to 95. Draw a short line back to A. Distinguish this location from the later retest.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "95 Mbps",
+      "sfx": [
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "reveal",
+      "endFrame": 544,
+      "endSec": 18.133333333333333
+    },
+    {
+      "id": 8,
+      "startFrame": 544,
+      "startSec": 18.133333333333333,
+      "voiceover": "بصح كاين بروبلام. أنا دروك باش نتفرّج فيديو، لازم نروح للصالون ولا واش؟",
+      "component": "RoomTest",
+      "props": {
+        "take": 3,
+        "action": "Keep both results. The play button follows the yellow phone toward the bedroom, hesitates, then snaps back to the salon on الصالون. Leave a short reaction hold on ولا واش؟ No bed animation.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "كل مرّة للصالون؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "humor",
+      "endFrame": 684,
+      "endSec": 22.8
+    },
+    {
+      "id": 9,
+      "startFrame": 684,
+      "startSec": 22.8,
+      "voiceover": "أيا قلت وعلاش ما نبدّلش البلاصة تاع المودام؟",
+      "component": "RoomTest",
+      "props": {
+        "take": 3,
+        "action": "Lock A. Draw an empty dashed shelf target in the middle, leaving the modem in place.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "نبدّل بلاصة المودام؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "question",
+      "endFrame": 748,
+      "endSec": 24.933333333333334
+    },
+    {
+      "id": 10,
+      "startFrame": 748,
+      "startSec": 24.933333333333334,
+      "voiceover": "كنت مخبّيه مورا التيليفيزيون في الكوان تاع الدار.",
+      "component": "RoomTest",
+      "props": {
+        "take": 3,
+        "action": "Lift the TV silhouette to expose the modem. Highlight the obstructed line to A.",
+        "illustrative": true,
+        "shot": 2,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "مورا التلفزيون",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "clue",
+      "endFrame": 831,
+      "endSec": 27.7
+    },
+    {
+      "id": 11,
+      "startFrame": 831,
+      "startSec": 27.7,
+      "voiceover": "بصح استنّى، الحيط يبطّأ الموجات ولا كيفاش؟",
+      "component": "SignalLens",
+      "props": {
+        "take": 3,
+        "action": "Zoom onto one wall. On الحيط pulse the signal across it. Fade amplitude, keep the timing grid steady.",
+        "illustrative": true,
+        "shot": 3,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "الموجة تبطّأ؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "question",
+      "endFrame": 941,
+      "endSec": 31.366666666666667
+    },
+    {
+      "id": 12,
+      "startFrame": 941,
+      "startSec": 31.366666666666667,
+      "voiceover": "الموجة ما راهيش تمشي بشويّة. اللي يتبدّل هو شحال من معلومات تحطّو فيها.",
+      "component": "SignalLens",
+      "props": {
+        "take": 4,
+        "action": "Lock equal time slots. Reduce amplitude behind the wall and reveal empty payload boxes. Do not animate a delayed arrival.",
+        "illustrative": true,
+        "shot": 3,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "قدّاش من معلومة؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "explain",
+      "endFrame": 1063,
+      "endSec": 35.43333333333333
+    },
+    {
+      "id": 13,
+      "startFrame": 1063,
+      "startSec": 35.43333333333333,
+      "voiceover": "شوف، المودام يبدّل في شكل الموجة باش يبعث أصفار وواحدات.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 4,
+        "action": "Turn the wave into a hand on a dial. Show one rotation, then freeze at a single angle. Each allowed angle encodes one symbol in this simplified example. Keep the circle fixed through the comparison.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "رموز الإشارة",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "explain",
+      "endFrame": 1183,
+      "endSec": 39.43333333333333
+    },
+    {
+      "id": 14,
+      "startFrame": 1183,
+      "startSec": 39.43333333333333,
+      "voiceover": "تخيّل عندو أربع أشكال، زيرو زيرو، زيرو واحد، واحد زيرو، واللخر واحد واحد.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 4,
+        "action": "Light the points in spoken order, 00 NW, 01 NE, 10 SW, 11 SE. Keep digits LTR. The four labels stay beside their points, never in a duplicate row.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "00 · 01 · 10 · 11",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "demo",
+      "endFrame": 1311,
+      "endSec": 43.7
+    },
+    {
+      "id": 15,
+      "startFrame": 1311,
+      "startSec": 43.7,
+      "voiceover": "كل صفر ولا واحد نسمّوه bit. يعني كل شكل يهز زوج bits.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 4,
+        "action": "Isolate 10. Bracket each digit as a bit, then move both together into a single time slot.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "رمز واحد · 2 bits",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "explain",
+      "endFrame": 1439,
+      "endSec": 47.96666666666667
+    },
+    {
+      "id": 16,
+      "startFrame": 1439,
+      "startSec": 47.96666666666667,
+      "voiceover": "كي تضعف الإشارة ورا الحيطان، التشويش يقدر يخلّي التليفون يخلط ما بين الأشكال.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 5,
+        "action": "Keep the four ideal points fixed and broaden the received sample cloud. Mark one 00 sample just across the top centre line. Let the phone choose its nearest point, 01. Preserve both the intended and read labels.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "بعث 00 · قرا 01",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "problem",
+      "endFrame": 1572,
+      "endSec": 52.4
+    },
+    {
+      "id": 17,
+      "startFrame": 1572,
+      "startSec": 52.4,
+      "voiceover": "هنا وش يقدر يدير المودام؟ يستعمل غير زوج أشكال، الفرق بيناتهم واضح.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 5,
+        "action": "Replace the four ideal points with two on opposite ends of the same diameter. Change no other scale. Replay the same offset from the new left point. This time it stays on the correct side.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "غير زوج رموز",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "solution",
+      "endFrame": 1678,
+      "endSec": 55.93333333333333
+    },
+    {
+      "id": 18,
+      "startFrame": 1678,
+      "startSec": 55.93333333333333,
+      "voiceover": "واحد للصفر وواحد للواحد.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 5,
+        "action": "Add 0 on the left, 1 on the right. Keep the sample and boundary visible so the successful decode is readable without color.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "0 · 1",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "demo",
+      "endFrame": 1764,
+      "endSec": 58.8
+    },
+    {
+      "id": 19,
+      "startFrame": 1764,
+      "startSec": 58.8,
+      "voiceover": "دروك في نفس الوقت اللي كان يبعث فيه زوج bits، راه يبعث غير bit واحد.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 5,
+        "action": "Use the same one-slot clock in two rows. For one equal-length symbol highlight 10 above and 1 below. Hold the completed rows together. No throughput percentages or speedometer here.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "نفس المدّة · 2 bits / 1 bit",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "comparison",
+      "endFrame": 1885,
+      "endSec": 62.833333333333336
+    },
+    {
+      "id": 20,
+      "startFrame": 1885,
+      "startSec": 62.833333333333336,
+      "voiceover": "هذا التبديل تاع الديبي على حساب الحالة تاع الريزو يسمّوه Rate Adaptation.",
+      "component": "SymbolBoard",
+      "props": {
+        "take": 5,
+        "action": "Keep both rows. On the English phrase give the demonstrated choice its name. Fold the timing ring into the original phone meter. Do not insert another recap.",
+        "illustrative": true,
+        "shot": 4,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "Rate Adaptation",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "payoff",
+      "endFrame": 2003,
+      "endSec": 66.76666666666667
+    },
+    {
+      "id": 21,
+      "startFrame": 2003,
+      "startSec": 66.76666666666667,
+      "voiceover": "أيا وكيفاش تقوّي الإشارة في الشومبرا؟",
+      "component": "RoomTest",
+      "props": {
+        "take": 6,
+        "action": "Restore map with A at 20 and B at 95. Retire B so only the bedroom is compared.",
+        "illustrative": true,
+        "shot": 5,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "نرجعو للشمبرة",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "return",
+      "endFrame": 2077,
+      "endSec": 69.23333333333333
+    },
+    {
+      "id": 22,
+      "startFrame": 2077,
+      "startSec": 69.23333333333333,
+      "voiceover": "أنا خرّجت المودام من مورا التيليفيزيون، حطّيتو فوق الرفّ قريب لوسط الدار.",
+      "component": "RoomTest",
+      "props": {
+        "take": 6,
+        "action": "Lift the blue modem from behind the TV and land on dashed shelf. Keep A fixed. Park the phone at B until the return. Indicate fewer obstructions without predicting signal strength.",
+        "illustrative": true,
+        "shot": 5,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "فوق الرفّ فالوسط",
+      "sfx": [
+        "slide"
+      ],
+      "tool": "remotion",
+      "role": "move",
+      "endFrame": 2196,
+      "endSec": 73.2
+    },
+    {
+      "id": 23,
+      "startFrame": 2196,
+      "startSec": 73.2,
+      "voiceover": "رجعت للشومبرا نفس البلاصة وعاودت التاست.",
+      "component": "RoomTest",
+      "props": {
+        "take": 6,
+        "action": "Bring phone back to A. Pulse A twice, then start a fresh sweep beside the 20 baseline. Hold through the breath.",
+        "illustrative": true,
+        "shot": 5,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "نفس البلاصة",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "retest",
+      "endFrame": 2266,
+      "endSec": 75.53333333333333
+    },
+    {
+      "id": 24,
+      "startFrame": 2266,
+      "startSec": 75.53333333333333,
+      "voiceover": "خمسة وستين ميغا.",
+      "component": "RoomTest",
+      "props": {
+        "take": 6,
+        "action": "Set A to 65 alongside its old 20, both labelled الشمبرة. Carry the comparison into the top of the next card for 24 more frames. Keep the example tag attached until both numbers disappear.",
+        "illustrative": true,
+        "shot": 5,
+        "exampleLabel": "مثال توضيحي"
+      },
+      "onScreenText": "20 → 65 Mbps",
+      "sfx": [
+        "tick"
+      ],
+      "tool": "remotion",
+      "role": "payoff",
+      "endFrame": 2299,
+      "endSec": 76.63333333333334
+    },
+    {
+      "id": 25,
+      "startFrame": 2299,
+      "startSec": 76.63333333333334,
+      "voiceover": "دروك جرّبها نتا بنفس التليفون ونفس السيرفر.",
+      "component": "TestCard",
+      "props": {
+        "take": 7,
+        "action": "Hold the small 20 → 65 example strip through frame 2322 while the rest folds into a blank test card. Clear it at 2323. Lock phone and server icons. No personal result is prefilled.",
+        "illustrative": false,
+        "shot": 6,
+        "exampleLabel": null,
+        "carryExampleUntilFrameExclusive": 2323
+      },
+      "onScreenText": "نفس التليفون ونفس السيرفر",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "challenge",
+      "endFrame": 2375,
+      "endSec": 79.16666666666667
+    },
+    {
+      "id": 26,
+      "startFrame": 2375,
+      "startSec": 79.16666666666667,
+      "voiceover": "قيس الديبي وين تقعد ديما ومن بعد قدّام المودام.",
+      "component": "TestCard",
+      "props": {
+        "take": 7,
+        "action": "Add empty A and B readings in sequence. Keep icons and both slots visible while the next line starts.",
+        "illustrative": false,
+        "shot": 6,
+        "exampleLabel": null
+      },
+      "onScreenText": "بلاصتك • قدّام المودام",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "save",
+      "endFrame": 2478,
+      "endSec": 82.6
+    },
+    {
+      "id": 27,
+      "startFrame": 2478,
+      "startSec": 82.6,
+      "voiceover": "إذا لقيت فرق كبير جرّب تبدّل البلاصة تاع المودام وعاود قيس وين كنت قاعد.",
+      "component": "TestCard",
+      "props": {
+        "take": 7,
+        "action": "If B beats A by a lot, move the modem and repeat A in the original spot. Fill the third heading only. Hold all three blank fields from frame 2553 until 2613.",
+        "illustrative": false,
+        "shot": 6,
+        "exampleLabel": null
+      },
+      "onScreenText": "بلاصتك • قدّامو • بلاصتك",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "save",
+      "endFrame": 2613,
+      "endSec": 87.1
+    },
+    {
+      "id": 28,
+      "startFrame": 2613,
+      "startSec": 87.1,
+      "voiceover": "وحتى إذا قدّام المودام السرعة طايحة، جرّب تربط الـPC تاعك بالمودام وعاود التاست.",
+      "component": "TestCard",
+      "props": {
+        "take": 8,
+        "action": "If both readings are low, switch to the wired comparison. On تربط draw a cable from the PC to a LAN port and dim Wi-Fi. Label Ethernet immediately. Run a blank retest without diagnosing the ISP.",
+        "illustrative": false,
+        "shot": 6,
+        "exampleLabel": null
+      },
+      "onScreenText": "عاود بالكابل · Ethernet",
+      "sfx": [
+        "plug"
+      ],
+      "tool": "remotion",
+      "role": "diagnostic",
+      "endFrame": 2767,
+      "endSec": 92.23333333333333
+    },
+    {
+      "id": 29,
+      "startFrame": 2767,
+      "startSec": 92.23333333333333,
+      "voiceover": "ونتا قولّي، شحال راك تخلّص وشحال راه يوصلك؟",
+      "component": "RoomTest",
+      "props": {
+        "take": 9,
+        "action": "Echo the phone dial with two empty fields. Highlight الاشتراك and then واش يوصلك on the spoken question. End without an extra prompt.",
+        "illustrative": false,
+        "shot": 7,
+        "exampleLabel": null
+      },
+      "onScreenText": "شحال راك تخلّص؟ شحال راه يوصلك؟",
+      "sfx": [],
+      "tool": "remotion",
+      "role": "ending",
+      "endFrame": 2845,
+      "endSec": 94.83333333333333
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "title": "The shortfall",
+      "action": "Use real phone footage for the illustrative meter, then match the dial into the apartment.",
+      "startFrame": 0,
+      "endFrame": 320,
+      "firstScene": 1,
+      "lastScene": 3
+    },
+    {
+      "id": 2,
+      "title": "Walk the apartment",
+      "action": "One overhead shot. Move the phone, then trace the inconvenience of walking back. Keep the modem hidden until the TV line.",
+      "startFrame": 320,
+      "endFrame": 831,
+      "firstScene": 4,
+      "lastScene": 10
+    },
+    {
+      "id": 3,
+      "title": "Through the wall",
+      "action": "Match the blue modem corner to a wave. Keep the time marks fixed while the amplitude shrinks.",
+      "startFrame": 831,
+      "endFrame": 1063,
+      "firstScene": 11,
+      "lastScene": 12
+    },
+    {
+      "id": 4,
+      "title": "Decode one symbol",
+      "action": "One stable diagram. Preserve the reference circle, sample and clock while the receiver chooses a symbol. Give the listener time to decode it.",
+      "startFrame": 1063,
+      "endFrame": 2003,
+      "firstScene": 13,
+      "lastScene": 20
+    },
+    {
+      "id": 5,
+      "title": "Change just the placement",
+      "action": "Return to identical map coordinates. Only the modem changes position between bedroom measurements.",
+      "startFrame": 2003,
+      "endFrame": 2299,
+      "firstScene": 21,
+      "lastScene": 24
+    },
+    {
+      "id": 6,
+      "title": "Try it at home",
+      "action": "Replace the worked example with blank fields. Use a single card and branch on the result.",
+      "startFrame": 2299,
+      "endFrame": 2767,
+      "firstScene": 25,
+      "lastScene": 28
+    },
+    {
+      "id": 7,
+      "title": "Hand back the question",
+      "action": "Echo the phone meter with blank plan and actual readings. Finish on the recorded question.",
+      "startFrame": 2767,
+      "endFrame": 2845,
+      "firstScene": 29,
+      "lastScene": 29
+    }
+  ],
+  "symbolDemo": {
+    "radius": 1,
+    "axes": "x right, y up",
+    "labels": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "anglesDeg": [
+      135,
+      45,
+      225,
+      315
+    ],
+    "binaryLabels": [
+      "0",
+      "1"
+    ],
+    "binaryAnglesDeg": [
+      180,
+      0
+    ],
+    "noiseOffset": [
+      0.82,
+      0.04
+    ],
+    "decision": "nearest ideal point",
+    "interpretation": "Equal symbol duration. Educational example only."
+  },
+  "hook": {
+    "file": "public/wifi-100-mega/wifi-phone-demo.mp4",
+    "from": 0,
+    "endFrameExclusive": 235,
+    "sourceFps": 25,
+    "sourceFrames": 202,
+    "muted": true,
+    "playbackRate": 1,
+    "label": "مثال توضيحي",
+    "labelCenter": [
+      540,
+      1404
+    ],
+    "source": "https://www.pexels.com/video/a-person-holding-cellphone-7657446/",
+    "credit": "Cup of Couple",
+    "license": "https://www.pexels.com/license/",
+    "type": "stock footage with original tracked illustrative meter"
+  }
+}

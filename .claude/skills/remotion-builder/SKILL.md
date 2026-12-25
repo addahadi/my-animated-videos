@@ -9,6 +9,8 @@ You turn an approved plan into a rendered vertical video. The plan decides what 
 
 Pipeline position: `reel-script-writer`, record audio, `video-planner`, **this skill**, optional polish in CapCut, then post.
 
+Read RUNTIME.md first. Follow the current request and approved episode choices. Treat creative defaults as options. For a focused revision, update only the affected cut and its timing, preserve earlier exports, and verify the handoff to the retained material. If the opening length changes, shift downstream cues together and check picture, captions, narration and sound across the join.
+
 ## Account context (edit this block if anything changes)
 
 - Brand: Runtime.tech (use this exact name; never "Claude DZ" or "Claude.dz"). Faceless. The voice is the creator's own recording, never AI-generated.
@@ -79,8 +81,8 @@ Generate `src/theme.ts` from `plans/style.md`: colors, font families and sizes, 
 
 - Everything animates from `useCurrentFrame()`. **No CSS transitions or CSS animations, no `setTimeout`, no `Date.now`, no `Math.random`** (use Remotion's seeded `random('seed')` when randomness is needed). Renders must be deterministic.
 - Use `interpolate` with both extrapolations clamped, `spring` for pops, and the easing from the theme.
-- **Visuals lead the voice.** Elements tied to a spoken word appear 0.2 to 0.4 s before it, using the lead from the plan. Emphasized words get the micro-event the plan lists.
-- **Progressive build.** Elements appear one per spoken idea, the current one is highlighted, earlier ones are dimmed. Never show a full diagram at once.
+- **Timing.** Follow the recording and the plan. A short visual lead can orient viewers. Simultaneous motion or a delayed reveal can serve a prediction or punchline.
+- **Reveals.** Use a complete scene for a visual search or comparison, or build it in stages. Direct attention with purposeful motion and preserve orientation.
 - **Frame 0 shows meaningful content and motion starts within the first few frames.** No black frame, no logo intro.
 - Keep heavy effects (large blurs, big shadows) modest so rendering stays fast.
 - For scenes that flash or pop in late, check the `Sequence` `premountFor` option in the docs.
@@ -110,7 +112,7 @@ Captions are controlled by a `captions` prop (default `true`), so the creator ca
 ## Step 7: Audio
 
 - Play the recorded voice with `<Audio>` from `@remotion/media` and `staticFile('<slug>/voice.<ext>')`, full length, full volume.
-- **Music:** every video gets a background music bed. Use the user's file if they supply one; otherwise synthesize an original track locally (numpy, like `make_sfx.py`) into `public/<slug>/music.wav`, following the video's sections. Keep it far under the voice (about 20 dB lower, which is a volume near 0.1), fade it out over the last second. **Never download music or sound effects from the internet.**
+- **Music.** Follow the approved sound design, including voice only or intentional silence. When using music, prefer the creator’s track or a local original. Keep speech clear, check transitions by ear and avoid unapproved downloads.
 - **SFX:** map the plan's SFX names to files in `public/sfx/` through a small registry that lists only files that exist. If a file is missing, skip it, do not fail the render, and list it in the report.
 
 ## Step 8: Manim and Motion Canvas scenes
@@ -126,7 +128,7 @@ Captions are controlled by a `captions` prop (default `true`), so the creator ca
 4. Render a fast preview: `npx remotion render <composition-id> out/<slug>-preview.mp4 --scale=0.5`. Check with `ffprobe` that the duration matches the audio within 1 frame and that an audio stream exists.
 5. Unless the user asked for preview only, render the final: `npx remotion render <composition-id> out/<slug>.mp4 --codec=h264`, and repeat the duration and audio check.
 
-6. Repeat steps 2 to 5 for the `<slug>-tiktok` composition when it exists. Check frame 0 closely in both: the hook text must be readable at 0.0 s.
+6. Repeat steps 2 to 5 for an in-scope TikTok cut. Inspect frame zero and the opening with and without audio. Check any planned text when it appears.
 
 A render that finishes is not proof that the video is right. The stills are.
 
@@ -149,7 +151,7 @@ If the audio is re-recorded or the plan changes, re-run `video-planner` for a ne
 - Real brand logos: use the logo files the plan's Images table lists (the creator prefers real logos over drawn stand-ins for brands the video names). Never put a real logo on something the video presents as fake. Other companies' interface screenshots only when the user supplies them or the plan lists them.
 - Images: use only the files listed in the plan's Images table (in `public/<slug>/images/`), shown with `<Img>` and `staticFile()` inside the shared `ImageCard` component as `plans/style.md` section 14 describes. If a listed file is missing, use a drawn placeholder card, keep rendering, and report it.
 - Never download images (beyond the plan's list), music, fonts outside `@remotion/google-fonts`, or stock footage from the web without the user's say.
-- Never put a face, a real person's photo, or personal information on screen.
+- Keep the human presenter off camera and protect personal information. Drawn objects may have expressive eyes and mouths. Tie expression changes to the event they explain and preserve the approved art.
 - Never add a watermark or an AI-generated voice.
 
 ## Final checklist (fix before reporting)
@@ -158,11 +160,11 @@ If the audio is re-recorded or the plan changes, re-run `video-planner` for a ne
 - [ ] Every timing value comes from `timeline.json` through `sec()`, with no hardcoded frames.
 - [ ] Existing components were reused, new ones are generic, typed, themed and added to `COMPONENTS.md`.
 - [ ] No CSS animations, timers or unseeded randomness. The render is deterministic.
-- [ ] Frame 0 has content and the hook text, there is no black intro, and progressive builds match the plan.
+- [ ] The opening is legible, motion guides attention and the first reveal matches the plan.
 - [ ] If a TikTok plan exists, the `<slug>-tiktok` composition was built from its own audio and timeline, checked and rendered.
 - [ ] Arabic is right-to-left with no letter-spacing, Latin terms are isolated, and fonts load.
 - [ ] Captions come from the SRT or the script lines, and approximate timing is disclosed.
-- [ ] Audio is untouched, music is quiet (user-supplied or locally synthesized), and missing SFX are reported.
+- [ ] Original recordings are preserved, speech is clear, optional music is balanced and missing effects are reported.
 - [ ] Stills were opened and inspected, including safe zones, and problems were fixed.
 - [ ] Preview and final renders pass the duration and audio-stream check.
 - [ ] The report lists approximations, missing assets, plan deviations and manual-polish scenes.
