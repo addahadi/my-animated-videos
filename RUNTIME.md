@@ -37,6 +37,23 @@ The user prefers this approach for gaming videos, based on the December 2026 GTA
 
 The December 15 Reel had a lower skip rate (25.4% vs 32.4%), longer average watch time (36.4s vs 27.1s) and more shares per view (1.25% vs 0.45%) than December 7. The comparison suggests a useful test and does not establish causation.
 
+### من الصفر للواقع · recurring Reel series · 2026-12-30
+
+The creator wants to develop this series for Runtime.tech in spoken Algerian Darija. Each episode transforms a rough game or scene into a polished version while the viewer follows one small story. Pick a setting, object or joke the Algerian audience will recognize. For a new pitch, include the first visual gag, the goal, the upgrades the viewer can see and the final obstacle.
+
+- Open on a brief glimpse of the impressive result. Cut back to a funny, visibly broken or primitive version of the same action. Let the first spoken line point to the gap. Keep the final outcome a surprise.
+- Give viewers two questions to follow. How good can this get? Will the character succeed? Keep the subject, route and camera recognizable across upgrades. Use a visible measure of progress when it helps, such as race position, distance to a target or time remaining.
+- Introduce each technique when a problem appears. Show the problem, flash a short technical label, explain the effect in everyday Darija and show the change immediately. For example, dunes make the car bounce, then suspension settles the ride. Let the next problem emerge from the last improvement. Sync sound cues to visible changes.
+- Make the last upgrade solve a story problem. Show the result in action, then consider a quick comparison with the opening. End with a concrete audience choice or a share line. Offer a playable build, prompt pack or comment delivery only when it exists and delivery is ready.
+- Use original visuals and honest demonstrations. Verify which techniques the build actually uses. Identify simulated effects and distinguish a rendered animation from a playable game. Avoid implying that technical keywords alone guarantee results. The creator records the voice. A captions-and-effects preview can support recording when requested.
+- Keep the episode length, number of techniques, camera style and genre flexible. Continue the existing project workflow and keep each episode under its own slug. Record the series name and episode number in its script and plan.
+
+**Pilot — Sahara 01.** A boxy car races from sixth to first in the Algerian Sahara. The route gains dunes, suspension, flying sand, a detailed car with an Algerian flag, palms and sunset shadows. Headlights reveal the last rival in a sandstorm. The closing question is «السباق الجاي وين نديروه؟». The 36-second stylized preview and timed Darija cues are in `C:/Users/hecin/Documents/Codex/2026-12-25/hey/outputs/` as `Sahara-01.mp4` and `Sahara-01-Darija.srt`. It has music and effects, with narration left for the creator. Treat this as a prototype. Publication and audience performance are unconfirmed.
+
+**Local Reel references with audio.** Review [IQ Scale desert race](references/from-zero-to-reality/iq-scale-desert-race.mp4) and [Khaam falcon flight](references/from-zero-to-reality/khaam-falcon-flight.mp4) for pacing, narration and visual progression. These MP4s are local to this checkout and excluded from Git. Use the Instagram links below if the files are missing elsewhere. Reuse permission is unverified.
+
+**Format references.** [IQ Scale desert race](https://www.instagram.com/reel/DhbFNUuqEUg/) and [Khaam falcon flight](https://www.instagram.com/reel/DhdIIwzMQ6g/). Both preview the finished scene, downgrade it around three seconds in, then advance a race alongside the visual changes. Their twelve terms, sixth-to-first race and comment prompts are examples. No evidence yet establishes which element drove views.
+
 ### Shazam handoff · 2026-12-17
 
 - The approved [script](scripts/shazam.md) opens with «شكون يعرف الغنية اللّول… نتا ولا شازام؟» and closes with «ونتا… من أيّ نوتة عرفتها؟». Keep the animated challenge, three seconds of music, then the title reveal. The café and spoon concept was dropped.

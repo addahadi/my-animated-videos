@@ -126,6 +126,11 @@ Audio: `src/lib/sfx.tsx` (`SfxTrack`, `SFX_FILES`) plays files from `public/sfx/
 | `LodRings` | world/GameAi.tsx | `x`, `y`, `rings [{r,label,p}]` (p sweeps each dashed ring in), `zoom`, `fill` | concentric dashed rings with labels (spawn ring, LOD / AI LOD distance levels, range) |
 | `PoolBin` | world/GameAi.tsx | `x`, `y`, `w`, `h`, `p`, `count`, `glow`, `label` | object pool box (blue, recycle mark, idle slots) |
 | `RingGlyph` `RecycleGlyph` `LodGlyph` `BarsGlyph` `ForkGlyph` `BedGlyph` `RunGlyph` `FaceGlyph` `PantsGlyph` `HairGlyph` `StopwatchGlyph` | world/GameAi.tsx | `size`, `color`, `fill` (`hand` 0..1 on the stopwatch) | 48 px ink glyphs for game-AI topics |
+| `ServerFace` | world/Arena.tsx | `x`, `y`, `size`, `mood: awake/closed/wink/alert`, `look`, `p`, `label` | a server that reacts: refuses to talk, plays a trick, catches someone |
+| `CoordCard` | world/Arena.tsx | `x`, `y`, `w`, `shown` 0..3, `fake`, `glow`, `values` | X Y Z position card that travels; `fake` = red dashed bait |
+| `RamStick` | world/Arena.tsx | `x`, `y`, `w`, `glow`, `empty` | memory stick with one slot for a card |
+| `Fighter` | world/Arena.tsx | `x`, `y`, `h`, `kind: solid/outline/ghost`, `color`, `phase` | generic player; outline = wallhack, ghost = decoy |
+| `WallCard` `Monitor` `Crosshair` `ArLine` | world/Arena.tsx | position and size, `lock` on the crosshair | shooter-game vocabulary and a centred Arabic line |
 
 ## Diagrams shared by both styles
 
@@ -163,3 +168,11 @@ Local SVG scenes in `src/videos/wifi-100-mega/Video.tsx` share the clock returne
 
 ## Character
 See [Presenter](character/README.md) for the charcoal hoodie presenter, timed speech cues and Studio controls.
+
+## Tickets, people and stock (`src/components/Ticket.tsx`)
+
+| Component | Props (main) | Notes |
+|---|---|---|
+| `Person` | `x`, `y`, `size`, `color`, `name`, `mood: happy/calm/shock/sad`, `look` -1..1, `hair`, `dark` | drawn face for stories with two or more actors |
+| `MatchTicket` | `x`, `y`, `width`, `tone: paper/red/green`, `owner`, `rotate`, `scale` | invented ticket, no real issuer |
+| `StockDb` | `x`, `y`, `value`, `tone`, `pulse`, `label` | database drum with a big counter (dark canvas) |

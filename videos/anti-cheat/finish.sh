@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# out/anti-cheat-raw.mp4 -> out/anti-cheat.mp4 (picture copied, audio aligned and limited)
+set -e
+cd "$(dirname "$0")/../.."
+FF=$(ls "$HOME"/AppData/Roaming/Python/Python313/site-packages/imageio_ffmpeg/binaries/ffmpeg*.exe | head -1)
+"$FF" -v error -nostdin -y -i out/anti-cheat-raw.mp4 -c:v copy -af "atrim=start=0.0427,asetpts=PTS-STARTPTS,alimiter=limit=0.80:level=false:attack=3:release=60,apad" -c:a aac -b:a 256k -ar 48000 -t 85.6 -movflags +faststart out/anti-cheat.mp4

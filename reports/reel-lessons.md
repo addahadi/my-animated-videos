@@ -101,3 +101,44 @@ The account gained 803 followers from Dec 15 to 20, against 30 from Nov 26 to De
 **Approved by the creator.** Default spoken share line after the payoff, 3 or 4 technical terms, no silent card mid-video, main cut allowed on TikTok for gaming explainers, and real clips in the hook. The rules are in [RUNTIME.md](../RUNTIME.md).
 
 **Next test.** This replaces the shoulder-by-second-4 test above as the priority. Make a gaming Reel that opens on a recognizable clip with a spoken question about one detail in it, uses 3 or 4 terms and has a recorded share line after the payoff. Compare shares, saves and likes per 1,000 Instagram views with Lag at 24 h and day 4. Several things change at once, so a better result supports the recipe and does not isolate one cause.
+
+## 2026-12-26 • [Last ticket](https://www.instagram.com/reel/DhYVwEzIMG4/) (ticket race) · Instagram, 21 h snapshot
+
+Posted Dec 25, 74.97 s. Sources: three creator Insights screenshots (`photo_*_2026-12-26_15-38-37.jpg` in this folder) and a fresh Windsor pull. The test was the GTA NPC recipe outside gaming. Early reading: repeat at day 4.
+
+3,476 Instagram views and 272 Facebook views. Skip 35.2%, watch 31.9 s (43% of length), 103 likes, 3 shares, 7 saves, 0 comments, 4 follows. Views were above the account's typical curve and still rising at 21 h.
+
+| Reel | Views | 3 s skip | Avg watch | Watch / length | Shares per 1k | Saves per 1k |
+|---|---:|---:|---:|---:|---:|---:|
+| Last ticket (21 h) | 3,476 | 35.2% | 31.9 s | 43% | 0.9 | 2.0 |
+| Lag, Dec 21 | 20,613 | 25.9% | 40.7 s | 43% | 6.5 | 3.0 |
+| GTA NPC, Dec 15 | 120,843 | 26.5% | 35.6 s | 30% | 12.2 | 8.1 |
+| GTA Police, Nov 27 | 22,784 | 23.3% | 48.1 s | 45% | 1.7 | 2.8 |
+| Shazam, Dec 17 | 2,253 | 37.5% | 22.5 s | n/a | 0.9 | 4.9 |
+| WiFi V2, Dec 19 | 2,229 | 47.1% | 15.8 s | 20% | 2.2 | 4.9 |
+
+Retention measured from the screenshot pixels, about ±2 points:
+
+| Playback | Remaining | On screen |
+|---|---:|---|
+| 3 s | ~68% | Two phones, «في نفس الوقت». The question is spoken at 3.9 s |
+| 4.9 s | ~63% | Hook ends |
+| 8.4 to 26.4 s | ~61% to ~57% | The bug, both buyers, one seat. Almost flat |
+| 31.8 s | ~52% | Race Condition named |
+| 41.8 s | ~47% | Fitting room and Lock |
+| 50.1 s | ~38% | Transaction |
+| 52 s | ~30% | Scene change to the reopened lock. Steepest drop after the hook |
+| 64.5 s | ~24% | Payoff ends, share line starts |
+| 67.9 s | ~18% | Share line ends |
+| 74.9 s | ~6% | End card |
+
+**Observations**
+
+- The hook is the largest loss, and the body then holds unusually well. At 9 s this Reel kept ~61% against ~58% for Lag, despite Lag's lower skip rate. At 30 s it kept ~53% against ~40%.
+- The fall from ~47% to ~29% between 42 and 55 s covers Transaction and the recheck. The fix is already understood after the Lock.
+- The share line came at 86% of the runtime, when ~24% remained. In GTA NPC it came at about 53%.
+- GTA NPC spread widely with only 30% watch / length, so retention alone does not explain reach.
+
+**Uncertainties.** 21 h against 5 to 29 days for the others. Three shares is a tiny count. Topic, audience and opening differ together. The cause of the hook loss is not identified: a still photo, a late question and a non-gaming topic are all plausible.
+
+**Proposed next test (not yet approved).** Replace only the first 4.9 s, with the conflict and the question inside the first 2 s, and keep the body unchanged. Compare skip rate and 9 s retention at 24 h. Test an earlier share line and a shorter Transaction section separately, or in the next script.

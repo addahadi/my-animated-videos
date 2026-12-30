@@ -1,3 +1,5 @@
+import { AntiCheat, TOTAL_FRAMES as antiCheatFrames } from './videos/anti-cheat/Video';
+import { LastTicket, TOTAL_FRAMES as lastTicketFrames } from './videos/last-ticket/Video';
 import {GameLagV3} from './videos/game-lag/VideoV3';
 import {GameLag} from './videos/game-lag/Video';
 import {CharacterStudio,defaults,presenterSchema} from './components/character/Studio';
@@ -140,6 +142,24 @@ export const RemotionRoot: React.FC = () => {
         component={Gta6Npcs}
         durationInFrames={gta6NpcsFrames}
         fps={gta6NpcsTimeline.fps}
+        width={theme.canvas.width}
+        height={theme.canvas.height}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="AntiCheat"
+        component={AntiCheat}
+        durationInFrames={antiCheatFrames}
+        fps={30}
+        width={theme.canvas.width}
+        height={theme.canvas.height}
+        defaultProps={{ captions: true }}
+      />
+      <Composition
+        id="LastTicket"
+        component={LastTicket}
+        durationInFrames={lastTicketFrames}
+        fps={30}
         width={theme.canvas.width}
         height={theme.canvas.height}
         defaultProps={{ captions: true }}

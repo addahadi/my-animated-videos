@@ -51,6 +51,7 @@ Hook 1 lets everyone pick a side straight away. Hook 3 gives away part of the pa
 
 - **Cover text:** آخر تذكرة… شكون يدّيها؟
 - **Caption (IG/FB):** ضغطت «شراء» وقالك «خلاصو التذاكر»؟ 😅 بالاك ضغطت قبلو، وهو لي دّاها. هاك واش يصرا في السيت كي زوج يشريو آخر تذكرة في نفس الوقت. صراتلك ولا لا؟
+- **Photo credit (required, add under the caption on every platform):** Photo: “Nelson Mandela Stadium” by Fan of the page, Wikimedia Commons, CC BY-SA 2.0, cropped and animated. https://commons.wikimedia.org/wiki/File:Nelson_Mandela_Stadium.jpg · https://creativecommons.org/licenses/by-sa/2.0/
 - **Hashtags IG:** #RaceCondition #Database #SoftwareEngineering #برمجة #الجزائر #تكنولوجيا
 - **Caption (TikTok):** Race Condition بالدارجة: كيفاش سيت يبيع نفس التذكرة لزوج؟ 🎟️ شرح database lock و transaction
 - **Hashtags TikTok:** #RaceCondition #Database #برمجة #الجزائر

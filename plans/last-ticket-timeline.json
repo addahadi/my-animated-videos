@@ -1,0 +1,387 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationSec": 74.9667,
+ "durationFrames": 2249,
+ "audioFile": "public/last-ticket/voice.wav",
+ "style": "report",
+ "narrationEdit": [
+  {
+   "clip": "audio1.ogg",
+   "sourceIn": 1.77,
+   "sourceOut": 6.4,
+   "outSec": 0.0,
+   "gainDb": 2.54,
+   "gapAfter": 0.27
+  },
+  {
+   "clip": "audio2.ogg",
+   "sourceIn": 2.37,
+   "sourceOut": 5.59,
+   "outSec": 4.9,
+   "gainDb": -0.63,
+   "gapAfter": 0.28
+  },
+  {
+   "clip": "audio3.ogg",
+   "sourceIn": 1.6,
+   "sourceOut": 7.52,
+   "outSec": 8.4,
+   "gainDb": -0.11,
+   "gapAfter": 0.213
+  },
+  {
+   "clip": "audio4.ogg",
+   "sourceIn": 1.93,
+   "sourceOut": 7.36,
+   "outSec": 14.5333,
+   "gainDb": 0.27,
+   "gapAfter": 0.203
+  },
+  {
+   "clip": "audio5.ogg",
+   "sourceIn": 2.05,
+   "sourceOut": 7.67,
+   "outSec": 20.1667,
+   "gainDb": -0.44,
+   "gapAfter": 0.613
+  },
+  {
+   "clip": "audio6.ogg",
+   "sourceIn": 0.88,
+   "sourceOut": 6.05,
+   "outSec": 26.4,
+   "gainDb": 1.44,
+   "gapAfter": 0.263
+  },
+  {
+   "clip": "audio7.ogg",
+   "sourceIn": 1.5,
+   "sourceOut": 11.23,
+   "outSec": 31.8333,
+   "gainDb": 0.11,
+   "gapAfter": 0.203
+  },
+  {
+   "clip": "audio8.ogg",
+   "sourceIn": 0.34,
+   "sourceOut": 8.42,
+   "outSec": 41.7667,
+   "gainDb": -0.13,
+   "gapAfter": 0.253
+  },
+  {
+   "clip": "audio9.ogg",
+   "sourceIn": 1.69,
+   "sourceOut": 6.42,
+   "outSec": 50.1,
+   "gainDb": -0.7,
+   "gapAfter": 0.403
+  },
+  {
+   "clip": "audio10.ogg",
+   "sourceIn": 0.6,
+   "sourceOut": 9.55,
+   "outSec": 55.2333,
+   "gainDb": 1.85,
+   "gapAfter": 0.35
+  },
+  {
+   "clip": "audio11.ogg",
+   "sourceIn": 1.67,
+   "sourceOut": 4.76,
+   "outSec": 64.5333,
+   "gainDb": -0.5,
+   "gapAfter": 0.277
+  },
+  {
+   "clip": "audio12.ogg",
+   "sourceIn": 1.97,
+   "sourceOut": 6.31,
+   "outSec": 67.9,
+   "gainDb": 0.61,
+   "gapAfter": 2.727
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "startSec": 0.0,
+   "endSec": 4.9,
+   "startFrame": 0,
+   "endFrame": 147,
+   "voiceover": "بقات تذكرة وحدة لماتش الجزائر… زوج ضغطو «شراء» في نفس الوقت شكون يدّيها؟",
+   "scriptLine": "بقات تذكرة وحدة لماتش الجزائر… زوج ضغطو «شراء» في نفس الوقت. شكون يدّيها؟",
+   "component": "Hook",
+   "props": {},
+   "events": {
+    "phones": 1.73,
+    "press": 2.73,
+    "question": 3.73,
+    "voiceEnd": 4.53
+   },
+   "onScreenText": "آخر تذكرة · شكون يدّيها؟",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "hook"
+  },
+  {
+   "id": 2,
+   "startSec": 4.9,
+   "endSec": 8.4,
+   "startFrame": 147,
+   "endFrame": 252,
+   "voiceover": "تقولّي لي ضغط هو الأول؟ استنّى… بالاك تتباع للزوج!",
+   "scriptLine": "تقولّي لي ضغط هو الأول؟ استنّى… بالاك تتباع للزوج!",
+   "component": "Hook",
+   "props": {},
+   "events": {
+    "first": 5.28,
+    "wait": 6.38,
+    "split": 7.23,
+    "voiceEnd": 8.02
+   },
+   "onScreenText": "تتباع للزوج؟",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "open loop"
+  },
+  {
+   "id": 3,
+   "startSec": 8.4,
+   "endSec": 14.5333,
+   "startFrame": 252,
+   "endFrame": 436,
+   "voiceover": "شوف أمين يضغط «شراء» والسيت يسأل قاعدة البيانات مازال كاين تذاكر؟ تقولّو: إيه بقات وحدة",
+   "scriptLine": "شوف أمين. يضغط «شراء»، والسيت يسأل قاعدة البيانات: مازال كاين تذاكر؟ تقولّو: إيه، بقات وحدة.",
+   "component": "Ask",
+   "props": {},
+   "events": {
+    "show": 8.5,
+    "press": 9.2,
+    "db": 10.2,
+    "ask": 11.3,
+    "answer": 12.85,
+    "one": 13.2,
+    "voiceEnd": 14.22
+   },
+   "onScreenText": "أمين: كاين؟ 1",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 4,
+   "startSec": 14.5333,
+   "endSec": 20.1667,
+   "startFrame": 436,
+   "endFrame": 605,
+   "voiceover": "وقبل ما تتنقّص التذكرة يدخل ياسين ويسأل نفس السؤال وتجاوبو نفس الجواب إيه بقات وحدة",
+   "scriptLine": "وقبل ما تتنقّص التذكرة، يدخل ياسين ويسأل نفس السؤال. وتجاوبو نفس الجواب: إيه، بقات وحدة.",
+   "component": "Ask",
+   "props": {},
+   "events": {
+    "still": 14.853,
+    "show": 15.653,
+    "ask": 16.703,
+    "answer": 18.603,
+    "one": 19.003,
+    "voiceEnd": 19.863
+   },
+   "onScreenText": "ياسين: كاين؟ 1",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 5,
+   "startSec": 20.1667,
+   "endSec": 26.4,
+   "startFrame": 605,
+   "endFrame": 792,
+   "voiceover": "أمين شرى وياسين شرى زوج خلّصو والكرسي واحد برك تخيّلهم كي يتلاقاو في الستاد!",
+   "scriptLine": "أمين شرى، وياسين شرى. زوج خلّصو، والكرسي واحد. تخيّلهم كي يتلاقاو في الستاد!",
+   "component": "DoubleSale",
+   "props": {},
+   "events": {
+    "buyA": 20.417,
+    "buyY": 21.417,
+    "paid": 21.867,
+    "seat": 22.717,
+    "meet": 23.967,
+    "stare": 24.617,
+    "voiceEnd": 25.687
+   },
+   "onScreenText": "زوج تذاكر، كرسي واحد",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "aha"
+  },
+  {
+   "id": 6,
+   "startSec": 26.4,
+   "endSec": 31.8333,
+   "startFrame": 792,
+   "endFrame": 955,
+   "voiceover": "هاذي يسمّوها Race Condition زوج يتسابقو على نفس الحاجة والنتيجة تتبدّل على حساب شكون يسبق",
+   "scriptLine": "هاذي يسمّوها Race Condition. زوج يتسابقو على نفس الحاجة، والنتيجة تتبدّل على حساب شكون يسبق.",
+   "component": "Race",
+   "props": {},
+   "events": {
+    "term": 26.97,
+    "race": 27.82,
+    "gap": 28.52,
+    "flip": 29.92,
+    "flip2": 30.87,
+    "voiceEnd": 31.47
+   },
+   "onScreenText": "Race Condition",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "term"
+  },
+  {
+   "id": 7,
+   "startSec": 31.8333,
+   "endSec": 41.7667,
+   "startFrame": 955,
+   "endFrame": 1253,
+   "voiceover": "والحل؟ كيما كابينة تاع القياس في الحانوت أمين يدخل ويغلق الباب وياسين يستنّى برّا قاعدة البيانات تقفل على التذكرة بنفس الطريقة هاذا هو الـLock",
+   "scriptLine": "والحل؟ كيما كابينة تاع القياس في الحانوت. أمين يدخل ويغلق الباب، وياسين يستنّى برّا. قاعدة البيانات تقفل على التذكرة بنفس الطريقة. هاذا هو الـLock.",
+   "component": "Lock",
+   "props": {},
+   "events": {
+    "q": 31.883,
+    "room": 32.683,
+    "enter": 34.533,
+    "shut": 35.433,
+    "wait": 36.433,
+    "db": 37.533,
+    "lock": 38.533,
+    "term": 40.483,
+    "voiceEnd": 41.463
+   },
+   "onScreenText": "Lock",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 8,
+   "startSec": 41.7667,
+   "endSec": 50.1,
+   "startFrame": 1253,
+   "endFrame": 1503,
+   "voiceover": "والباب مغلوق لازم يصراو زوج حوايج التذكرة تتنقّص وتتسجّل باسم أمين يا يصراو في زوج يا ما يصرا والو هاذي يسمّوها Transaction",
+   "scriptLine": "والباب مغلوق، لازم يصراو زوج حوايج: التذكرة تتنقّص، وتتسجّل باسم أمين. يا يصراو في زوج، يا ما يصرا والو. هاذي يسمّوها Transaction.",
+   "component": "Txn",
+   "props": {},
+   "events": {
+    "two": 42.677,
+    "minus": 44.227,
+    "name": 44.927,
+    "both": 46.527,
+    "none": 47.527,
+    "back": 48.427,
+    "term": 49.027,
+    "voiceEnd": 49.747
+   },
+   "onScreenText": "Transaction: الكل ولا والو",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 9,
+   "startSec": 50.1,
+   "endSec": 55.2333,
+   "startFrame": 1503,
+   "endFrame": 1657,
+   "voiceover": "دروك يتحلّ الباب يدخل ياسين ويسأل مازال كاين؟ صفر خلاصو التذاكر",
+   "scriptLine": "يتحلّ الباب، يدخل ياسين ويسأل: مازال كاين؟ صفر. خلاصو التذاكر.",
+   "component": "Zero",
+   "props": {},
+   "events": {
+    "open": 50.31,
+    "enter": 50.96,
+    "ask": 51.91,
+    "zero": 53.41,
+    "sold": 53.81,
+    "voiceEnd": 54.73
+   },
+   "onScreenText": "ياسين: كاين؟ 0",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 10,
+   "startSec": 55.2333,
+   "endSec": 64.5333,
+   "startFrame": 1657,
+   "endFrame": 1936,
+   "voiceover": "دروك نرجعو للسؤال شكون يدّيها؟ ماشي ديما لي ضغط هو الأول لي لحق الطلب تاعو للقفل هو الأول تقدر تضغط قبلو بصح الكونكسيون ثقيلة ويدّيها هو",
+   "scriptLine": "دروك نرجعو للسؤال: شكون يدّيها؟ ماشي ديما لي ضغط هو الأول… لي لحق الطلب تاعو للقفل هو الأول. تقدر تضغط قبلو، بصح الكونكسيون تاعك ثقيلة، ويدّيها هو.",
+   "component": "Payoff",
+   "props": {},
+   "events": {
+    "notfirst": 57.133,
+    "strike": 58.033,
+    "lanes": 58.433,
+    "lock": 59.683,
+    "pressY": 60.933,
+    "pressA": 61.833,
+    "slow": 62.233,
+    "takes": 63.333,
+    "voiceEnd": 64.133
+   },
+   "onScreenText": "ماشي لي ضغط… لي لحق للقفل",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "payoff"
+  },
+  {
+   "id": 11,
+   "startSec": 64.5333,
+   "endSec": 67.9,
+   "startFrame": 1936,
+   "endFrame": 2037,
+   "voiceover": "ابعثها لصاحبك لي ديما يقولك «استنّى نشريوها غدوة»",
+   "scriptLine": "ابعثها لصاحبك لي ديما يقولك «استنّى، نشريوها غدوة».",
+   "component": "Share",
+   "props": {},
+   "events": {
+    "friend": 64.563,
+    "quote": 65.913,
+    "fade": 67.063,
+    "voiceEnd": 67.523
+   },
+   "onScreenText": "لصاحبك تاع «غدوة»",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "share"
+  },
+  {
+   "id": 12,
+   "startSec": 67.9,
+   "endSec": 74.9667,
+   "startFrame": 2037,
+   "endFrame": 2249,
+   "voiceover": "والمرّة الجاية كي تكون التذكرة قدّامك وتضغط ويقولك «خلاصو» راك تعرف واش صرا",
+   "scriptLine": "والمرّة الجاية كي تكون التذكرة قدّامك، وتضغط، ويقولك «خلاصو»… راك تعرف واش صرا.",
+   "component": "Callback",
+   "props": {},
+   "events": {
+    "press": 69.83,
+    "sold": 70.63,
+    "know": 71.13,
+    "voiceEnd": 72.14
+   },
+   "onScreenText": "سبقك للقفل",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "callback"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationSec": 85.6,
+ "durationFrames": 2568,
+ "audioFile": "public/anti-cheat/voice.wav",
+ "style": "world",
+ "narrationEdit": [
+  {
+   "clip": "audio_1.ogg",
+   "sourceIn": 2.26,
+   "sourceOut": 6.65,
+   "outSec": 0.0,
+   "gainDb": -2.28,
+   "gapAfter": 0.143
+  },
+  {
+   "clip": "audio_2.ogg",
+   "sourceIn": 1.65,
+   "sourceOut": 5.56,
+   "outSec": 4.5333,
+   "gainDb": -0.04,
+   "gapAfter": 0.257
+  },
+  {
+   "clip": "audio_3.ogg",
+   "sourceIn": 1.75,
+   "sourceOut": 9.76,
+   "outSec": 8.7,
+   "gainDb": 0.77,
+   "gapAfter": 0.223
+  },
+  {
+   "clip": "audio_4.ogg",
+   "sourceIn": 2.47,
+   "sourceOut": 8.78,
+   "outSec": 16.9333,
+   "gainDb": -0.69,
+   "gapAfter": 0.223
+  },
+  {
+   "clip": "audio_5.ogg",
+   "sourceIn": 1.89,
+   "sourceOut": 8.27,
+   "outSec": 23.4667,
+   "gainDb": -0.7,
+   "gapAfter": 0.253
+  },
+  {
+   "clip": "audio_6.ogg",
+   "sourceIn": 1.35,
+   "sourceOut": 10.74,
+   "outSec": 30.1,
+   "gainDb": 0.04,
+   "gapAfter": 0.277
+  },
+  {
+   "clip": "audio_7.ogg",
+   "sourceIn": 0.54,
+   "sourceOut": 9.53,
+   "outSec": 39.7667,
+   "gainDb": 1.02,
+   "gapAfter": 0.277
+  },
+  {
+   "clip": "audio_8.ogg",
+   "sourceIn": 0.32,
+   "sourceOut": 8.96,
+   "outSec": 49.0333,
+   "gainDb": -0.64,
+   "gapAfter": 0.227
+  },
+  {
+   "clip": "audio_9.ogg",
+   "sourceIn": 0.44,
+   "sourceOut": 3.39,
+   "outSec": 57.9,
+   "gainDb": -0.37,
+   "gapAfter": 0.55
+  },
+  {
+   "clip": "audio_10.ogg",
+   "sourceIn": 2.18,
+   "sourceOut": 5.73,
+   "outSec": 61.4,
+   "gainDb": 0.4,
+   "gapAfter": 0.317
+  },
+  {
+   "clip": "audio_11.ogg",
+   "sourceIn": 0.18,
+   "sourceOut": 3.97,
+   "outSec": 65.2667,
+   "gainDb": -0.39,
+   "gapAfter": 0.21
+  },
+  {
+   "clip": "audio_12.ogg",
+   "sourceIn": 0.05,
+   "sourceOut": 2.75,
+   "outSec": 69.2667,
+   "gainDb": 1.38,
+   "gapAfter": 0.3
+  },
+  {
+   "clip": "audio_13.ogg",
+   "sourceIn": 0.35,
+   "sourceOut": 7.82,
+   "outSec": 72.2667,
+   "gainDb": 1.31,
+   "gapAfter": 0.33
+  },
+  {
+   "clip": "audio_14.ogg",
+   "sourceIn": 0.09,
+   "sourceOut": 3.5,
+   "outSec": 80.0667,
+   "gainDb": 0.42,
+   "gapAfter": 2.123
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "startSec": 0.0,
+   "endSec": 4.5333,
+   "startFrame": 0,
+   "endFrame": 136,
+   "voiceover": "هذا راه يلعب مليح ولا راه يغشّ؟ خصمو مورا الحيط وهو ديجا يتبّع فيه",
+   "scriptLine": "هذا يلعب مليح… ولا راه يغشّ؟ خصمو مورا الحيط، وهو ديجا يتبّع فيه.",
+   "component": "Hook",
+   "props": {},
+   "events": {
+    "behind": 2.14,
+    "track": 3.24,
+    "voiceEnd": 4.27
+   },
+   "onScreenText": "يلعب مليح ولا يغشّ؟",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "hook"
+  },
+  {
+   "id": 2,
+   "startSec": 4.5333,
+   "endSec": 8.7,
+   "startFrame": 136,
+   "endFrame": 261,
+   "voiceover": "لقطة وحدة ما تثبت والو بصح لوكان راه يغشّ كيفاش يقدر يشوف مورا الحيط؟",
+   "scriptLine": "لقطة وحدة ما تثبت والو. بصح لوكان راه يغشّ… كيفاش يقدر يشوف مورا الحيط؟",
+   "component": "Hook",
+   "props": {},
+   "events": {
+    "proof": 4.633,
+    "xray": 6.983,
+    "voiceEnd": 8.323
+   },
+   "onScreenText": "كيفاش يشوف مورا الحيط؟",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "question"
+  },
+  {
+   "id": 3,
+   "startSec": 8.7,
+   "endSec": 16.9333,
+   "startFrame": 261,
+   "endFrame": 508,
+   "voiceover": "في بزاف ألعاب السيرفر يبعث للبيسي تاعك بلاصة خصمك بالأرقام X Y Z والبيسي يحطّهم في الـ RAM الذاكرة لي تخدم بيها اللعبة",
+   "scriptLine": "في بزاف ألعاب، السيرفر يبعث للبيسي تاعك بلاصة خصمك بالأرقام: X، Y، Z. والبيسي يحطّهم في الـRAM، الذاكرة لي تخدم بيها اللعبة.",
+   "component": "Ram",
+   "props": {},
+   "events": {
+    "server": 9.35,
+    "enemy": 10.85,
+    "xyz": 12.5,
+    "send": 13.55,
+    "ram": 14.35,
+    "memory": 15.1,
+    "voiceEnd": 16.59
+   },
+   "onScreenText": "X, Y, Z ← RAM",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 4,
+   "startSec": 16.9333,
+   "endSec": 23.4667,
+   "startFrame": 508,
+   "endFrame": 704,
+   "voiceover": "اللعبة تشوف بلي الحيط يغطّيه ما تورّيهولكش يعني خصمك مخبّي في الشاشة بصح بلاصتو راهي مكتوبة في الـ RAM",
+   "scriptLine": "اللعبة تشوف بلي الحيط يغطّيه، ما تورّيهولكش. يعني خصمك مخبّي في الشاشة… بصح بلاصتو مكتوبة في الـRAM!",
+   "component": "Hidden",
+   "props": {},
+   "events": {
+    "cover": 17.663,
+    "hide": 18.663,
+    "screen": 19.763,
+    "ram": 21.263,
+    "voiceEnd": 23.123
+   },
+   "onScreenText": "مخبّي في الشاشة، مكتوب في الـRAM",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 5,
+   "startSec": 23.4667,
+   "endSec": 30.1,
+   "startFrame": 704,
+   "endFrame": 903,
+   "voiceover": "هنا برنامج الغشّ يقرا هاذيك الأرقام يحسب وين تجي في الشاشة ويرسم خصمك فوق الحيط هاذا هو الـ Wallhack",
+   "scriptLine": "برنامج الغشّ يقرا هاذيك الأرقام، يحسب وين تجي في الشاشة، ويرسم خصمك فوق الحيط. هاذا هو الـWallhack.",
+   "component": "Wallhack",
+   "props": {},
+   "events": {
+    "cheat": 23.577,
+    "read": 24.577,
+    "calc": 25.977,
+    "draw": 27.227,
+    "term": 28.977,
+    "voiceEnd": 29.727
+   },
+   "onScreenText": "Wallhack",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "term"
+  },
+  {
+   "id": 6,
+   "startSec": 30.1,
+   "endSec": 39.7667,
+   "startFrame": 903,
+   "endFrame": 1193,
+   "voiceover": "الحل؟ السيرفر يسكت خصمك مورا الحيط؟ ما يبعثش بلاصتو ڨاع للبيسي تاعك الغشّاش يفتّش في الـ RAM ما يلقى والو Valorant دارتها ويسمّوها Fog of War",
+   "scriptLine": "الحل؟ السيرفر يسكت! خصمك مورا الحيط؟ ما يبعثش بلاصتو ڨاع للبيسي تاعك. الغشّاش يفتّش في الـRAM… ما يلقى والو. Valorant دارتها، ويسمّوها Fog of War.",
+   "component": "Fog",
+   "props": {},
+   "events": {
+    "shut": 31.05,
+    "enemy": 32.05,
+    "nosend": 33.05,
+    "search": 34.95,
+    "empty": 36.15,
+    "valorant": 37.15,
+    "term": 38.45,
+    "voiceEnd": 39.37
+   },
+   "onScreenText": "Fog of War",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 7,
+   "startSec": 39.7667,
+   "endSec": 49.0333,
+   "startFrame": 1193,
+   "endFrame": 1471,
+   "voiceover": "بصح الكونكسيون تاخد وقت لوكان السيرفر يستنّى حتى يبان خصمك يخرجلك فجأة من والو لازم يبعثهولك شوية قبل وفي هاذيك الشوية الغشّاش يقدر يشوفو",
+   "scriptLine": "بصح الكونكسيون تاخد وقت. لوكان السيرفر يستنّى حتى يبان خصمك، يخرجلك فجأة من والو. لازم يبعثهولك شوية قبل… وفي هاذيك الشوية، الغشّاش يقدر يشوفو.",
+   "component": "Early",
+   "props": {},
+   "events": {
+    "travel": 39.927,
+    "wait": 41.577,
+    "popout": 43.677,
+    "early": 45.227,
+    "window": 46.827,
+    "peek": 47.727,
+    "voiceEnd": 48.637
+   },
+   "onScreenText": "لازم يوصل شوية قبل",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 8,
+   "startSec": 49.0333,
+   "endSec": 57.9,
+   "startFrame": 1471,
+   "endFrame": 1737,
+   "voiceover": "مالا بدّلو الخطّة نعطو الغشّاش حاجة يقراها غير هو Call of Duty زادت لاعب ما كاش منو ينسخ حركة اللاعب الحقيقي ويبان غير للغشّاش",
+   "scriptLine": "مالا بدّلو الخطّة: الغشّاش يقرا كلش؟ نعطوه حاجة مزوّرة يقراها! Call of Duty زادت لاعب ما كاش منو، ينسخ الحركة تاع لاعب حقيقي، ويبان غير للغشّاش.",
+   "component": "Decoy",
+   "props": {},
+   "events": {
+    "plan": 49.163,
+    "give": 50.813,
+    "cod": 52.813,
+    "ghost": 53.813,
+    "copy": 55.013,
+    "only": 56.413,
+    "voiceEnd": 57.553
+   },
+   "onScreenText": "لاعب ما كاش منو",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "reveal"
+  },
+  {
+   "id": 9,
+   "startSec": 57.9,
+   "endSec": 61.4,
+   "startFrame": 1737,
+   "endFrame": 1842,
+   "voiceover": "تخيّل الغشّاش يشوفو يفرح ويتيري على الهوا!",
+   "scriptLine": "تخيّل الغشّاش يشوفو، يفرح… ويتيري على الهوا!",
+   "component": "Shoot",
+   "props": {},
+   "events": {
+    "happy": 58.36,
+    "shoot": 59.61,
+    "air": 60.21,
+    "voiceEnd": 60.73
+   },
+   "onScreenText": "يتيري على الهوا",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "joke"
+  },
+  {
+   "id": 10,
+   "startSec": 61.4,
+   "endSec": 65.2667,
+   "startFrame": 1842,
+   "endFrame": 1958,
+   "voiceover": "ابعثها لصاحبك لي كل ما يقتلوه يقول لي قتلني راه يغشّ!",
+   "scriptLine": "ابعثها لصاحبك لي كل ما يقتلوه يقول «راه يغشّ!»",
+   "component": "Share",
+   "props": {},
+   "events": {
+    "friend": 61.52,
+    "shout": 63.42,
+    "voiceEnd": 64.83
+   },
+   "onScreenText": "لصاحبك تاع «راه يغشّ!»",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "share"
+  },
+  {
+   "id": 11,
+   "startSec": 65.2667,
+   "endSec": 69.2667,
+   "startFrame": 1958,
+   "endFrame": 2078,
+   "voiceover": "وهنا يفضح روحو اللاعب العادي ما عندوش علاش يتبّع واحد ما يشوفوش",
+   "scriptLine": "وهنا يفضح روحو: لاعب عادي ما عندوش علاش يتبّع واحد ما يشوفوش.",
+   "component": "Expose",
+   "props": {},
+   "events": {
+    "expose": 65.687,
+    "normal": 66.487,
+    "follow": 67.687,
+    "voiceEnd": 68.937
+   },
+   "onScreenText": "فضح روحو",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "explain"
+  },
+  {
+   "id": 12,
+   "startSec": 69.2667,
+   "endSec": 72.2667,
+   "startFrame": 2078,
+   "endFrame": 2168,
+   "voiceover": "وبهاذ الطريقة اللعبة تكشف الغشّاش وتبلوكيه",
+   "scriptLine": "وبهاذ الطريقة، اللعبة تكشف الغشّاش… وتقدر تبلوكيه!",
+   "component": "Caught",
+   "props": {},
+   "events": {
+    "spot": 70.317,
+    "block": 71.217,
+    "voiceEnd": 71.847
+   },
+   "onScreenText": "تكشفو… وتقدر تبلوكيه",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "payoff"
+  },
+  {
+   "id": 13,
+   "startSec": 72.2667,
+   "endSec": 80.0667,
+   "startFrame": 2168,
+   "endFrame": 2402,
+   "voiceover": "دروك نرجعو للاعب تاعنا يلعب مليح ولا يغشّ؟ من لقطة وحدة ما نقدروش نحكمو بصح لوكان يتبّع واحد ما كاش منو راه حصل",
+   "scriptLine": "دروك نرجعو للاعب تاعنا: يلعب مليح ولا يغشّ؟ من لقطة وحدة، ما نقدروش نحكمو. بصح لوكان يتبّع واحد ما كاش منو… راه حصل.",
+   "component": "Verdict",
+   "props": {},
+   "events": {
+    "ask": 74.017,
+    "cant": 75.417,
+    "ghost": 77.167,
+    "caught": 79.017,
+    "voiceEnd": 79.617
+   },
+   "onScreenText": "لقطة وحدة ما تكفيش",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "callback"
+  },
+  {
+   "id": 14,
+   "startSec": 80.0667,
+   "endSec": 85.6,
+   "startFrame": 2402,
+   "endFrame": 2568,
+   "voiceover": "ونتا شحال من مرة قالولك غشّاش ونتا كنت غير تلعب مليح؟",
+   "scriptLine": "ونتا، شحال من مرة قالولك «غشّاش»… وكنت غير تلعب مليح؟",
+   "component": "Ending",
+   "props": {},
+   "events": {
+    "call": 81.177,
+    "just": 82.177,
+    "voiceEnd": 83.357
+   },
+   "onScreenText": "قالولك غشّاش؟",
+   "sfx": [],
+   "tool": "remotion",
+   "role": "ending"
+  }
+ ]
+}
